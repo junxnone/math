@@ -166,6 +166,7 @@
 
 #### **Updated**
 
+- 2026-11-29 19:57&nbsp;&nbsp; [偏微分方程初步](/0153_微积分_偏微分方程初步)&nbsp;&nbsp; :bookmark:微积分 :bookmark:偏微分方程初步
 - 2026-11-29 19:57&nbsp;&nbsp; [自动微分](/0152_数值计算_数值微分与积分_自动微分)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:数值微分与积分 :bookmark:自动微分
 - 2026-11-29 19:56&nbsp;&nbsp; [最优传输](/0151_优化理论_线性规划_最优传输)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:线性规划 :bookmark:最优传输
 - 2026-11-29 19:56&nbsp;&nbsp; [支持向量机](/0150_优化理论_约束优化与对偶_支持向量机)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:约束优化与对偶 :bookmark:支持向量机
@@ -298,7 +299,6 @@
 - 2026-11-27 10:57&nbsp;&nbsp; [微分几何初步](/0156_微积分_微分几何初步)&nbsp;&nbsp; :bookmark:微积分 :bookmark:微分几何初步
 - 2026-11-27 10:56&nbsp;&nbsp; [复变函数初步](/0155_微积分_复变函数初步)&nbsp;&nbsp; :bookmark:微积分 :bookmark:复变函数初步
 - 2026-11-27 10:56&nbsp;&nbsp; [变分法](/0154_微积分_变分法)&nbsp;&nbsp; :bookmark:微积分 :bookmark:变分法
-- 2026-11-27 10:56&nbsp;&nbsp; [偏微分方程初步](/0153_微积分_偏微分方程初步)&nbsp;&nbsp; :bookmark:微积分 :bookmark:偏微分方程初步
 - 2026-11-27 10:09&nbsp;&nbsp; [离散数学](/0091_离散数学)&nbsp;&nbsp; :bookmark:离散数学
 - 2026-11-27 10:09&nbsp;&nbsp; [互信息与 KL 散度](/0086_信息论_互信息与KL散度)&nbsp;&nbsp; :bookmark:信息论 :bookmark:互信息与KL散度
 - 2026-11-27 10:08&nbsp;&nbsp; [优化理论](/0076_优化理论)&nbsp;&nbsp; :bookmark:优化理论
