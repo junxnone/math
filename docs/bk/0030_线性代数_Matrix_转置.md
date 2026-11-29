@@ -3,7 +3,7 @@
 | Title     | 线性代数 Matrix 转置                                     |
 | --------- | -------------------------------------------------- |
 | Created @ | `2025-01-14T08:11:36Z`                             |
-| Updated @ | `2026-11-27T01:33:00Z`                             |
+| Updated @ | `2026-11-29T11:28:51Z`                             |
 | Labels    | \`\`                                               |
 | Edit @    | [here](https://github.com/junxnone/math/issues/30) |
 
@@ -57,7 +57,7 @@ $$
   - 对称矩阵：沿主对角线镜像相等；反对称矩阵：主对角线元素全为 0，且 $a\_{ij}=-a\_{ji}$
   - 任意方阵都可以唯一地分解为一个对称矩阵与一个反对称矩阵之和
   - 对称矩阵的特征值都是实数，且可以正交对角化，见
-    [特征值与特征向量](https://github.com/junxnone/math/issues/36)、[对称正定与二次型](https://github.com/junxnone/math/issues/41)
+    [特征值与特征向量](0036_线性代数_特征值与特征向量.md)、[对称正定与二次型](0041_线性代数_Matrix_对称正定与二次型.md)
 
 ## 向量的内积与外积
 
@@ -71,12 +71,12 @@ xy^{T}=\\begin{bmatrix}x\_iy\_j\\end{bmatrix}\_{n\\times n}\\
 
 ## 转置的常见出场
 
-| 场景    | 表达式                                | 说明                                                       |
-| ----- | ---------------------------------- | -------------------------------------------------------- |
-| 最小二乘  | $A^{T}A,\\beta=A^{T}y$             | 正规方程，$A^TA$ 总是对称半正定                                      |
-| 协方差矩阵 | $\\Sigma=\\tfrac1n X^{T}X$（数据已中心化） | 对称半正定                                                    |
-| 二次型   | $x^{T}Ax$                          | 见 [对称正定与二次型](https://github.com/junxnone/math/issues/41) |
-| 正交矩阵  | $Q^{T}Q=I$                         | 见 [正交矩阵](https://github.com/junxnone/math/issues/32)     |
+| 场景    | 表达式                                | 说明                                         |
+| ----- | ---------------------------------- | ------------------------------------------ |
+| 最小二乘  | $A^{T}A,\\beta=A^{T}y$             | 正规方程，$A^TA$ 总是对称半正定                        |
+| 协方差矩阵 | $\\Sigma=\\tfrac1n X^{T}X$（数据已中心化） | 对称半正定                                      |
+| 二次型   | $x^{T}Ax$                          | 见 [对称正定与二次型](0041_线性代数_Matrix_对称正定与二次型.md) |
+| 正交矩阵  | $Q^{T}Q=I$                         | 见 [正交矩阵](0032_线性代数_Matrix_正交矩阵.md)         |
 
 表中：对比结论：转置是把「线性代数的内积结构」写进矩阵运算的工具，$A^TA$ 和 $AA^T$ 总是对称的。
 
@@ -88,4 +88,4 @@ xy^{T}=\\begin{bmatrix}x\_iy\_j\\end{bmatrix}\_{n\\times n}\\
 
 ## 相关文章
 
-  - [矩阵](https://github.com/junxnone/math/issues/4)、[矩阵乘积](https://github.com/junxnone/math/issues/27)、[正交矩阵](https://github.com/junxnone/math/issues/32)、[矩阵的迹](https://github.com/junxnone/math/issues/37)
+  - [矩阵](0004_线性代数_Matrix.md)、[矩阵乘积](0027_线性代数_Matrix_矩阵乘积.md)、[正交矩阵](0032_线性代数_Matrix_正交矩阵.md)、[矩阵的迹](0037_线性代数_Matrix_迹.md)
