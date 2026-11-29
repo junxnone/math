@@ -2,7 +2,7 @@
 Title | 线性代数 Matrix 迹
 -- | --
 Created @ | `2026-11-24T10:06:42Z`
-Updated @| `2026-11-27T02:07:12Z`
+Updated @| `2026-11-29T11:29:57Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/math/issues/37)
 
@@ -124,7 +124,7 @@ $$
 | 行列式 $\det A$ | 有向体积 | 特征值之积 | 非线性 |
 | Frobenius 范数 | $\sqrt{\operatorname{tr}(A^\top A)}$ | 奇异值平方和的平方根 | 非线性 |
 
-表中：对比结论：迹是矩阵到数的**线性**泛函，这是它便于推导的根本原因，见 [范数与条件数](https://github.com/junxnone/math/issues/45)。
+表中：对比结论：迹是矩阵到数的**线性**泛函，这是它便于推导的根本原因，见 [范数与条件数](0045_线性代数_Matrix_范数与条件数.md)。
 
 ## 常见误区
 
