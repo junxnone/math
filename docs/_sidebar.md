@@ -1,4 +1,4 @@
-- [Math RoadMap](/0161_RoadMap)
+- [[Math RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/math/0161_RoadMap.md&base=https://junxnone.github.io/math/%23)](/0161_RoadMap)
 - [数学基础](/0001_Math)
 - [线性代数](/0025_线性代数)
   - [向量](/0002_线性代数_Vector)
@@ -160,4 +160,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@2346211129</sub></kbd>
+<kbd><sub>@0007171130</sub></kbd>
