@@ -166,6 +166,8 @@
 
 #### **Updated**
 
+- 2026-11-29 19:22&nbsp;&nbsp; [矩阵](/0004_线性代数_Matrix)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix
+- 2026-11-29 19:22&nbsp;&nbsp; [Determinant  行列式](/0003_线性代数_Determinant)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Determinant
 - 2026-11-29 19:22&nbsp;&nbsp; [向量](/0002_线性代数_Vector)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Vector
 - 2026-11-29 19:21&nbsp;&nbsp; [数学基础](/0001_Math)&nbsp;&nbsp; :bookmark:Math
 - 2026-11-28 22:28&nbsp;&nbsp; [Math RoadMap](/0161_RoadMap)&nbsp;&nbsp; :bookmark:RoadMap
@@ -296,7 +298,6 @@
 - 2026-11-27 09:48&nbsp;&nbsp; [特征值与特征向量](/0036_线性代数_特征值与特征向量)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:特征值与特征向量
 - 2026-11-27 09:48&nbsp;&nbsp; [向量空间](/0034_线性代数_向量空间)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:向量空间
 - 2026-11-27 09:46&nbsp;&nbsp; [线性相关和线性无关](/0024_线性代数_线性相关无关)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:线性相关无关
-- 2026-11-27 09:46&nbsp;&nbsp; [矩阵](/0004_线性代数_Matrix)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix
 - 2026-11-27 09:42&nbsp;&nbsp; [高斯滤波器进阶](/0021_信号与傅里叶变换_滤波器_高斯滤波器进阶)&nbsp;&nbsp; :bookmark:信号与傅里叶变换 :bookmark:滤波器 :bookmark:高斯滤波器进阶
 - 2026-11-27 09:42&nbsp;&nbsp; [高斯过程进阶](/0020_概率论_随机过程初步_高斯过程进阶)&nbsp;&nbsp; :bookmark:概率论 :bookmark:随机过程初步 :bookmark:高斯过程进阶
 - 2026-11-27 09:42&nbsp;&nbsp; [拉格朗日乘数法进阶](/0019_微积分_极值与拉格朗日乘数_拉格朗日乘数法进阶)&nbsp;&nbsp; :bookmark:微积分 :bookmark:极值与拉格朗日乘数 :bookmark:拉格朗日乘数法进阶
@@ -312,7 +313,6 @@
 - 2026-11-27 09:41&nbsp;&nbsp; [最小二乘进阶](/0006_数理统计_回归分析_最小二乘进阶)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:回归分析 :bookmark:最小二乘进阶
 - 2026-11-27 09:41&nbsp;&nbsp; [高斯分布进阶](/0005_概率论_常见分布_高斯分布进阶)&nbsp;&nbsp; :bookmark:概率论 :bookmark:常见分布 :bookmark:高斯分布进阶
 - 2026-11-27 09:33&nbsp;&nbsp; [norm 范数](/0011_线性代数_norm)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:norm
-- 2026-11-27 09:33&nbsp;&nbsp; [Determinant  行列式](/0003_线性代数_Determinant)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Determinant
 - 2026-11-27 09:33&nbsp;&nbsp; [正交矩阵](/0032_线性代数_Matrix_正交矩阵)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:正交矩阵
 - 2026-11-27 09:33&nbsp;&nbsp; [矩阵的逆](/0031_线性代数_Matrix_逆)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:逆
 - 2026-11-27 09:33&nbsp;&nbsp; [矩阵的秩](/0029_线性代数_Matrix_秩)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:秩
