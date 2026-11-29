@@ -3,7 +3,7 @@
 | Title     | 线性代数 Matrix 范数与条件数                                 |
 | --------- | -------------------------------------------------- |
 | Created @ | `2026-11-24T14:42:27Z`                             |
-| Updated @ | `2026-11-27T01:51:06Z`                             |
+| Updated @ | `2026-11-29T11:32:18Z`                             |
 | Labels    | \`\`                                               |
 | Edit @    | [here](https://github.com/junxnone/math/issues/45) |
 
@@ -96,7 +96,7 @@ A\\mathbf{x}=A^\\top\\mathbf{b}$（见 [矩阵分解](/0040_线性代数_Matrix_
 
   - 权重衰减、谱归一化：约束权重矩阵的 Frobenius 范数或谱范数，控制模型的 Lipschitz 常数
   - 条件数决定梯度下降的收敛速度：Hessian 条件数越大，收敛越慢，这是预处理与批归一化的动机，见
-    [一阶方法与随机梯度](https://github.com/junxnone/math/issues/81)
+    [一阶方法与随机梯度](0081_优化理论_一阶方法与随机梯度.md)
   - 梯度裁剪：限制梯度的范数
 
 ## 常见误区
