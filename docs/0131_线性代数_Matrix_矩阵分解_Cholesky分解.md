@@ -2,14 +2,14 @@
 Title | 线性代数 Matrix 矩阵分解 Cholesky分解
 -- | --
 Created @ | `2026-11-27T02:43:03Z`
-Updated @| `2026-11-27T02:47:44Z`
+Updated @| `2026-11-29T11:50:50Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/math/issues/131)
 
 ---
 # Cholesky分解
 
-Cholesky 分解把**对称正定矩阵**写成「下三角矩阵 × 它的转置」，是 LU 分解在对称正定情形下的特化：计算量约少一半、不需要主元选取、数值上很稳定。总览见 [矩阵分解](https://github.com/junxnone/math/issues/40)，对称正定见 [对称正定与二次型](https://github.com/junxnone/math/issues/41)。
+Cholesky 分解把**对称正定矩阵**写成「下三角矩阵 × 它的转置」，是 LU 分解在对称正定情形下的特化：计算量约少一半、不需要主元选取、数值上很稳定。总览见 [矩阵分解](0040_线性代数_Matrix_矩阵分解.md)，对称正定见 [对称正定与二次型](0041_线性代数_Matrix_对称正定与二次型.md)。
 
 ## 概念关系图
 
@@ -48,7 +48,7 @@ $$
 | 是否需要主元 | 需要（稳定性） | 不需要 |
 | 存储 | $L$ 与 $U$ | 只需 $L$ |
 
-表中：对比结论：只要矩阵对称正定（如协方差矩阵、核矩阵、$A^\top A$），优先用 Cholesky，见 [LU分解](https://github.com/junxnone/math/issues/129)。
+表中：对比结论：只要矩阵对称正定（如协方差矩阵、核矩阵、$A^\top A$），优先用 Cholesky，见 [LU分解](0129_线性代数_Matrix_矩阵分解_LU分解.md)。
 
 ## 主要用途
 
@@ -60,7 +60,7 @@ $$
 \ln\det A=2\sum_{i}\ln\ell_{ii}
 $$
 
-其中：$\det A=(\prod_i\ell_{ii})^2$；用对数避免数值溢出，高斯分布对数似然中的 $\ln\lvert\Sigma\rvert$ 就这样计算，见 [高斯分布进阶](https://github.com/junxnone/math/issues/5)。
+其中：$\det A=(\prod_i\ell_{ii})^2$；用对数避免数值溢出，高斯分布对数似然中的 $\ln\lvert\Sigma\rvert$ 就这样计算，见 [高斯分布进阶](0005_概率论_常见分布_高斯分布进阶.md)。
 
 **3. 高斯采样**：
 
@@ -72,7 +72,7 @@ $$
 
 ## 在机器学习中的作用
 
-- 高斯过程：对核矩阵 $K+\sigma^2I$ 做 Cholesky 求预测与对数边缘似然，见 [高斯过程进阶](https://github.com/junxnone/math/issues/20)
+- 高斯过程：对核矩阵 $K+\sigma^2I$ 做 Cholesky 求预测与对数边缘似然，见 [高斯过程进阶](0020_概率论_随机过程初步_高斯过程进阶.md)
 - 多元高斯采样、变分推断中的重参数化；卡尔曼滤波中协方差的平方根形式
 - 判断矩阵是否正定（Hessian、协方差估计）
 
