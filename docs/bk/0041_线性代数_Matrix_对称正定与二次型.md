@@ -3,7 +3,7 @@
 | Title     | 线性代数 Matrix 对称正定与二次型                               |
 | --------- | -------------------------------------------------- |
 | Created @ | `2026-11-24T14:42:18Z`                             |
-| Updated @ | `2026-11-27T02:07:22Z`                             |
+| Updated @ | `2026-11-29T11:31:03Z`                             |
 | Labels    | \`\`                                               |
 | Edit @    | [here](https://github.com/junxnone/math/issues/41) |
 
@@ -100,10 +100,9 @@ $$ \\mathbf{x}^\\top(A^\\top A)\\mathbf{x}=|A\\mathbf{x}|\_2^2\\ge0 $$
 
 ## 在机器学习中的作用
 
-  - 协方差矩阵、核矩阵（Gram 矩阵）都是对称半正定矩阵，见
-    [高斯过程进阶](https://github.com/junxnone/math/issues/20)
+  - 协方差矩阵、核矩阵（Gram 矩阵）都是对称半正定矩阵，见 [高斯过程进阶](0020_概率论_随机过程初步_高斯过程进阶.md)
   - 优化：Hessian 正定则驻点是严格局部极小，凸函数的 Hessian 半正定，见
-    [凸集与凸函数](https://github.com/junxnone/math/issues/77)、[无约束优化](https://github.com/junxnone/math/issues/78)
+    [凸集与凸函数](0077_优化理论_凸集与凸函数.md)、[无约束优化](0078_优化理论_无约束优化.md)
   - 牛顿法需要 Hessian 正定才能保证下降方向，否则要做修正
 
 ## 常见误区
