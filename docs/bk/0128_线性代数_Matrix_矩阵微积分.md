@@ -3,7 +3,7 @@
 | Title     | 线性代数 Matrix 矩阵微积分                                   |
 | --------- | --------------------------------------------------- |
 | Created @ | `2026-11-27T02:42:51Z`                              |
-| Updated @ | `2026-11-27T02:47:35Z`                              |
+| Updated @ | `2026-11-29T11:50:00Z`                              |
 | Labels    | \`\`                                                |
 | Edit @    | [here](https://github.com/junxnone/math/issues/128) |
 
@@ -13,8 +13,7 @@
 
 矩阵微积分研究**标量、向量、矩阵之间的求导**：损失函数 $\\mathcal{L}(W)$ 对权重矩阵 $W$
 的导数怎么算？它是推导线性回归、神经网络反向传播、PCA、高斯分布极大似然等结果的基本工具。基础的多元微分见
-[多元函数微分](https://github.com/junxnone/math/issues/54)，雅可比矩阵见
-[雅可比矩阵](https://github.com/junxnone/math/issues/44)。
+[多元函数微分](0054_微积分_多元函数微分.md)，雅可比矩阵见 [雅可比矩阵](0044_线性代数_Matrix_雅可比矩阵.md)。
 
 ## 概念关系图
 
@@ -55,16 +54,16 @@ x\_1}&\\cdots&\\dfrac{\\partial f}{\\partial x\_n}\\end{bmatrix}\\ \\
 
 设 $\\mathbf{a},\\mathbf{b},\\mathbf{x}$ 为向量，$A,B,X$ 为矩阵（与求导变量无关的视为常数）：
 
-| 函数                                             | 导数                                     | 说明                                                                                    |
-| ---------------------------------------------- | -------------------------------------- | ------------------------------------------------------------------------------------- |
-| $\\mathbf{a}^{\\top}\\mathbf{x}$               | $\\mathbf{a}$                          | 线性函数的梯度是系数向量                                                                          |
-| $\\mathbf{x}^{\\top}A\\mathbf{x}$              | $(A+A^{\\top})\\mathbf{x}$             | 二次型；$A$ 对称时为 $2A\\mathbf{x}$，见 [对称正定与二次型](https://github.com/junxnone/math/issues/41) |
-| $\\lVert\\mathbf{x}\\rVert\_2^2$               | $2\\mathbf{x}$                         | 平方 $L\_2$ 范数，见 [范数](https://github.com/junxnone/math/issues/11)                       |
-| $\\lVert A\\mathbf{x}-\\mathbf{b}\\rVert\_2^2$ | $2A^{\\top}(A\\mathbf{x}-\\mathbf{b})$ | 最小二乘目标，令其为 0 得正规方程，见 [最小二乘进阶](https://github.com/junxnone/math/issues/6)              |
-| $\\operatorname{tr}(AX)$                       | $A^{\\top}$                            | 迹的线性，见 [矩阵的迹](https://github.com/junxnone/math/issues/37)                             |
-| $\\operatorname{tr}(X^{\\top}AX)$              | $(A+A^{\\top})X$                       | 矩阵二次型                                                                                 |
-| $\\ln\\lvert\\det X\\rvert$                    | $X^{-\\top}$                           | 高斯分布的对数似然中出现                                                                          |
-| $\\det X$                                      | $\\det(X),X^{-\\top}$                  | 行列式的导数                                                                                |
+| 函数                                             | 导数                                     | 说明                                                                      |
+| ---------------------------------------------- | -------------------------------------- | ----------------------------------------------------------------------- |
+| $\\mathbf{a}^{\\top}\\mathbf{x}$               | $\\mathbf{a}$                          | 线性函数的梯度是系数向量                                                            |
+| $\\mathbf{x}^{\\top}A\\mathbf{x}$              | $(A+A^{\\top})\\mathbf{x}$             | 二次型；$A$ 对称时为 $2A\\mathbf{x}$，见 [对称正定与二次型](0041_线性代数_Matrix_对称正定与二次型.md) |
+| $\\lVert\\mathbf{x}\\rVert\_2^2$               | $2\\mathbf{x}$                         | 平方 $L\_2$ 范数，见 [范数](0011_线性代数_norm.md)                                  |
+| $\\lVert A\\mathbf{x}-\\mathbf{b}\\rVert\_2^2$ | $2A^{\\top}(A\\mathbf{x}-\\mathbf{b})$ | 最小二乘目标，令其为 0 得正规方程，见 [最小二乘进阶](0006_数理统计_回归分析_最小二乘进阶.md)                 |
+| $\\operatorname{tr}(AX)$                       | $A^{\\top}$                            | 迹的线性，见 [矩阵的迹](0037_线性代数_Matrix_迹.md)                                    |
+| $\\operatorname{tr}(X^{\\top}AX)$              | $(A+A^{\\top})X$                       | 矩阵二次型                                                                   |
+| $\\ln\\lvert\\det X\\rvert$                    | $X^{-\\top}$                           | 高斯分布的对数似然中出现                                                            |
+| $\\det X$                                      | $\\det(X),X^{-\\top}$                  | 行列式的导数                                                                  |
 
 表中：$X^{-\\top}=(X^{-1})^{\\top}$；对比结论：绝大多数公式都可以由「线性」「二次型」「迹」「行列式」这几类基本公式组合得到。
 
@@ -79,7 +78,7 @@ f}{\\partial\\mathbf{y}}=J\_{g}^{\\top},\\nabla\_{\\mathbf{y}}f $$
 其中：$J\_g=\\partial\\mathbf{y}/\\partial\\mathbf{x}$ 是 $\\mathbf{g}$
 的雅可比矩阵；上游梯度 $\\nabla\_{\\mathbf{y}}f$ 乘以雅可比矩阵的转置得到对
 $\\mathbf{x}$ 的梯度。这正是**反向传播**每一层所做的事：把「损失对输出的梯度」左乘 $J^\\top$ 传到输入，见
-[自动微分](https://github.com/junxnone/math/issues/152)。
+[自动微分](0152_数值计算_数值微分与积分_自动微分.md)。
 
 ## 迹技巧
 
@@ -101,7 +100,7 @@ df=\\operatorname{tr}\\bigl(G^{\\top}dX\\bigr)\\ \\Longrightarrow\\
   - 多元高斯的极大似然：对 $\\ln p=-\\tfrac
     n2\\ln\\lvert\\Sigma\\rvert-\\tfrac12\\sum(\\mathbf{x}\_i-\\boldsymbol\\mu)^\\top\\Sigma^{-1}(\\mathbf{x}\_i-\\boldsymbol\\mu)+C$
     关于 $\\boldsymbol\\mu$、$\\Sigma$ 求导，得到样本均值与样本协方差，见
-    [高斯分布进阶](https://github.com/junxnone/math/issues/5)
+    [高斯分布进阶](0005_概率论_常见分布_高斯分布进阶.md)
 
 ## 在机器学习中的作用
 
@@ -110,8 +109,7 @@ df=\\operatorname{tr}\\bigl(G^{\\top}dX\\bigr)\\ \\Longrightarrow\\
     Y$，$\\partial\\mathcal{L}/\\partial
     X=\\partial\\mathcal{L}/\\partial Y;W^{\\top}$
   - 各类矩阵参数模型（PCA、矩阵分解、线性判别）的优化条件都是矩阵导数为零
-  - 二阶方法需要 Hessian，见
-    [二阶方法与拟牛顿](https://github.com/junxnone/math/issues/82)
+  - 二阶方法需要 Hessian，见 [二阶方法与拟牛顿](0082_优化理论_二阶方法与拟牛顿.md)
 
 ## 常见误区
 
