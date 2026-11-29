@@ -2,7 +2,7 @@
 Title | 线性代数 Matrix
 -- | --
 Created @ | `2022-04-19T11:36:53Z`
-Updated @| `2026-11-27T01:46:11Z`
+Updated @| `2026-11-29T11:22:40Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/math/issues/4)
 
@@ -39,14 +39,14 @@ flowchart LR
 
 | 基本量 | 记号 | 含义 | 文章 |
 | --- | --- | --- | --- |
-| 转置 | $A^\top$ | 行列互换 | [矩阵转置](https://github.com/junxnone/math/issues/30) |
-| 逆 | $A^{-1}$ | $AA^{-1}=I$ | [矩阵的逆](https://github.com/junxnone/math/issues/31) |
-| 秩 | $\operatorname{rank}(A)$ | 线性无关行（列）的最大个数 | [矩阵的秩](https://github.com/junxnone/math/issues/29) |
-| 迹 | $\operatorname{tr}(A)$ | 对角线元素之和，等于特征值之和 | [迹](https://github.com/junxnone/math/issues/37) |
-| 行列式 | $\det A$ | 变换的体积缩放因子 | [行列式](https://github.com/junxnone/math/issues/3) |
-| 雅可比矩阵 | $J$ | 多元向量函数的局部线性化 | [雅可比矩阵](https://github.com/junxnone/math/issues/44) |
+| 转置 | $A^\top$ | 行列互换 | [矩阵转置](0030_线性代数_Matrix_转置.md) |
+| 逆 | $A^{-1}$ | $AA^{-1}=I$ | [矩阵的逆](0031_线性代数_Matrix_逆.md) |
+| 秩 | $\operatorname{rank}(A)$ | 线性无关行（列）的最大个数 | [矩阵的秩](0029_线性代数_Matrix_秩.md) |
+| 迹 | $\operatorname{tr}(A)$ | 对角线元素之和，等于特征值之和 | [迹](0037_线性代数_Matrix_迹.md) |
+| 行列式 | $\det A$ | 变换的体积缩放因子 | [行列式](0003_线性代数_Determinant.md) |
+| 雅可比矩阵 | $J$ | 多元向量函数的局部线性化 | [雅可比矩阵](0044_线性代数_Matrix_雅可比矩阵.md) |
 
-表中：对比结论：这些量从不同侧面刻画矩阵，可逆性可以由行列式非零、满秩、特征值非零等价地判断，见 [矩阵的逆](https://github.com/junxnone/math/issues/31)。
+表中：对比结论：这些量从不同侧面刻画矩阵，可逆性可以由行列式非零、满秩、特征值非零等价地判断，见 [矩阵的逆](0031_线性代数_Matrix_逆.md)。
 
 ## 运算
 - 加减
@@ -59,9 +59,9 @@ flowchart LR
 | --- | --- | --- | --- | --- |
 | 加减 | $A\pm B$ | 同形 | 同形，逐元素 | |
 | 数乘 | $kA$ | 无 | 同形 | |
-| 矩阵乘积 | $AB$ | $A$ 列数 = $B$ 行数 | $m\times p$ | [矩阵乘积](https://github.com/junxnone/math/issues/27) |
-| 哈达玛积 | $A\circ B$ | 同形 | 同形，逐元素相乘 | [哈达玛乘积](https://github.com/junxnone/math/issues/28) |
-| 克罗内克积 | $A\otimes B$ | 任意 | $mp\times nq$ | [克罗内克积](https://github.com/junxnone/math/issues/26) |
+| 矩阵乘积 | $AB$ | $A$ 列数 = $B$ 行数 | $m\times p$ | [矩阵乘积](0027_线性代数_Matrix_矩阵乘积.md) |
+| 哈达玛积 | $A\circ B$ | 同形 | 同形，逐元素相乘 | [哈达玛乘积](0028_线性代数_Matrix_哈达玛乘积.md) |
+| 克罗内克积 | $A\otimes B$ | 任意 | $mp\times nq$ | [克罗内克积](0026_线性代数_Matrix_克罗内克积.md) |
 
 表中：对比结论：只有矩阵乘积对应线性变换的复合，其余是「逐元素」或「分块放大」的运算。
 
@@ -70,19 +70,19 @@ flowchart LR
 | 类型 | 条件 | 性质 |
 | --- | --- | --- |
 | 对称矩阵 | $A=A^\top$ | 特征值为实数，可正交对角化 |
-| 正交矩阵 | $A^\top A=I$ | 保长度、保夹角，见 [正交矩阵](https://github.com/junxnone/math/issues/32) |
+| 正交矩阵 | $A^\top A=I$ | 保长度、保夹角，见 [正交矩阵](0032_线性代数_Matrix_正交矩阵.md) |
 | 对角矩阵 | 非对角元素为 0 | 乘法、求逆、幂都很简单 |
 | 三角矩阵 | 对角线以下（或以上）为 0 | 行列式为对角线元素之积；LU 分解的基本形状 |
-| 正定矩阵 | $x^\top Ax>0\ (x\ne0)$ | 对应二次型的「碗形」，见 [对称正定与二次型](https://github.com/junxnone/math/issues/41) |
+| 正定矩阵 | $x^\top Ax>0\ (x\ne0)$ | 对应二次型的「碗形」，见 [对称正定与二次型](0041_线性代数_Matrix_对称正定与二次型.md) |
 | 置换矩阵 | 每行每列恰有一个 1 | 交换行或列，是正交矩阵 |
-| 幂等矩阵 | $A^2=A$ | 投影矩阵，见 [投影](https://github.com/junxnone/math/issues/42) |
+| 幂等矩阵 | $A^2=A$ | 投影矩阵，见 [投影](0042_线性代数_投影.md) |
 
-表中：对比结论：特殊结构让计算更简单、性质更好，矩阵分解的目标就是把一般矩阵化为这些特殊形式的乘积，见 [矩阵分解](https://github.com/junxnone/math/issues/40)。
+表中：对比结论：特殊结构让计算更简单、性质更好，矩阵分解的目标就是把一般矩阵化为这些特殊形式的乘积，见 [矩阵分解](0040_线性代数_Matrix_矩阵分解.md)。
 
 ## 矩阵的两种角色
 
 - **数据**：$m$ 个样本、$n$ 个特征的数据矩阵；图像是像素矩阵；邻接矩阵表示图
-- **变换**：$x\mapsto Ax$ 把向量线性地映射到另一个空间，矩阵乘积就是变换的复合，见 [线性变换](https://github.com/junxnone/math/issues/39)
+- **变换**：$x\mapsto Ax$ 把向量线性地映射到另一个空间，矩阵乘积就是变换的复合，见 [线性变换](0039_线性代数_线性变换.md)
 
 ## 相关文章
 
