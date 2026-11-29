@@ -3,7 +3,7 @@
 | Title     | 线性代数 Matrix 矩阵分解 非负矩阵分解                             |
 | --------- | --------------------------------------------------- |
 | Created @ | `2026-11-27T02:43:07Z`                              |
-| Updated @ | `2026-11-27T02:47:47Z`                              |
+| Updated @ | `2026-11-29T11:51:07Z`                              |
 | Labels    | \`\`                                                |
 | Edit @    | [here](https://github.com/junxnone/math/issues/132) |
 
@@ -13,8 +13,7 @@
 
 非负矩阵分解（NMF）把一个**非负矩阵**分解为两个非负矩阵的乘积 $V\\approx
 WH$。「非负」约束使得结果只能做**加法组合**，因此得到的因子往往可解释为「部分」（主题、笔画、基因模块）。总览见
-[矩阵分解](https://github.com/junxnone/math/issues/40)，与 SVD 的对比见
-[SVD](https://github.com/junxnone/math/issues/12)。
+[矩阵分解](0040_线性代数_Matrix_矩阵分解.md)，与 SVD 的对比见 [SVD](0012_线性代数_SVD.md)。
 
 ## 概念关系图
 
@@ -50,7 +49,7 @@ D\_{KL}(V,\\Vert,WH)=\\sum\_{ij}\\Bigl(V\_{ij}\\ln\\frac{V\_{ij}}{(WH)*{ij}}-V*{
 $$
 
 其中：第一种是 Frobenius 范数的平方误差（高斯噪声假设），第二种是广义 KL 散度（泊松噪声假设，适合计数数据），见
-[范数](https://github.com/junxnone/math/issues/11)、[互信息与KL散度](https://github.com/junxnone/math/issues/86)。该问题关于
+[范数](0011_线性代数_norm.md)、[互信息与KL散度](0086_信息论_互信息与KL散度.md)。该问题关于
 $(W,H)$ 联合**非凸**，但固定一个因子时关于另一个是凸的，因此可交替优化。
 
 ## 乘性更新规则（Lee & Seung）
@@ -61,7 +60,7 @@ $$ H\\leftarrow H\\circ\\frac{W^{\\top}V}{W^{\\top}WH},\\qquad
 W\\leftarrow W\\circ\\frac{VH^{\\top}}{WHH^{\\top}} $$
 
 其中：$\\circ$ 与除法都是逐元素运算（哈达玛积，见
-[哈达玛乘积](https://github.com/junxnone/math/issues/28)）；从非负初值出发，乘以非负比值可保持非负；更新使目标函数单调不增，收敛到局部极小。
+[哈达玛乘积](0028_线性代数_Matrix_哈达玛乘积.md)）；从非负初值出发，乘以非负比值可保持非负；更新使目标函数单调不增，收敛到局部极小。
 
 ## 与 SVD / PCA 对比
 
