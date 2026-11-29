@@ -166,6 +166,7 @@
 
 #### **Updated**
 
+- 2026-11-29 19:49&nbsp;&nbsp; [图神经网络基础](/0127_图论_图神经网络基础)&nbsp;&nbsp; :bookmark:图论 :bookmark:图神经网络基础
 - 2026-11-29 19:49&nbsp;&nbsp; [随机图与复杂网络](/0126_图论_随机图与复杂网络)&nbsp;&nbsp; :bookmark:图论 :bookmark:随机图与复杂网络
 - 2026-11-29 19:49&nbsp;&nbsp; [NP难问题](/0125_图论_NP难问题)&nbsp;&nbsp; :bookmark:图论 :bookmark:NP难问题
 - 2026-11-29 19:48&nbsp;&nbsp; [谱图论](/0124_图论_谱图论)&nbsp;&nbsp; :bookmark:图论 :bookmark:谱图论
@@ -304,7 +305,6 @@
 - 2026-11-27 10:08&nbsp;&nbsp; [概率论](/0059_概率论)&nbsp;&nbsp; :bookmark:概率论
 - 2026-11-27 10:07&nbsp;&nbsp; [微积分](/0048_微积分)&nbsp;&nbsp; :bookmark:微积分
 - 2026-11-27 10:06&nbsp;&nbsp; [线性代数](/0025_线性代数)&nbsp;&nbsp; :bookmark:线性代数
-- 2026-11-27 10:03&nbsp;&nbsp; [图神经网络基础](/0127_图论_图神经网络基础)&nbsp;&nbsp; :bookmark:图论 :bookmark:图神经网络基础
 - 2026-11-27 10:03&nbsp;&nbsp; [平面图](/0123_图论_平面图)&nbsp;&nbsp; :bookmark:图论 :bookmark:平面图
 - 2026-11-27 10:02&nbsp;&nbsp; [匹配](/0120_图论_匹配)&nbsp;&nbsp; :bookmark:图论 :bookmark:匹配
 - 2026-11-27 09:59&nbsp;&nbsp; [采样定理](/0103_信号与傅里叶变换_采样定理)&nbsp;&nbsp; :bookmark:信号与傅里叶变换 :bookmark:采样定理
