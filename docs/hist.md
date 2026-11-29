@@ -166,6 +166,8 @@
 
 #### **Updated**
 
+- 2026-11-29 19:50&nbsp;&nbsp; [Cholesky分解](/0131_线性代数_Matrix_矩阵分解_Cholesky分解)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:矩阵分解 :bookmark:Cholesky分解
+- 2026-11-29 19:50&nbsp;&nbsp; [QR分解](/0130_线性代数_Matrix_矩阵分解_QR分解)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:矩阵分解 :bookmark:QR分解
 - 2026-11-29 19:50&nbsp;&nbsp; [LU分解](/0129_线性代数_Matrix_矩阵分解_LU分解)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:矩阵分解 :bookmark:LU分解
 - 2026-11-29 19:50&nbsp;&nbsp; [矩阵微积分](/0128_线性代数_Matrix_矩阵微积分)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:矩阵微积分
 - 2026-11-29 19:49&nbsp;&nbsp; [图神经网络基础](/0127_图论_图神经网络基础)&nbsp;&nbsp; :bookmark:图论 :bookmark:图神经网络基础
@@ -297,8 +299,6 @@
 - 2026-11-27 10:48&nbsp;&nbsp; [希尔伯特空间与核方法](/0134_线性代数_向量空间_希尔伯特空间与核方法)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:向量空间 :bookmark:希尔伯特空间与核方法
 - 2026-11-27 10:47&nbsp;&nbsp; [矩阵函数与矩阵指数](/0133_线性代数_Matrix_矩阵函数与矩阵指数)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:矩阵函数与矩阵指数
 - 2026-11-27 10:47&nbsp;&nbsp; [非负矩阵分解](/0132_线性代数_Matrix_矩阵分解_非负矩阵分解)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:矩阵分解 :bookmark:非负矩阵分解
-- 2026-11-27 10:47&nbsp;&nbsp; [Cholesky分解](/0131_线性代数_Matrix_矩阵分解_Cholesky分解)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:矩阵分解 :bookmark:Cholesky分解
-- 2026-11-27 10:47&nbsp;&nbsp; [QR分解](/0130_线性代数_Matrix_矩阵分解_QR分解)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:矩阵分解 :bookmark:QR分解
 - 2026-11-27 10:09&nbsp;&nbsp; [离散数学](/0091_离散数学)&nbsp;&nbsp; :bookmark:离散数学
 - 2026-11-27 10:09&nbsp;&nbsp; [互信息与 KL 散度](/0086_信息论_互信息与KL散度)&nbsp;&nbsp; :bookmark:信息论 :bookmark:互信息与KL散度
 - 2026-11-27 10:08&nbsp;&nbsp; [优化理论](/0076_优化理论)&nbsp;&nbsp; :bookmark:优化理论
