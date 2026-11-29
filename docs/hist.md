@@ -166,6 +166,8 @@
 
 #### **Updated**
 
+- 2026-11-29 19:58&nbsp;&nbsp; [纠错码](/0158_信息论_信道容量_纠错码)&nbsp;&nbsp; :bookmark:信息论 :bookmark:信道容量 :bookmark:纠错码
+- 2026-11-29 19:58&nbsp;&nbsp; [信息瓶颈与率失真](/0157_信息论_信息瓶颈与率失真)&nbsp;&nbsp; :bookmark:信息论 :bookmark:信息瓶颈与率失真
 - 2026-11-29 19:58&nbsp;&nbsp; [微分几何初步](/0156_微积分_微分几何初步)&nbsp;&nbsp; :bookmark:微积分 :bookmark:微分几何初步
 - 2026-11-29 19:57&nbsp;&nbsp; [复变函数初步](/0155_微积分_复变函数初步)&nbsp;&nbsp; :bookmark:微积分 :bookmark:复变函数初步
 - 2026-11-29 19:57&nbsp;&nbsp; [变分法](/0154_微积分_变分法)&nbsp;&nbsp; :bookmark:微积分 :bookmark:变分法
@@ -297,8 +299,6 @@
 - 2026-11-28 22:28&nbsp;&nbsp; [Math RoadMap](/0161_RoadMap)&nbsp;&nbsp; :bookmark:RoadMap
 - 2026-11-27 10:57&nbsp;&nbsp; [随机算法与哈希](/0160_离散数学_随机算法与哈希)&nbsp;&nbsp; :bookmark:离散数学 :bookmark:随机算法与哈希
 - 2026-11-27 10:57&nbsp;&nbsp; [PageRank](/0159_图论_谱图论_PageRank)&nbsp;&nbsp; :bookmark:图论 :bookmark:谱图论 :bookmark:PageRank
-- 2026-11-27 10:57&nbsp;&nbsp; [纠错码](/0158_信息论_信道容量_纠错码)&nbsp;&nbsp; :bookmark:信息论 :bookmark:信道容量 :bookmark:纠错码
-- 2026-11-27 10:57&nbsp;&nbsp; [信息瓶颈与率失真](/0157_信息论_信息瓶颈与率失真)&nbsp;&nbsp; :bookmark:信息论 :bookmark:信息瓶颈与率失真
 - 2026-11-27 10:09&nbsp;&nbsp; [离散数学](/0091_离散数学)&nbsp;&nbsp; :bookmark:离散数学
 - 2026-11-27 10:09&nbsp;&nbsp; [互信息与 KL 散度](/0086_信息论_互信息与KL散度)&nbsp;&nbsp; :bookmark:信息论 :bookmark:互信息与KL散度
 - 2026-11-27 10:08&nbsp;&nbsp; [优化理论](/0076_优化理论)&nbsp;&nbsp; :bookmark:优化理论
