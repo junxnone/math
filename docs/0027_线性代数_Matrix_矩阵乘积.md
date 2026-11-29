@@ -2,7 +2,7 @@
 Title | 线性代数 Matrix 矩阵乘积
 -- | --
 Created @ | `2025-01-14T07:02:28Z`
-Updated @| `2026-11-27T01:33:03Z`
+Updated @| `2026-11-29T11:28:19Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/math/issues/27)
 
@@ -26,7 +26,7 @@ Edit @| [here](https://github.com/junxnone/math/issues/27)
 - **转置：** $(AB)^T=B^TA^T$；**逆：** 若 $A,B$ 可逆，$(AB)^{-1}=B^{-1}A^{-1}$
 - **单位元：** $AI=IA=A$
 
-> 原文档此处误用了 $\circ$ 符号（$\circ$ 通常表示哈达玛积，见 [哈达玛乘积](https://github.com/junxnone/math/issues/28)），这里已改为普通乘积。
+> 原文档此处误用了 $\circ$ 符号（$\circ$ 通常表示哈达玛积，见 [哈达玛乘积](0028_线性代数_Matrix_哈达玛乘积.md)），这里已改为普通乘积。
 
 ## 例子
 
@@ -89,7 +89,7 @@ $$
 
 ## 与线性变换、特殊矩阵
 
-- 矩阵是线性变换的表示，$AB$ 对应「先作用 $B$，再作用 $A$」的**复合变换**，所以顺序不能交换，见 [线性变换](https://github.com/junxnone/math/issues/39)
+- 矩阵是线性变换的表示，$AB$ 对应「先作用 $B$，再作用 $A$」的**复合变换**，所以顺序不能交换，见 [线性变换](0039_线性代数_线性变换.md)
 - 对角矩阵左乘缩放行，右乘缩放列；单位矩阵是乘法的单位元；正交矩阵相乘仍是正交矩阵
 
 ## 计算量
@@ -101,12 +101,12 @@ $$
 | 运算 | 符号 | 形状要求 | 结果 |
 | --- | --- | --- | --- |
 | 矩阵乘积 | $AB$ | $A$ 的列数 = $B$ 的行数 | $m\times p$ |
-| 哈达玛积 | $A\circ B$ | 两者同形 | 同形，逐元素相乘，见 [哈达玛乘积](https://github.com/junxnone/math/issues/28) |
-| 克罗内克积 | $A\otimes B$ | 任意 | $mp\times nq$，见 [克罗内克积](https://github.com/junxnone/math/issues/26) |
+| 哈达玛积 | $A\circ B$ | 两者同形 | 同形，逐元素相乘，见 [哈达玛乘积](0028_线性代数_Matrix_哈达玛乘积.md) |
+| 克罗内克积 | $A\otimes B$ | 任意 | $mp\times nq$，见 [克罗内克积](0026_线性代数_Matrix_克罗内克积.md) |
 
 表中：对比结论：三种「乘积」含义完全不同，使用时要看清符号。
 
 ## 相关文章
 
-- [矩阵](https://github.com/junxnone/math/issues/4)、[转置](https://github.com/junxnone/math/issues/30)、[矩阵的逆](https://github.com/junxnone/math/issues/31)、[线性变换](https://github.com/junxnone/math/issues/39)
+- [矩阵](0004_线性代数_Matrix.md)、[转置](0030_线性代数_Matrix_转置.md)、[矩阵的逆](0031_线性代数_Matrix_逆.md)、[线性变换](0039_线性代数_线性变换.md)
 
