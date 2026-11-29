@@ -166,6 +166,7 @@
 
 #### **Updated**
 
+- 2026-11-29 19:55&nbsp;&nbsp; [变分推断](/0146_数理统计_贝叶斯统计_变分推断)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:贝叶斯统计 :bookmark:变分推断
 - 2026-11-29 19:54&nbsp;&nbsp; [蒙特卡洛与MCMC](/0145_数理统计_贝叶斯统计_MCMC采样)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:贝叶斯统计 :bookmark:MCMC采样
 - 2026-11-29 19:54&nbsp;&nbsp; [EM算法](/0144_数理统计_点估计_EM算法)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:点估计 :bookmark:EM算法
 - 2026-11-29 19:54&nbsp;&nbsp; [马尔可夫决策过程](/0143_概率论_随机过程初步_马尔可夫决策过程)&nbsp;&nbsp; :bookmark:概率论 :bookmark:随机过程初步 :bookmark:马尔可夫决策过程
@@ -298,7 +299,6 @@
 - 2026-11-27 10:54&nbsp;&nbsp; [ADMM](/0149_优化理论_约束优化与对偶_ADMM)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:约束优化与对偶 :bookmark:ADMM
 - 2026-11-27 10:54&nbsp;&nbsp; [拉普拉斯变换与Z变换](/0148_信号与傅里叶变换_拉普拉斯变换与Z变换)&nbsp;&nbsp; :bookmark:信号与傅里叶变换 :bookmark:拉普拉斯变换与Z变换
 - 2026-11-27 10:54&nbsp;&nbsp; [卡尔曼滤波](/0147_信号与傅里叶变换_滤波器_卡尔曼滤波)&nbsp;&nbsp; :bookmark:信号与傅里叶变换 :bookmark:滤波器 :bookmark:卡尔曼滤波
-- 2026-11-27 10:51&nbsp;&nbsp; [变分推断](/0146_数理统计_贝叶斯统计_变分推断)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:贝叶斯统计 :bookmark:变分推断
 - 2026-11-27 10:09&nbsp;&nbsp; [离散数学](/0091_离散数学)&nbsp;&nbsp; :bookmark:离散数学
 - 2026-11-27 10:09&nbsp;&nbsp; [互信息与 KL 散度](/0086_信息论_互信息与KL散度)&nbsp;&nbsp; :bookmark:信息论 :bookmark:互信息与KL散度
 - 2026-11-27 10:08&nbsp;&nbsp; [优化理论](/0076_优化理论)&nbsp;&nbsp; :bookmark:优化理论
