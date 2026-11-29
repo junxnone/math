@@ -166,6 +166,9 @@
 
 #### **Updated**
 
+- 2026-11-29 19:25&nbsp;&nbsp; [四元数与三维旋转进阶](/0016_线性代数_线性变换_四元数与三维旋转进阶)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:线性变换 :bookmark:四元数与三维旋转进阶
+- 2026-11-29 19:25&nbsp;&nbsp; [RANSAC进阶](/0015_数值计算_插值与拟合_RANSAC进阶)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:插值与拟合 :bookmark:RANSAC进阶
+- 2026-11-29 19:25&nbsp;&nbsp; [模拟退火进阶](/0014_优化理论_非凸优化_模拟退火进阶)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:非凸优化 :bookmark:模拟退火进阶
 - 2026-11-29 19:24&nbsp;&nbsp; [随机过程进阶](/0013_概率论_随机过程初步_随机过程进阶)&nbsp;&nbsp; :bookmark:概率论 :bookmark:随机过程初步 :bookmark:随机过程进阶
 - 2026-11-29 19:24&nbsp;&nbsp; [SVD](/0012_线性代数_SVD)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:SVD
 - 2026-11-29 19:24&nbsp;&nbsp; [norm 范数](/0011_线性代数_norm)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:norm
@@ -310,9 +313,6 @@
 - 2026-11-27 09:42&nbsp;&nbsp; [拉格朗日乘数法进阶](/0019_微积分_极值与拉格朗日乘数_拉格朗日乘数法进阶)&nbsp;&nbsp; :bookmark:微积分 :bookmark:极值与拉格朗日乘数 :bookmark:拉格朗日乘数法进阶
 - 2026-11-27 09:42&nbsp;&nbsp; [马尔可夫过程进阶](/0018_概率论_随机过程初步_马尔可夫过程进阶)&nbsp;&nbsp; :bookmark:概率论 :bookmark:随机过程初步 :bookmark:马尔可夫过程进阶
 - 2026-11-27 09:41&nbsp;&nbsp; [四叉树与八叉树进阶](/0017_图论_树_四叉树与八叉树进阶)&nbsp;&nbsp; :bookmark:图论 :bookmark:树 :bookmark:四叉树与八叉树进阶
-- 2026-11-27 09:41&nbsp;&nbsp; [四元数与三维旋转进阶](/0016_线性代数_线性变换_四元数与三维旋转进阶)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:线性变换 :bookmark:四元数与三维旋转进阶
-- 2026-11-27 09:41&nbsp;&nbsp; [RANSAC进阶](/0015_数值计算_插值与拟合_RANSAC进阶)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:插值与拟合 :bookmark:RANSAC进阶
-- 2026-11-27 09:41&nbsp;&nbsp; [模拟退火进阶](/0014_优化理论_非凸优化_模拟退火进阶)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:非凸优化 :bookmark:模拟退火进阶
 - 2026-11-27 09:33&nbsp;&nbsp; [正交矩阵](/0032_线性代数_Matrix_正交矩阵)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:正交矩阵
 - 2026-11-27 09:33&nbsp;&nbsp; [矩阵的逆](/0031_线性代数_Matrix_逆)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:逆
 - 2026-11-27 09:33&nbsp;&nbsp; [矩阵的秩](/0029_线性代数_Matrix_秩)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:秩
