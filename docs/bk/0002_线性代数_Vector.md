@@ -3,7 +3,7 @@
 | Title     | 线性代数 Vector                                       |
 | --------- | ------------------------------------------------- |
 | Created @ | `2022-02-22T09:24:37Z`                            |
-| Updated @ | `2026-11-27T01:32:58Z`                            |
+| Updated @ | `2026-11-29T11:22:07Z`                            |
 | Labels    | \`\`                                              |
 | Edit @    | [here](https://github.com/junxnone/math/issues/2) |
 
@@ -22,8 +22,7 @@ a=\\begin{bmatrix}a\_1\\a\_2\\vdots\\a\_n\\end{bmatrix}\\in\\mathbb{R}^{n},\\qqu
 其中：
 
   - $a$：$n$ 维列向量；$a\_i$：第 $i$ 个分量；$\\mathbb{R}^n$：$n$ 维实向量空间
-  - $\\lVert a\\rVert$：向量的模（长度），即欧氏范数，详见
-    [范数](https://github.com/junxnone/math/issues/11)
+  - $\\lVert a\\rVert$：向量的模（长度），即欧氏范数，详见 [范数](0011_线性代数_norm.md)
   - 模为 1 的向量称为单位向量；任意非零向量除以自身的模得到同方向的单位向量 $\\hat a=a/\\lVert a\\rVert$
 
 基本运算：
@@ -103,8 +102,8 @@ $$ a\\cdot(b\\times c)=\\det\\begin{bmatrix}a\&b\&c\\end{bmatrix} $$
   - 相似度：嵌入向量之间的点乘或余弦相似度，是检索、注意力 $QK^\\top$ 的基础
   - 线性模型：预测 $w^\\top x+b$ 就是权重向量与特征向量的点乘
   - 正交与独立：两个向量正交意味着互不包含对方的方向信息，见
-    [线性相关无关](https://github.com/junxnone/math/issues/24)、[投影](https://github.com/junxnone/math/issues/42)
+    [线性相关无关](0024_线性代数_线性相关无关.md)、[投影](0042_线性代数_投影.md)
 
 ## 相关文章
 
-  - [范数](https://github.com/junxnone/math/issues/11)、[矩阵](https://github.com/junxnone/math/issues/4)、[向量空间](https://github.com/junxnone/math/issues/34)、[线性相关无关](https://github.com/junxnone/math/issues/24)
+  - [范数](0011_线性代数_norm.md)、[矩阵](0004_线性代数_Matrix.md)、[向量空间](0034_线性代数_向量空间.md)、[线性相关无关](0024_线性代数_线性相关无关.md)
