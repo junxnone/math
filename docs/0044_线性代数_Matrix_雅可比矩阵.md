@@ -2,7 +2,7 @@
 Title | 线性代数 Matrix 雅可比矩阵
 -- | --
 Created @ | `2026-11-24T14:42:25Z`
-Updated @| `2026-11-27T02:07:31Z`
+Updated @| `2026-11-29T11:32:02Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/math/issues/44)
 
@@ -92,7 +92,7 @@ $$
 | 概念 | 对象 | 形状 | 含义 |
 | --- | --- | --- | --- |
 | 导数 $f'(x)$ | $\mathbb{R}\to\mathbb{R}$ | $1\times1$ | 切线斜率 |
-| 梯度 $\nabla f$ | $\mathbb{R}^n\to\mathbb{R}$ | $n\times1$（或 $1\times n$） | 最陡上升方向，见 [梯度与方向导数进阶](https://github.com/junxnone/math/issues/9) |
+| 梯度 $\nabla f$ | $\mathbb{R}^n\to\mathbb{R}$ | $n\times1$（或 $1\times n$） | 最陡上升方向，见 [梯度与方向导数进阶](0009_微积分_多元函数微分_梯度与方向导数进阶.md) |
 | 雅可比矩阵 $J$ | $\mathbb{R}^n\to\mathbb{R}^m$ | $m\times n$ | 局部最佳线性映射 |
 | Hessian 矩阵 $H$ | $\mathbb{R}^n\to\mathbb{R}$ | $n\times n$ | 梯度的雅可比矩阵，二阶信息 |
 
