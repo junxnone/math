@@ -2,7 +2,7 @@
 Title | 线性代数 Matrix 哈达玛乘积
 -- | --
 Created @ | `2025-01-14T07:04:52Z`
-Updated @| `2026-11-27T01:33:05Z`
+Updated @| `2026-11-29T11:28:35Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/math/issues/28)
 
@@ -69,7 +69,7 @@ $$
 - 第一式：$A^TB$ 的迹等于哈达玛积所有元素之和，即把两个矩阵看作向量后的内积（Frobenius 内积）
 - 第二式：$\mathrm{diag}(a)$ 为以向量 $a$ 为对角线的对角矩阵；用对角矩阵左乘向量，等价于与 $a$ 做哈达玛积
 
-**Schur 乘积定理**：两个半正定矩阵的哈达玛积仍是半正定矩阵，见 [对称正定与二次型](https://github.com/junxnone/math/issues/41)。
+**Schur 乘积定理**：两个半正定矩阵的哈达玛积仍是半正定矩阵，见 [对称正定与二次型](0041_线性代数_Matrix_对称正定与二次型.md)。
 
 ## 在机器学习中的作用
 
@@ -80,5 +80,5 @@ $$
 
 ## 相关文章
 
-- [矩阵乘积](https://github.com/junxnone/math/issues/27)、[克罗内克积](https://github.com/junxnone/math/issues/26)、[矩阵](https://github.com/junxnone/math/issues/4)
+- [矩阵乘积](0027_线性代数_Matrix_矩阵乘积.md)、[克罗内克积](0026_线性代数_Matrix_克罗内克积.md)、[矩阵](0004_线性代数_Matrix.md)
 
