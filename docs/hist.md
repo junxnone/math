@@ -166,6 +166,7 @@
 
 #### **Updated**
 
+- 2026-11-29 19:36&nbsp;&nbsp; [随机过程初步](/0067_概率论_随机过程初步)&nbsp;&nbsp; :bookmark:概率论 :bookmark:随机过程初步
 - 2026-11-29 19:36&nbsp;&nbsp; [大数定律与中心极限定理](/0066_概率论_大数定律与中心极限定理)&nbsp;&nbsp; :bookmark:概率论 :bookmark:大数定律与中心极限定理
 - 2026-11-29 19:36&nbsp;&nbsp; [多维随机变量与协方差](/0065_概率论_多维随机变量与协方差)&nbsp;&nbsp; :bookmark:概率论 :bookmark:多维随机变量与协方差
 - 2026-11-29 19:36&nbsp;&nbsp; [常见分布](/0063_概率论_常见分布)&nbsp;&nbsp; :bookmark:概率论 :bookmark:常见分布
@@ -272,7 +273,6 @@
 - 2026-11-27 10:08&nbsp;&nbsp; [贝叶斯统计](/0074_数理统计_贝叶斯统计)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:贝叶斯统计
 - 2026-11-27 10:08&nbsp;&nbsp; [回归分析](/0073_数理统计_回归分析)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:回归分析
 - 2026-11-27 10:08&nbsp;&nbsp; [抽样与统计量](/0069_数理统计_抽样与统计量)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:抽样与统计量
-- 2026-11-27 10:08&nbsp;&nbsp; [随机过程初步](/0067_概率论_随机过程初步)&nbsp;&nbsp; :bookmark:概率论 :bookmark:随机过程初步
 - 2026-11-27 10:08&nbsp;&nbsp; [概率论](/0059_概率论)&nbsp;&nbsp; :bookmark:概率论
 - 2026-11-27 10:07&nbsp;&nbsp; [微积分](/0048_微积分)&nbsp;&nbsp; :bookmark:微积分
 - 2026-11-27 10:06&nbsp;&nbsp; [线性代数](/0025_线性代数)&nbsp;&nbsp; :bookmark:线性代数
