@@ -3,7 +3,7 @@
 | Title     | 线性代数 Determinant                                  |
 | --------- | ------------------------------------------------- |
 | Created @ | `2022-03-19T09:29:27Z`                            |
-| Updated @ | `2026-11-27T01:33:15Z`                            |
+| Updated @ | `2026-11-29T11:22:23Z`                            |
 | Labels    | \`\`                                              |
 | Edit @    | [here](https://github.com/junxnone/math/issues/3) |
 
@@ -197,7 +197,7 @@ $$ = 6 \\times (1 \\times 2 \\times 2 \\times 2) = 48$$
 | 与特征值           | $\\det A=\\prod\_i\\lambda\_i$（特征值之积）；$\\operatorname{tr}A=\\sum\_i\\lambda\_i$ |
 
 表中：对比结论：行列式与特征值、可逆性、秩紧密相关，见
-[特征值与特征向量](https://github.com/junxnone/math/issues/36)、[矩阵的逆](https://github.com/junxnone/math/issues/31)、[矩阵的秩](https://github.com/junxnone/math/issues/29)。
+[特征值与特征向量](0036_线性代数_特征值与特征向量.md)、[矩阵的逆](0031_线性代数_Matrix_逆.md)、[矩阵的秩](0029_线性代数_Matrix_秩.md)。
 
 ## 克莱姆法则
 
@@ -212,13 +212,13 @@ $$ x\_j=\\frac{\\det A\_j}{\\det A} $$
 
   - 多元高斯分布的归一化常数含 $\\det\\Sigma$；$\\log\\det$ 衡量分布的「体积」
   - 变量替换公式中的雅可比行列式，见
-    [雅可比矩阵](https://github.com/junxnone/math/issues/44)、[重积分](https://github.com/junxnone/math/issues/55)
+    [雅可比矩阵](0044_线性代数_Matrix_雅可比矩阵.md)、[重积分](0055_微积分_重积分.md)
   - 判断协方差 / Hessian 矩阵是否奇异、是否正定，见
-    [对称正定与二次型](https://github.com/junxnone/math/issues/41)
+    [对称正定与二次型](0041_线性代数_Matrix_对称正定与二次型.md)
 
 ## 常见误区
 
   - $\\det(A+B)\\ne\\det A+\\det B$，行列式不是线性的（只对单独一行或一列线性）
   - $\\det(kA)=k^{n}\\det A$，不是 $k\\det A$
   - 行列式「很小」不一定表示接近奇异（取决于尺度），判断数值奇异性要看条件数，见
-    [范数与条件数](https://github.com/junxnone/math/issues/45)
+    [范数与条件数](0045_线性代数_Matrix_范数与条件数.md)
