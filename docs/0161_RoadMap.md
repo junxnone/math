@@ -2,12 +2,12 @@
 Title | RoadMap
 -- | --
 Created @ | `2026-11-28T14:28:18Z`
-Updated @| `2026-11-29T15:45:40Z`
+Updated @| `2026-11-29T16:06:23Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/math/issues/161)
 
 ---
-# Math RoadMap
+# [Math RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/math/0161_RoadMap.md&base=https://junxnone.github.io/math/%23)
 
 > 浮点与数值表示的硬件实现（IEEE 754、低精度、定点、算术强度与 Roofline）见 [硬件 RoadMap](https://junxnone.github.io/xwiki/#/0339_Hardware_RoadMap) 的「数据表示」与「计算库与基准」章节。
 
@@ -616,5 +616,6 @@ Edit @| [here](https://github.com/junxnone/math/issues/161)
   - [ ] 低秩分解 LoRA
   - [ ] 剪枝与稀疏
   - [ ] 知识蒸馏
+
 
 
