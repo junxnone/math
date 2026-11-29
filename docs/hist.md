@@ -166,6 +166,7 @@
 
 #### **Updated**
 
+- 2026-11-29 19:24&nbsp;&nbsp; [动态规划进阶](/0010_离散数学_递推与生成函数_动态规划进阶)&nbsp;&nbsp; :bookmark:离散数学 :bookmark:递推与生成函数 :bookmark:动态规划进阶
 - 2026-11-29 19:23&nbsp;&nbsp; [梯度与方向导数进阶](/0009_微积分_多元函数微分_梯度与方向导数进阶)&nbsp;&nbsp; :bookmark:微积分 :bookmark:多元函数微分 :bookmark:梯度与方向导数进阶
 - 2026-11-29 19:23&nbsp;&nbsp; [贝叶斯推断进阶](/0008_概率论_条件概率与贝叶斯_贝叶斯推断进阶)&nbsp;&nbsp; :bookmark:概率论 :bookmark:条件概率与贝叶斯 :bookmark:贝叶斯推断进阶
 - 2026-11-29 19:23&nbsp;&nbsp; [最小二乘进阶](/0006_数理统计_回归分析_最小二乘进阶)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:回归分析 :bookmark:最小二乘进阶
@@ -311,7 +312,6 @@
 - 2026-11-27 09:41&nbsp;&nbsp; [RANSAC进阶](/0015_数值计算_插值与拟合_RANSAC进阶)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:插值与拟合 :bookmark:RANSAC进阶
 - 2026-11-27 09:41&nbsp;&nbsp; [模拟退火进阶](/0014_优化理论_非凸优化_模拟退火进阶)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:非凸优化 :bookmark:模拟退火进阶
 - 2026-11-27 09:41&nbsp;&nbsp; [随机过程进阶](/0013_概率论_随机过程初步_随机过程进阶)&nbsp;&nbsp; :bookmark:概率论 :bookmark:随机过程初步 :bookmark:随机过程进阶
-- 2026-11-27 09:41&nbsp;&nbsp; [动态规划进阶](/0010_离散数学_递推与生成函数_动态规划进阶)&nbsp;&nbsp; :bookmark:离散数学 :bookmark:递推与生成函数 :bookmark:动态规划进阶
 - 2026-11-27 09:33&nbsp;&nbsp; [norm 范数](/0011_线性代数_norm)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:norm
 - 2026-11-27 09:33&nbsp;&nbsp; [正交矩阵](/0032_线性代数_Matrix_正交矩阵)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:正交矩阵
 - 2026-11-27 09:33&nbsp;&nbsp; [矩阵的逆](/0031_线性代数_Matrix_逆)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:逆
