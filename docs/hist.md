@@ -166,6 +166,7 @@
 
 #### **Updated**
 
+- 2026-11-29 19:52&nbsp;&nbsp; [李群与李代数](/0135_线性代数_线性变换_李群与李代数)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:线性变换 :bookmark:李群与李代数
 - 2026-11-29 19:51&nbsp;&nbsp; [希尔伯特空间与核方法](/0134_线性代数_向量空间_希尔伯特空间与核方法)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:向量空间 :bookmark:希尔伯特空间与核方法
 - 2026-11-29 19:51&nbsp;&nbsp; [矩阵函数与矩阵指数](/0133_线性代数_Matrix_矩阵函数与矩阵指数)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:矩阵函数与矩阵指数
 - 2026-11-29 19:51&nbsp;&nbsp; [非负矩阵分解](/0132_线性代数_Matrix_矩阵分解_非负矩阵分解)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:矩阵分解 :bookmark:非负矩阵分解
@@ -298,7 +299,6 @@
 - 2026-11-27 10:50&nbsp;&nbsp; [指数族分布](/0138_概率论_常见分布_指数族分布)&nbsp;&nbsp; :bookmark:概率论 :bookmark:常见分布 :bookmark:指数族分布
 - 2026-11-27 10:50&nbsp;&nbsp; [概率不等式](/0137_概率论_期望方差与矩_概率不等式)&nbsp;&nbsp; :bookmark:概率论 :bookmark:期望方差与矩 :bookmark:概率不等式
 - 2026-11-27 10:48&nbsp;&nbsp; [刚体变换与齐次坐标](/0136_线性代数_线性变换_刚体变换与齐次坐标)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:线性变换 :bookmark:刚体变换与齐次坐标
-- 2026-11-27 10:48&nbsp;&nbsp; [李群与李代数](/0135_线性代数_线性变换_李群与李代数)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:线性变换 :bookmark:李群与李代数
 - 2026-11-27 10:09&nbsp;&nbsp; [离散数学](/0091_离散数学)&nbsp;&nbsp; :bookmark:离散数学
 - 2026-11-27 10:09&nbsp;&nbsp; [互信息与 KL 散度](/0086_信息论_互信息与KL散度)&nbsp;&nbsp; :bookmark:信息论 :bookmark:互信息与KL散度
 - 2026-11-27 10:08&nbsp;&nbsp; [优化理论](/0076_优化理论)&nbsp;&nbsp; :bookmark:优化理论
