@@ -166,6 +166,7 @@
 
 #### **Updated**
 
+- 2026-11-29 19:46&nbsp;&nbsp; [特征值数值算法](/0113_数值计算_特征值数值算法)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:特征值数值算法
 - 2026-11-29 19:45&nbsp;&nbsp; [常微分方程数值解](/0112_数值计算_常微分方程数值解)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:常微分方程数值解
 - 2026-11-29 19:45&nbsp;&nbsp; [数值微分与积分](/0111_数值计算_数值微分与积分)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:数值微分与积分
 - 2026-11-29 19:45&nbsp;&nbsp; [插值与拟合](/0110_数值计算_插值与拟合)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:插值与拟合
@@ -306,7 +307,6 @@
 - 2026-11-27 10:01&nbsp;&nbsp; [连通性](/0118_图论_连通性)&nbsp;&nbsp; :bookmark:图论 :bookmark:连通性
 - 2026-11-27 10:01&nbsp;&nbsp; [树](/0117_图论_树)&nbsp;&nbsp; :bookmark:图论 :bookmark:树
 - 2026-11-27 10:01&nbsp;&nbsp; [最小生成树](/0116_图论_最小生成树)&nbsp;&nbsp; :bookmark:图论 :bookmark:最小生成树
-- 2026-11-27 10:01&nbsp;&nbsp; [特征值数值算法](/0113_数值计算_特征值数值算法)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:特征值数值算法
 - 2026-11-27 09:59&nbsp;&nbsp; [采样定理](/0103_信号与傅里叶变换_采样定理)&nbsp;&nbsp; :bookmark:信号与傅里叶变换 :bookmark:采样定理
 - 2026-11-27 09:58&nbsp;&nbsp; [命题逻辑](/0093_离散数学_命题逻辑)&nbsp;&nbsp; :bookmark:离散数学 :bookmark:命题逻辑
 - 2026-11-27 09:58&nbsp;&nbsp; [集合与关系](/0092_离散数学_集合与关系)&nbsp;&nbsp; :bookmark:离散数学 :bookmark:集合与关系
