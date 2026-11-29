@@ -166,6 +166,7 @@
 
 #### **Updated**
 
+- 2026-11-29 19:54&nbsp;&nbsp; [隐马尔可夫模型](/0142_概率论_随机过程初步_隐马尔可夫模型)&nbsp;&nbsp; :bookmark:概率论 :bookmark:随机过程初步 :bookmark:隐马尔可夫模型
 - 2026-11-29 19:53&nbsp;&nbsp; [布朗运动与伊藤积分](/0141_概率论_随机过程初步_布朗运动与伊藤积分)&nbsp;&nbsp; :bookmark:概率论 :bookmark:随机过程初步 :bookmark:布朗运动与伊藤积分
 - 2026-11-29 19:53&nbsp;&nbsp; [泊松过程](/0140_概率论_随机过程初步_泊松过程)&nbsp;&nbsp; :bookmark:概率论 :bookmark:随机过程初步 :bookmark:泊松过程
 - 2026-11-29 19:53&nbsp;&nbsp; [测度论基础](/0139_概率论_测度论基础)&nbsp;&nbsp; :bookmark:概率论 :bookmark:测度论基础
@@ -298,7 +299,6 @@
 - 2026-11-27 10:51&nbsp;&nbsp; [蒙特卡洛与MCMC](/0145_数理统计_贝叶斯统计_MCMC采样)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:贝叶斯统计 :bookmark:MCMC采样
 - 2026-11-27 10:51&nbsp;&nbsp; [EM算法](/0144_数理统计_点估计_EM算法)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:点估计 :bookmark:EM算法
 - 2026-11-27 10:51&nbsp;&nbsp; [马尔可夫决策过程](/0143_概率论_随机过程初步_马尔可夫决策过程)&nbsp;&nbsp; :bookmark:概率论 :bookmark:随机过程初步 :bookmark:马尔可夫决策过程
-- 2026-11-27 10:51&nbsp;&nbsp; [隐马尔可夫模型](/0142_概率论_随机过程初步_隐马尔可夫模型)&nbsp;&nbsp; :bookmark:概率论 :bookmark:随机过程初步 :bookmark:隐马尔可夫模型
 - 2026-11-27 10:09&nbsp;&nbsp; [离散数学](/0091_离散数学)&nbsp;&nbsp; :bookmark:离散数学
 - 2026-11-27 10:09&nbsp;&nbsp; [互信息与 KL 散度](/0086_信息论_互信息与KL散度)&nbsp;&nbsp; :bookmark:信息论 :bookmark:互信息与KL散度
 - 2026-11-27 10:08&nbsp;&nbsp; [优化理论](/0076_优化理论)&nbsp;&nbsp; :bookmark:优化理论
