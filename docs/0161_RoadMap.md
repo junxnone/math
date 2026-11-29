@@ -2,12 +2,14 @@
 Title | RoadMap
 -- | --
 Created @ | `2026-11-28T14:28:18Z`
-Updated @| `2026-11-28T14:28:18Z`
+Updated @| `2026-11-29T15:45:40Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/math/issues/161)
 
 ---
 # Math RoadMap
+
+> 浮点与数值表示的硬件实现（IEEE 754、低精度、定点、算术强度与 Roofline）见 [硬件 RoadMap](https://junxnone.github.io/xwiki/#/0339_Hardware_RoadMap) 的「数据表示」与「计算库与基准」章节。
 
 ## 1 预备知识
 
@@ -414,7 +416,7 @@ Edit @| [here](https://github.com/junxnone/math/issues/161)
   - [x] [采样定理](/0103_信号与傅里叶变换_采样定理)
   - [ ] 混叠与抗混叠
   - [ ] 上采样与下采样
-  - [ ] 量化噪声
+  - [x] [量化噪声](https://junxnone.github.io/xwiki/#/0353_Hardware_Precision_INT8)
 - 滤波
   - [x] [滤波器](/0104_信号与傅里叶变换_滤波器)
   - [x] [高斯滤波器](/0021_信号与傅里叶变换_滤波器_高斯滤波器进阶)
@@ -435,14 +437,14 @@ Edit @| [here](https://github.com/junxnone/math/issues/161)
   - [x] [数值计算总览](/0106_数值计算)
 - 浮点
   - [x] [误差与浮点数](/0107_数值计算_误差与浮点数)
-  - [ ] IEEE 754 格式
-  - [ ] FP16 BF16 FP8
-  - [ ] 舍入模式
+  - [x] [IEEE 754 格式](https://junxnone.github.io/xwiki/#/0350_Hardware_Precision_IEEE754)
+  - [x] [FP16 BF16 FP8](https://junxnone.github.io/xwiki/#/0351_Hardware_Precision_FP16BF16)
+  - [x] [舍入模式](https://junxnone.github.io/xwiki/#/0354_Hardware_Precision_Rounding)
   - [ ] 灾难性抵消
   - [ ] Kahan 求和
   - [ ] 数值稳定的 softmax 与 log-sum-exp
   - [ ] 在线 softmax 与 Welford 方差
-  - [ ] 定点数与量化误差
+  - [x] [定点数与量化误差](https://junxnone.github.io/xwiki/#/0430_Hardware_Data_FixedPoint)
 - 方程求解
   - [x] [非线性方程求根](/0108_数值计算_非线性方程求根)
   - [x] [线性方程组数值解法](/0109_数值计算_线性方程组的数值解法)
@@ -475,8 +477,8 @@ Edit @| [here](https://github.com/junxnone/math/issues/161)
   - [ ] Lanczos 方法
 - 高性能计算
   - [ ] 算法复杂度
-  - [ ] 分块矩阵乘法
-  - [ ] 算术强度与 Roofline
+  - [x] [分块矩阵乘法](https://junxnone.github.io/xwiki/#/0412_Hardware_Practice_GEMM)
+  - [x] [算术强度与 Roofline](https://junxnone.github.io/xwiki/#/0406_Hardware_Perf_Roofline)
   - [ ] 稀疏矩阵存储 CSR CSC
   - [ ] 并行归约
   - [ ] 浮点结果的确定性
@@ -610,8 +612,9 @@ Edit @| [here](https://github.com/junxnone/math/issues/161)
 - 压缩
   - [x] [SVD](/0012_线性代数_SVD)
   - [x] [信息瓶颈与率失真](/0157_信息论_信息瓶颈与率失真)
-  - [ ] 量化的数学
+  - [x] [量化的数学](https://junxnone.github.io/xwiki/#/0353_Hardware_Precision_INT8)
   - [ ] 低秩分解 LoRA
   - [ ] 剪枝与稀疏
   - [ ] 知识蒸馏
+
 
