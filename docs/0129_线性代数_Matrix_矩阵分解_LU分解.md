@@ -2,14 +2,14 @@
 Title | 线性代数 Matrix 矩阵分解 LU分解
 -- | --
 Created @ | `2026-11-27T02:42:56Z`
-Updated @| `2026-11-27T02:47:38Z`
+Updated @| `2026-11-29T11:50:16Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/math/issues/129)
 
 ---
 # LU分解
 
-LU 分解把方阵写成**下三角矩阵 × 上三角矩阵**，把一次高斯消元「记录」下来，之后求解线性方程组、求逆、算行列式都只需代入。总览见 [矩阵分解](https://github.com/junxnone/math/issues/40)，消元见 [初等变换](https://github.com/junxnone/math/issues/38)。
+LU 分解把方阵写成**下三角矩阵 × 上三角矩阵**，把一次高斯消元「记录」下来，之后求解线性方程组、求逆、算行列式都只需代入。总览见 [矩阵分解](0040_线性代数_Matrix_矩阵分解.md)，消元见 [初等变换](0038_线性代数_Matrix_初等变换.md)。
 
 ## 概念关系图
 
@@ -61,17 +61,17 @@ $$
 | 逆矩阵 | 对 $I$ 的每一列分别解 $A\mathbf{x}_j=\mathbf{e}_j$ | 约 $2n^3$ |
 | 多个右端项 | 复用同一对 $L,U$ | 每个 $O(n^2)$ |
 
-表中：对比结论：LU 是通用的方阵求解器；对称正定矩阵可用更快的 Cholesky 分解，见 [Cholesky分解](https://github.com/junxnone/math/issues/131)；一般矩阵的最小二乘用 [QR分解](https://github.com/junxnone/math/issues/130)。
+表中：对比结论：LU 是通用的方阵求解器；对称正定矩阵可用更快的 Cholesky 分解，见 [Cholesky分解](0131_线性代数_Matrix_矩阵分解_Cholesky分解.md)；一般矩阵的最小二乘用 [QR分解](0130_线性代数_Matrix_矩阵分解_QR分解.md)。
 
 ## 在机器学习中的作用
 
-- 线性回归的正规方程、高斯过程中的线性系统求解，见 [线性方程组](https://github.com/junxnone/math/issues/35)
+- 线性回归的正规方程、高斯过程中的线性系统求解，见 [线性方程组](0035_线性代数_线性方程组.md)
 - 牛顿法每一步求解 $H\Delta=-g$
 - 数值软件（NumPy / LAPACK）中 `solve`、`det`、`inv` 的底层实现
 
 ## 常见误区
 
-- 不要为了解方程先求 $A^{-1}$ 再乘 $\mathbf{b}$；用 LU 直接求解更快、更准，见 [矩阵的逆](https://github.com/junxnone/math/issues/31)
+- 不要为了解方程先求 $A^{-1}$ 再乘 $\mathbf{b}$；用 LU 直接求解更快、更准，见 [矩阵的逆](0031_线性代数_Matrix_逆.md)
 - LU 分解不总是存在（不加主元时），**带部分主元的 LU 对任意可逆矩阵都存在**
 - 分解形式不唯一：约定 $L$ 的对角线为 1（Doolittle）或 $U$ 的对角线为 1（Crout）会得到不同但等价的分解
 
