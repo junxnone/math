@@ -166,6 +166,8 @@
 
 #### **Updated**
 
+- 2026-11-29 19:48&nbsp;&nbsp; [谱图论](/0124_图论_谱图论)&nbsp;&nbsp; :bookmark:图论 :bookmark:谱图论
+- 2026-11-29 19:48&nbsp;&nbsp; [欧拉图与哈密顿图](/0122_图论_欧拉图与哈密顿图)&nbsp;&nbsp; :bookmark:图论 :bookmark:欧拉图与哈密顿图
 - 2026-11-29 19:48&nbsp;&nbsp; [图着色](/0121_图论_图着色)&nbsp;&nbsp; :bookmark:图论 :bookmark:图着色
 - 2026-11-29 19:48&nbsp;&nbsp; [网络流](/0119_图论_网络流)&nbsp;&nbsp; :bookmark:图论 :bookmark:网络流
 - 2026-11-29 19:47&nbsp;&nbsp; [连通性](/0118_图论_连通性)&nbsp;&nbsp; :bookmark:图论 :bookmark:连通性
@@ -295,7 +297,6 @@
 - 2026-11-27 10:47&nbsp;&nbsp; [LU分解](/0129_线性代数_Matrix_矩阵分解_LU分解)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:矩阵分解 :bookmark:LU分解
 - 2026-11-27 10:47&nbsp;&nbsp; [矩阵微积分](/0128_线性代数_Matrix_矩阵微积分)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:矩阵微积分
 - 2026-11-27 10:10&nbsp;&nbsp; [NP难问题](/0125_图论_NP难问题)&nbsp;&nbsp; :bookmark:图论 :bookmark:NP难问题
-- 2026-11-27 10:10&nbsp;&nbsp; [欧拉图与哈密顿图](/0122_图论_欧拉图与哈密顿图)&nbsp;&nbsp; :bookmark:图论 :bookmark:欧拉图与哈密顿图
 - 2026-11-27 10:09&nbsp;&nbsp; [离散数学](/0091_离散数学)&nbsp;&nbsp; :bookmark:离散数学
 - 2026-11-27 10:09&nbsp;&nbsp; [互信息与 KL 散度](/0086_信息论_互信息与KL散度)&nbsp;&nbsp; :bookmark:信息论 :bookmark:互信息与KL散度
 - 2026-11-27 10:08&nbsp;&nbsp; [优化理论](/0076_优化理论)&nbsp;&nbsp; :bookmark:优化理论
@@ -304,7 +305,6 @@
 - 2026-11-27 10:06&nbsp;&nbsp; [线性代数](/0025_线性代数)&nbsp;&nbsp; :bookmark:线性代数
 - 2026-11-27 10:03&nbsp;&nbsp; [图神经网络基础](/0127_图论_图神经网络基础)&nbsp;&nbsp; :bookmark:图论 :bookmark:图神经网络基础
 - 2026-11-27 10:03&nbsp;&nbsp; [随机图与复杂网络](/0126_图论_随机图与复杂网络)&nbsp;&nbsp; :bookmark:图论 :bookmark:随机图与复杂网络
-- 2026-11-27 10:03&nbsp;&nbsp; [谱图论](/0124_图论_谱图论)&nbsp;&nbsp; :bookmark:图论 :bookmark:谱图论
 - 2026-11-27 10:03&nbsp;&nbsp; [平面图](/0123_图论_平面图)&nbsp;&nbsp; :bookmark:图论 :bookmark:平面图
 - 2026-11-27 10:02&nbsp;&nbsp; [匹配](/0120_图论_匹配)&nbsp;&nbsp; :bookmark:图论 :bookmark:匹配
 - 2026-11-27 09:59&nbsp;&nbsp; [采样定理](/0103_信号与傅里叶变换_采样定理)&nbsp;&nbsp; :bookmark:信号与傅里叶变换 :bookmark:采样定理
