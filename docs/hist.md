@@ -166,6 +166,7 @@
 
 #### **Updated**
 
+- 2026-11-29 19:45&nbsp;&nbsp; [插值与拟合](/0110_数值计算_插值与拟合)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:插值与拟合
 - 2026-11-29 19:45&nbsp;&nbsp; [线性方程组的数值解法](/0109_数值计算_线性方程组的数值解法)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:线性方程组的数值解法
 - 2026-11-29 19:44&nbsp;&nbsp; [非线性方程求根](/0108_数值计算_非线性方程求根)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:非线性方程求根
 - 2026-11-29 19:44&nbsp;&nbsp; [误差与浮点数](/0107_数值计算_误差与浮点数)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:误差与浮点数
@@ -287,7 +288,6 @@
 - 2026-11-27 10:10&nbsp;&nbsp; [欧拉图与哈密顿图](/0122_图论_欧拉图与哈密顿图)&nbsp;&nbsp; :bookmark:图论 :bookmark:欧拉图与哈密顿图
 - 2026-11-27 10:10&nbsp;&nbsp; [最短路径](/0115_图论_最短路径)&nbsp;&nbsp; :bookmark:图论 :bookmark:最短路径
 - 2026-11-27 10:10&nbsp;&nbsp; [图的表示与遍历](/0114_图论_图的表示与遍历)&nbsp;&nbsp; :bookmark:图论 :bookmark:图的表示与遍历
-- 2026-11-27 10:10&nbsp;&nbsp; [插值与拟合](/0110_数值计算_插值与拟合)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:插值与拟合
 - 2026-11-27 10:09&nbsp;&nbsp; [离散数学](/0091_离散数学)&nbsp;&nbsp; :bookmark:离散数学
 - 2026-11-27 10:09&nbsp;&nbsp; [互信息与 KL 散度](/0086_信息论_互信息与KL散度)&nbsp;&nbsp; :bookmark:信息论 :bookmark:互信息与KL散度
 - 2026-11-27 10:08&nbsp;&nbsp; [优化理论](/0076_优化理论)&nbsp;&nbsp; :bookmark:优化理论
