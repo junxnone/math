@@ -166,6 +166,7 @@
 
 #### **Updated**
 
+- 2026-11-29 19:42&nbsp;&nbsp; [递推与生成函数](/0097_离散数学_递推与生成函数)&nbsp;&nbsp; :bookmark:离散数学 :bookmark:递推与生成函数
 - 2026-11-29 19:42&nbsp;&nbsp; [数论基础](/0096_离散数学_数论基础)&nbsp;&nbsp; :bookmark:离散数学 :bookmark:数论基础
 - 2026-11-29 19:41&nbsp;&nbsp; [代数结构](/0095_离散数学_代数结构)&nbsp;&nbsp; :bookmark:离散数学 :bookmark:代数结构
 - 2026-11-29 19:41&nbsp;&nbsp; [组合计数](/0094_离散数学_组合计数)&nbsp;&nbsp; :bookmark:离散数学 :bookmark:组合计数
@@ -280,7 +281,6 @@
 - 2026-11-27 10:10&nbsp;&nbsp; [插值与拟合](/0110_数值计算_插值与拟合)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:插值与拟合
 - 2026-11-27 10:09&nbsp;&nbsp; [滤波器](/0104_信号与傅里叶变换_滤波器)&nbsp;&nbsp; :bookmark:信号与傅里叶变换 :bookmark:滤波器
 - 2026-11-27 10:09&nbsp;&nbsp; [卷积](/0100_信号与傅里叶变换_卷积)&nbsp;&nbsp; :bookmark:信号与傅里叶变换 :bookmark:卷积
-- 2026-11-27 10:09&nbsp;&nbsp; [递推与生成函数](/0097_离散数学_递推与生成函数)&nbsp;&nbsp; :bookmark:离散数学 :bookmark:递推与生成函数
 - 2026-11-27 10:09&nbsp;&nbsp; [离散数学](/0091_离散数学)&nbsp;&nbsp; :bookmark:离散数学
 - 2026-11-27 10:09&nbsp;&nbsp; [互信息与 KL 散度](/0086_信息论_互信息与KL散度)&nbsp;&nbsp; :bookmark:信息论 :bookmark:互信息与KL散度
 - 2026-11-27 10:08&nbsp;&nbsp; [优化理论](/0076_优化理论)&nbsp;&nbsp; :bookmark:优化理论
