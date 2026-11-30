@@ -3,13 +3,16 @@
 | Title     | RoadMap                                             |
 | --------- | --------------------------------------------------- |
 | Created @ | `2026-11-28T14:28:18Z`                              |
-| Updated @ | `2026-11-29T16:06:23Z`                              |
+| Updated @ | `2026-11-30T15:15:02Z`                              |
 | Labels    | \`\`                                                |
 | Edit @    | [here](https://github.com/junxnone/math/issues/161) |
 
 -----
 
 # [Math RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/math/0161_RoadMap.md&base=https://junxnone.github.io/math/%23)
+
+> 视觉相关的数学（线性代数、信号与傅里叶、几何）与应用见 [CV
+> RoadMap](https://junxnone.github.io/aiwiki/#/0857_CV_RoadMap)。
 
 > 浮点与数值表示的硬件实现（IEEE 754、低精度、定点、算术强度与 Roofline）见 [硬件
 > RoadMap](https://junxnone.github.io/xwiki/#/0339_Hardware_RoadMap)
