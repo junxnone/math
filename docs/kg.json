@@ -964,6 +964,15 @@
       "childLinks": []
     },
     {
+      "id": "math 数理统计 相关性分析",
+      "group": 2,
+      "title": "相关性分析",
+      "url": "https://junxnone.github.io/math/#/0162_数理统计_相关性分析",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "math 概率论 常见分布 高斯分布进阶",
       "group": 3,
       "title": "高斯分布进阶",
@@ -1928,6 +1937,13 @@
     {
       "source": "math 数理统计",
       "target": "math 数理统计 重采样与非参数方法",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 数理统计",
+      "target": "math 数理统计 相关性分析",
       "value": 2,
       "visible": true,
       "expand": true
