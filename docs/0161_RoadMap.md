@@ -2,7 +2,7 @@
 Title | RoadMap
 -- | --
 Created @ | `2026-11-28T14:28:18Z`
-Updated @| `2026-11-30T15:15:02Z`
+Updated @| `2026-12-07T01:10:44Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/math/issues/161)
 
@@ -208,7 +208,7 @@ Edit @| [here](https://github.com/junxnone/math/issues/161)
   - [x] [多维随机变量与协方差](/0065_概率论_多维随机变量与协方差)
   - [ ] 边缘分布与条件分布
   - [ ] 随机变量的变换
-  - [ ] 相关系数
+  - [x] [相关性分析](/0162_数理统计_相关性分析)
 - 常见分布
   - [x] [常见分布](/0063_概率论_常见分布)
   - [x] [高斯分布](/0005_概率论_常见分布_高斯分布进阶)
@@ -618,6 +618,7 @@ Edit @| [here](https://github.com/junxnone/math/issues/161)
   - [ ] 低秩分解 LoRA
   - [ ] 剪枝与稀疏
   - [ ] 知识蒸馏
+
 
 
 
