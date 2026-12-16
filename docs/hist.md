@@ -385,6 +385,7 @@
 
 #### **Updated**
 
+- 2026-12-16 19:05&nbsp;&nbsp; [[Math RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/math/0161_RoadMap.md&base=https://junxnone.github.io/math/%23)](/0161_RoadMap)&nbsp;&nbsp; :bookmark:RoadMap
 - 2026-12-16 19:04&nbsp;&nbsp; [浮点结果的确定性](/0381_数值计算_浮点结果的确定性)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:浮点结果的确定性
 - 2026-12-16 19:04&nbsp;&nbsp; [并行归约](/0380_数值计算_并行归约)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:并行归约
 - 2026-12-16 19:04&nbsp;&nbsp; [稀疏矩阵存储 CSR CSC](/0379_数值计算_稀疏矩阵存储CSR与CSC)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:稀疏矩阵存储CSR与CSC
@@ -427,7 +428,6 @@
 - 2026-12-16 19:02&nbsp;&nbsp; [因果与稳定](/0341_信号与傅里叶变换_信号与线性系统_因果与稳定)&nbsp;&nbsp; :bookmark:信号与傅里叶变换 :bookmark:信号与线性系统 :bookmark:因果与稳定
 - 2026-12-16 19:02&nbsp;&nbsp; [互相关](/0340_信号与傅里叶变换_信号与线性系统_互相关)&nbsp;&nbsp; :bookmark:信号与傅里叶变换 :bookmark:信号与线性系统 :bookmark:互相关
 - 2026-12-16 19:02&nbsp;&nbsp; [冲激响应](/0339_信号与傅里叶变换_信号与线性系统_冲激响应)&nbsp;&nbsp; :bookmark:信号与傅里叶变换 :bookmark:信号与线性系统 :bookmark:冲激响应
-- 2026-12-16 18:45&nbsp;&nbsp; [[Math RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/math/0161_RoadMap.md&base=https://junxnone.github.io/math/%23)](/0161_RoadMap)&nbsp;&nbsp; :bookmark:RoadMap
 - 2026-12-16 18:45&nbsp;&nbsp; [贝叶斯优化](/0338_优化理论_非凸优化_贝叶斯优化)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:非凸优化 :bookmark:贝叶斯优化
 - 2026-12-16 18:45&nbsp;&nbsp; [遗传算法与进化策略](/0337_优化理论_非凸优化_遗传算法与进化策略)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:非凸优化 :bookmark:遗传算法与进化策略
 - 2026-12-16 18:45&nbsp;&nbsp; [损失曲面](/0336_优化理论_非凸优化_损失曲面)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:非凸优化 :bookmark:损失曲面
