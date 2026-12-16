@@ -343,6 +343,7 @@
 
 #### **Updated**
 
+- 2026-12-16 18:45&nbsp;&nbsp; [[Math RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/math/0161_RoadMap.md&base=https://junxnone.github.io/math/%23)](/0161_RoadMap)&nbsp;&nbsp; :bookmark:RoadMap
 - 2026-12-16 18:45&nbsp;&nbsp; [贝叶斯优化](/0338_优化理论_非凸优化_贝叶斯优化)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:非凸优化 :bookmark:贝叶斯优化
 - 2026-12-16 18:45&nbsp;&nbsp; [遗传算法与进化策略](/0337_优化理论_非凸优化_遗传算法与进化策略)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:非凸优化 :bookmark:遗传算法与进化策略
 - 2026-12-16 18:45&nbsp;&nbsp; [损失曲面](/0336_优化理论_非凸优化_损失曲面)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:非凸优化 :bookmark:损失曲面
@@ -371,7 +372,6 @@
 - 2026-12-16 18:43&nbsp;&nbsp; [共轭函数](/0313_优化理论_凸集与凸函数_共轭函数)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:凸集与凸函数 :bookmark:共轭函数
 - 2026-12-16 18:43&nbsp;&nbsp; [次梯度](/0312_优化理论_凸集与凸函数_次梯度)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:凸集与凸函数 :bookmark:次梯度
 - 2026-12-16 18:43&nbsp;&nbsp; [强凸与光滑](/0311_优化理论_凸集与凸函数_强凸与光滑)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:凸集与凸函数 :bookmark:强凸与光滑
-- 2026-12-16 18:33&nbsp;&nbsp; [[Math RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/math/0161_RoadMap.md&base=https://junxnone.github.io/math/%23)](/0161_RoadMap)&nbsp;&nbsp; :bookmark:RoadMap
 - 2026-12-16 18:32&nbsp;&nbsp; [评价指标 Precision Recall AUC](/0310_数理统计_评价指标)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:评价指标
 - 2026-12-16 18:32&nbsp;&nbsp; [VC 维](/0309_数理统计_VC维)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:VC维
 - 2026-12-16 18:32&nbsp;&nbsp; [PAC 学习](/0308_数理统计_PAC学习)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:PAC学习
