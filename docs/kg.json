@@ -1423,6 +1423,15 @@
       "childLinks": []
     },
     {
+      "id": "math 信息论 熵 微分熵",
+      "group": 3,
+      "title": "微分熵",
+      "url": "https://junxnone.github.io/math/#/0164_信息论_熵_微分熵",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "math 信息论 熵 困惑度",
       "group": 3,
       "title": "困惑度 Perplexity",
@@ -2571,6 +2580,13 @@
     {
       "source": "math 信息论 熵",
       "target": "math 信息论 熵 联合熵与条件熵",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 信息论 熵",
+      "target": "math 信息论 熵 微分熵",
       "value": 3,
       "visible": true,
       "expand": true

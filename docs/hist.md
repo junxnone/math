@@ -12,6 +12,7 @@
 - 2026-12-16 17:40&nbsp;&nbsp; [f 散度](/0167_信息论_互信息与KL散度_f散度)&nbsp;&nbsp; :bookmark:信息论 :bookmark:互信息与KL散度 :bookmark:f散度
 - 2026-12-16 17:40&nbsp;&nbsp; [JS 散度](/0166_信息论_互信息与KL散度_JS散度)&nbsp;&nbsp; :bookmark:信息论 :bookmark:互信息与KL散度 :bookmark:JS散度
 - 2026-12-16 17:40&nbsp;&nbsp; [困惑度 Perplexity](/0165_信息论_熵_困惑度)&nbsp;&nbsp; :bookmark:信息论 :bookmark:熵 :bookmark:困惑度
+- 2026-12-16 17:40&nbsp;&nbsp; [微分熵](/0164_信息论_熵_微分熵)&nbsp;&nbsp; :bookmark:信息论 :bookmark:熵 :bookmark:微分熵
 - 2026-12-16 17:40&nbsp;&nbsp; [联合熵与条件熵](/0163_信息论_熵_联合熵与条件熵)&nbsp;&nbsp; :bookmark:信息论 :bookmark:熵 :bookmark:联合熵与条件熵
 - 2026-12-06 23:30&nbsp;&nbsp; [相关性分析](/0162_数理统计_相关性分析)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:相关性分析
 - 2026-11-28 22:28&nbsp;&nbsp; [[Math RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/math/0161_RoadMap.md&base=https://junxnone.github.io/math/%23)](/0161_RoadMap)&nbsp;&nbsp; :bookmark:RoadMap
@@ -184,6 +185,7 @@
 - 2026-12-16 17:40&nbsp;&nbsp; [f 散度](/0167_信息论_互信息与KL散度_f散度)&nbsp;&nbsp; :bookmark:信息论 :bookmark:互信息与KL散度 :bookmark:f散度
 - 2026-12-16 17:40&nbsp;&nbsp; [JS 散度](/0166_信息论_互信息与KL散度_JS散度)&nbsp;&nbsp; :bookmark:信息论 :bookmark:互信息与KL散度 :bookmark:JS散度
 - 2026-12-16 17:40&nbsp;&nbsp; [困惑度 Perplexity](/0165_信息论_熵_困惑度)&nbsp;&nbsp; :bookmark:信息论 :bookmark:熵 :bookmark:困惑度
+- 2026-12-16 17:40&nbsp;&nbsp; [微分熵](/0164_信息论_熵_微分熵)&nbsp;&nbsp; :bookmark:信息论 :bookmark:熵 :bookmark:微分熵
 - 2026-12-16 17:40&nbsp;&nbsp; [联合熵与条件熵](/0163_信息论_熵_联合熵与条件熵)&nbsp;&nbsp; :bookmark:信息论 :bookmark:熵 :bookmark:联合熵与条件熵
 - 2026-12-07 09:16&nbsp;&nbsp; [相关性分析](/0162_数理统计_相关性分析)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:相关性分析
 - 2026-12-07 09:10&nbsp;&nbsp; [[Math RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/math/0161_RoadMap.md&base=https://junxnone.github.io/math/%23)](/0161_RoadMap)&nbsp;&nbsp; :bookmark:RoadMap
