@@ -177,6 +177,7 @@
 
 #### **Updated**
 
+- 2026-12-16 17:41&nbsp;&nbsp; [[Math RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/math/0161_RoadMap.md&base=https://junxnone.github.io/math/%23)](/0161_RoadMap)&nbsp;&nbsp; :bookmark:RoadMap
 - 2026-12-16 17:40&nbsp;&nbsp; [熵编码与模型压缩](/0172_信息论_信源编码_熵编码与模型压缩)&nbsp;&nbsp; :bookmark:信息论 :bookmark:信源编码 :bookmark:熵编码与模型压缩
 - 2026-12-16 17:40&nbsp;&nbsp; [算术编码](/0171_信息论_信源编码_算术编码)&nbsp;&nbsp; :bookmark:信息论 :bookmark:信源编码 :bookmark:算术编码
 - 2026-12-16 17:40&nbsp;&nbsp; [Huffman 编码](/0170_信息论_信源编码_Huffman编码)&nbsp;&nbsp; :bookmark:信息论 :bookmark:信源编码 :bookmark:Huffman编码
@@ -188,7 +189,6 @@
 - 2026-12-16 17:40&nbsp;&nbsp; [微分熵](/0164_信息论_熵_微分熵)&nbsp;&nbsp; :bookmark:信息论 :bookmark:熵 :bookmark:微分熵
 - 2026-12-16 17:40&nbsp;&nbsp; [联合熵与条件熵](/0163_信息论_熵_联合熵与条件熵)&nbsp;&nbsp; :bookmark:信息论 :bookmark:熵 :bookmark:联合熵与条件熵
 - 2026-12-07 09:16&nbsp;&nbsp; [相关性分析](/0162_数理统计_相关性分析)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:相关性分析
-- 2026-12-07 09:10&nbsp;&nbsp; [[Math RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/math/0161_RoadMap.md&base=https://junxnone.github.io/math/%23)](/0161_RoadMap)&nbsp;&nbsp; :bookmark:RoadMap
 - 2026-11-29 19:59&nbsp;&nbsp; [随机算法与哈希](/0160_离散数学_随机算法与哈希)&nbsp;&nbsp; :bookmark:离散数学 :bookmark:随机算法与哈希
 - 2026-11-29 19:58&nbsp;&nbsp; [PageRank](/0159_图论_谱图论_PageRank)&nbsp;&nbsp; :bookmark:图论 :bookmark:谱图论 :bookmark:PageRank
 - 2026-11-29 19:58&nbsp;&nbsp; [纠错码](/0158_信息论_信道容量_纠错码)&nbsp;&nbsp; :bookmark:信息论 :bookmark:信道容量 :bookmark:纠错码
