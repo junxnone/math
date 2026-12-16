@@ -1414,6 +1414,87 @@
       "childLinks": []
     },
     {
+      "id": "math 信息论 熵 联合熵与条件熵",
+      "group": 3,
+      "title": "联合熵与条件熵",
+      "url": "https://junxnone.github.io/math/#/0163_信息论_熵_联合熵与条件熵",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 信息论 熵 困惑度",
+      "group": 3,
+      "title": "困惑度 Perplexity",
+      "url": "https://junxnone.github.io/math/#/0165_信息论_熵_困惑度",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 信息论 互信息与KL散度 JS散度",
+      "group": 3,
+      "title": "JS 散度",
+      "url": "https://junxnone.github.io/math/#/0166_信息论_互信息与KL散度_JS散度",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 信息论 互信息与KL散度 f散度",
+      "group": 3,
+      "title": "f 散度",
+      "url": "https://junxnone.github.io/math/#/0167_信息论_互信息与KL散度_f散度",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 信息论 互信息与KL散度 Wasserstein距离",
+      "group": 3,
+      "title": "Wasserstein 距离",
+      "url": "https://junxnone.github.io/math/#/0168_信息论_互信息与KL散度_Wasserstein距离",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 信息论 互信息与KL散度 数据处理不等式",
+      "group": 3,
+      "title": "数据处理不等式",
+      "url": "https://junxnone.github.io/math/#/0169_信息论_互信息与KL散度_数据处理不等式",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 信息论 信源编码 Huffman编码",
+      "group": 3,
+      "title": "Huffman 编码",
+      "url": "https://junxnone.github.io/math/#/0170_信息论_信源编码_Huffman编码",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 信息论 信源编码 算术编码",
+      "group": 3,
+      "title": "算术编码",
+      "url": "https://junxnone.github.io/math/#/0171_信息论_信源编码_算术编码",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 信息论 信源编码 熵编码与模型压缩",
+      "group": 3,
+      "title": "熵编码与模型压缩",
+      "url": "https://junxnone.github.io/math/#/0172_信息论_信源编码_熵编码与模型压缩",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "math 线性代数 Matrix 矩阵分解 LU分解",
       "group": 4,
       "title": "LU分解",
@@ -2483,6 +2564,69 @@
     {
       "source": "math 优化理论 非凸优化",
       "target": "math 优化理论 非凸优化 模拟退火进阶",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 信息论 熵",
+      "target": "math 信息论 熵 联合熵与条件熵",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 信息论 熵",
+      "target": "math 信息论 熵 困惑度",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 信息论 互信息与KL散度",
+      "target": "math 信息论 互信息与KL散度 JS散度",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 信息论 互信息与KL散度",
+      "target": "math 信息论 互信息与KL散度 f散度",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 信息论 互信息与KL散度",
+      "target": "math 信息论 互信息与KL散度 Wasserstein距离",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 信息论 互信息与KL散度",
+      "target": "math 信息论 互信息与KL散度 数据处理不等式",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 信息论 信源编码",
+      "target": "math 信息论 信源编码 Huffman编码",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 信息论 信源编码",
+      "target": "math 信息论 信源编码 算术编码",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 信息论 信源编码",
+      "target": "math 信息论 信源编码 熵编码与模型压缩",
       "value": 3,
       "visible": true,
       "expand": true

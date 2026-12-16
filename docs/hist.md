@@ -4,6 +4,15 @@
 
 #### **Created**
 
+- 2026-12-16 17:40&nbsp;&nbsp; [熵编码与模型压缩](/0172_信息论_信源编码_熵编码与模型压缩)&nbsp;&nbsp; :bookmark:信息论 :bookmark:信源编码 :bookmark:熵编码与模型压缩
+- 2026-12-16 17:40&nbsp;&nbsp; [算术编码](/0171_信息论_信源编码_算术编码)&nbsp;&nbsp; :bookmark:信息论 :bookmark:信源编码 :bookmark:算术编码
+- 2026-12-16 17:40&nbsp;&nbsp; [Huffman 编码](/0170_信息论_信源编码_Huffman编码)&nbsp;&nbsp; :bookmark:信息论 :bookmark:信源编码 :bookmark:Huffman编码
+- 2026-12-16 17:40&nbsp;&nbsp; [数据处理不等式](/0169_信息论_互信息与KL散度_数据处理不等式)&nbsp;&nbsp; :bookmark:信息论 :bookmark:互信息与KL散度 :bookmark:数据处理不等式
+- 2026-12-16 17:40&nbsp;&nbsp; [Wasserstein 距离](/0168_信息论_互信息与KL散度_Wasserstein距离)&nbsp;&nbsp; :bookmark:信息论 :bookmark:互信息与KL散度 :bookmark:Wasserstein距离
+- 2026-12-16 17:40&nbsp;&nbsp; [f 散度](/0167_信息论_互信息与KL散度_f散度)&nbsp;&nbsp; :bookmark:信息论 :bookmark:互信息与KL散度 :bookmark:f散度
+- 2026-12-16 17:40&nbsp;&nbsp; [JS 散度](/0166_信息论_互信息与KL散度_JS散度)&nbsp;&nbsp; :bookmark:信息论 :bookmark:互信息与KL散度 :bookmark:JS散度
+- 2026-12-16 17:40&nbsp;&nbsp; [困惑度 Perplexity](/0165_信息论_熵_困惑度)&nbsp;&nbsp; :bookmark:信息论 :bookmark:熵 :bookmark:困惑度
+- 2026-12-16 17:40&nbsp;&nbsp; [联合熵与条件熵](/0163_信息论_熵_联合熵与条件熵)&nbsp;&nbsp; :bookmark:信息论 :bookmark:熵 :bookmark:联合熵与条件熵
 - 2026-12-06 23:30&nbsp;&nbsp; [相关性分析](/0162_数理统计_相关性分析)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:相关性分析
 - 2026-11-28 22:28&nbsp;&nbsp; [[Math RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/math/0161_RoadMap.md&base=https://junxnone.github.io/math/%23)](/0161_RoadMap)&nbsp;&nbsp; :bookmark:RoadMap
 - 2026-11-27 10:44&nbsp;&nbsp; [随机算法与哈希](/0160_离散数学_随机算法与哈希)&nbsp;&nbsp; :bookmark:离散数学 :bookmark:随机算法与哈希
@@ -167,6 +176,15 @@
 
 #### **Updated**
 
+- 2026-12-16 17:40&nbsp;&nbsp; [熵编码与模型压缩](/0172_信息论_信源编码_熵编码与模型压缩)&nbsp;&nbsp; :bookmark:信息论 :bookmark:信源编码 :bookmark:熵编码与模型压缩
+- 2026-12-16 17:40&nbsp;&nbsp; [算术编码](/0171_信息论_信源编码_算术编码)&nbsp;&nbsp; :bookmark:信息论 :bookmark:信源编码 :bookmark:算术编码
+- 2026-12-16 17:40&nbsp;&nbsp; [Huffman 编码](/0170_信息论_信源编码_Huffman编码)&nbsp;&nbsp; :bookmark:信息论 :bookmark:信源编码 :bookmark:Huffman编码
+- 2026-12-16 17:40&nbsp;&nbsp; [数据处理不等式](/0169_信息论_互信息与KL散度_数据处理不等式)&nbsp;&nbsp; :bookmark:信息论 :bookmark:互信息与KL散度 :bookmark:数据处理不等式
+- 2026-12-16 17:40&nbsp;&nbsp; [Wasserstein 距离](/0168_信息论_互信息与KL散度_Wasserstein距离)&nbsp;&nbsp; :bookmark:信息论 :bookmark:互信息与KL散度 :bookmark:Wasserstein距离
+- 2026-12-16 17:40&nbsp;&nbsp; [f 散度](/0167_信息论_互信息与KL散度_f散度)&nbsp;&nbsp; :bookmark:信息论 :bookmark:互信息与KL散度 :bookmark:f散度
+- 2026-12-16 17:40&nbsp;&nbsp; [JS 散度](/0166_信息论_互信息与KL散度_JS散度)&nbsp;&nbsp; :bookmark:信息论 :bookmark:互信息与KL散度 :bookmark:JS散度
+- 2026-12-16 17:40&nbsp;&nbsp; [困惑度 Perplexity](/0165_信息论_熵_困惑度)&nbsp;&nbsp; :bookmark:信息论 :bookmark:熵 :bookmark:困惑度
+- 2026-12-16 17:40&nbsp;&nbsp; [联合熵与条件熵](/0163_信息论_熵_联合熵与条件熵)&nbsp;&nbsp; :bookmark:信息论 :bookmark:熵 :bookmark:联合熵与条件熵
 - 2026-12-07 09:16&nbsp;&nbsp; [相关性分析](/0162_数理统计_相关性分析)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:相关性分析
 - 2026-12-07 09:10&nbsp;&nbsp; [[Math RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/math/0161_RoadMap.md&base=https://junxnone.github.io/math/%23)](/0161_RoadMap)&nbsp;&nbsp; :bookmark:RoadMap
 - 2026-11-29 19:59&nbsp;&nbsp; [随机算法与哈希](/0160_离散数学_随机算法与哈希)&nbsp;&nbsp; :bookmark:离散数学 :bookmark:随机算法与哈希
