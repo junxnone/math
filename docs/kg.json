@@ -2035,6 +2035,114 @@
       "childLinks": []
     },
     {
+      "id": "math 线性代数 SVD 随机化SVD",
+      "group": 3,
+      "title": "随机化 SVD",
+      "url": "https://junxnone.github.io/math/#/0237_线性代数_SVD_随机化SVD",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 线性代数 张量基础 Tucker与CP张量分解",
+      "group": 3,
+      "title": "Tucker 与 CP 张量分解",
+      "url": "https://junxnone.github.io/math/#/0238_线性代数_张量基础_Tucker与CP张量分解",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 线性代数 PCA 白化",
+      "group": 3,
+      "title": "白化",
+      "url": "https://junxnone.github.io/math/#/0239_线性代数_PCA_白化",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 线性代数 PCA LDA线性判别分析",
+      "group": 3,
+      "title": "LDA 线性判别分析",
+      "url": "https://junxnone.github.io/math/#/0240_线性代数_PCA_LDA线性判别分析",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 线性代数 PCA 核PCA",
+      "group": 3,
+      "title": "核 PCA",
+      "url": "https://junxnone.github.io/math/#/0241_线性代数_PCA_核PCA",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 线性代数 PCA 随机投影",
+      "group": 3,
+      "title": "随机投影",
+      "url": "https://junxnone.github.io/math/#/0242_线性代数_PCA_随机投影",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 线性代数 张量基础 张量形状与广播",
+      "group": 3,
+      "title": "张量形状与广播",
+      "url": "https://junxnone.github.io/math/#/0251_线性代数_张量基础_张量形状与广播",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 线性代数 张量基础 张量收缩einsum",
+      "group": 3,
+      "title": "张量收缩 einsum",
+      "url": "https://junxnone.github.io/math/#/0252_线性代数_张量基础_张量收缩einsum",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 线性代数 张量基础 内存布局",
+      "group": 3,
+      "title": "内存布局 NCHW NHWC",
+      "url": "https://junxnone.github.io/math/#/0253_线性代数_张量基础_内存布局",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 线性代数 Matrix 稀疏矩阵",
+      "group": 3,
+      "title": "稀疏矩阵",
+      "url": "https://junxnone.github.io/math/#/0254_线性代数_Matrix_稀疏矩阵",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 线性代数 Matrix Toeplitz与循环矩阵",
+      "group": 3,
+      "title": "Toeplitz 与循环矩阵",
+      "url": "https://junxnone.github.io/math/#/0255_线性代数_Matrix_Toeplitz与循环矩阵",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 线性代数 Matrix 低秩加对角结构",
+      "group": 3,
+      "title": "低秩加对角结构",
+      "url": "https://junxnone.github.io/math/#/0256_线性代数_Matrix_低秩加对角结构",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "math 线性代数 Matrix 矩阵分解 LU分解",
       "group": 4,
       "title": "LU分解",
@@ -2080,10 +2188,109 @@
       "childLinks": []
     },
     {
+      "id": "math 线性代数 Matrix 矩阵分解 特征分解",
+      "group": 4,
+      "title": "特征分解",
+      "url": "https://junxnone.github.io/math/#/0234_线性代数_Matrix_矩阵分解_特征分解",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 线性代数 Matrix 矩阵分解 极分解",
+      "group": 4,
+      "title": "极分解",
+      "url": "https://junxnone.github.io/math/#/0235_线性代数_Matrix_矩阵分解_极分解",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 线性代数 Matrix 范数与条件数 Frobenius范数与谱范数",
+      "group": 4,
+      "title": "Frobenius 范数与谱范数",
+      "url": "https://junxnone.github.io/math/#/0243_线性代数_Matrix_范数与条件数_Frobenius范数与谱范数",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 线性代数 Matrix 范数与条件数 核范数",
+      "group": 4,
+      "title": "核范数",
+      "url": "https://junxnone.github.io/math/#/0244_线性代数_Matrix_范数与条件数_核范数",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 线性代数 Matrix 范数与条件数 矩阵扰动理论",
+      "group": 4,
+      "title": "矩阵扰动理论",
+      "url": "https://junxnone.github.io/math/#/0245_线性代数_Matrix_范数与条件数_矩阵扰动理论",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 线性代数 Matrix 矩阵函数与矩阵指数 矩阵对数与平方根",
+      "group": 4,
+      "title": "矩阵对数与平方根",
+      "url": "https://junxnone.github.io/math/#/0246_线性代数_Matrix_矩阵函数与矩阵指数_矩阵对数与平方根",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 线性代数 Matrix 矩阵微积分 分子布局与分母布局",
+      "group": 4,
+      "title": "分子布局与分母布局",
+      "url": "https://junxnone.github.io/math/#/0247_线性代数_Matrix_矩阵微积分_分子布局与分母布局",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 线性代数 Matrix 矩阵微积分 迹技巧求导",
+      "group": 4,
+      "title": "迹技巧求导",
+      "url": "https://junxnone.github.io/math/#/0248_线性代数_Matrix_矩阵微积分_迹技巧求导",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 线性代数 Matrix 矩阵微积分 行列式与逆的导数",
+      "group": 4,
+      "title": "行列式与逆的导数",
+      "url": "https://junxnone.github.io/math/#/0249_线性代数_Matrix_矩阵微积分_行列式与逆的导数",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 线性代数 Matrix 矩阵微积分 常见层的梯度",
+      "group": 4,
+      "title": "常见层的梯度 Linear Softmax LayerNorm",
+      "url": "https://junxnone.github.io/math/#/0250_线性代数_Matrix_矩阵微积分_常见层的梯度",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "math 线性代数 Matrix 秩 秩 零化度定理",
       "group": 5,
       "title": "秩-零化度定理",
       "url": "https://junxnone.github.io/math/#/0225_线性代数_Matrix_秩_秩_零化度定理",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 线性代数 Matrix 矩阵分解 低秩近似Eckart Young",
+      "group": 5,
+      "title": "低秩近似 Eckart-Young",
+      "url": "https://junxnone.github.io/math/#/0236_线性代数_Matrix_矩阵分解_低秩近似Eckart_Young",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -3043,6 +3250,34 @@
       "expand": true
     },
     {
+      "source": "math 线性代数 Matrix",
+      "target": "math 线性代数 Matrix 稀疏矩阵",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 线性代数 Matrix",
+      "target": "math 线性代数 Matrix Toeplitz与循环矩阵",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 线性代数 Matrix",
+      "target": "math 线性代数 Matrix 低秩加对角结构",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 线性代数 SVD",
+      "target": "math 线性代数 SVD 随机化SVD",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "math 线性代数 向量空间",
       "target": "math 线性代数 向量空间 希尔伯特空间与核方法",
       "value": 3,
@@ -3164,6 +3399,62 @@
     {
       "source": "math 线性代数 线性变换",
       "target": "math 线性代数 线性变换 仿射变换",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 线性代数 PCA",
+      "target": "math 线性代数 PCA 白化",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 线性代数 PCA",
+      "target": "math 线性代数 PCA LDA线性判别分析",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 线性代数 PCA",
+      "target": "math 线性代数 PCA 核PCA",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 线性代数 PCA",
+      "target": "math 线性代数 PCA 随机投影",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 线性代数 张量基础",
+      "target": "math 线性代数 张量基础 Tucker与CP张量分解",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 线性代数 张量基础",
+      "target": "math 线性代数 张量基础 张量形状与广播",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 线性代数 张量基础",
+      "target": "math 线性代数 张量基础 张量收缩einsum",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 线性代数 张量基础",
+      "target": "math 线性代数 张量基础 内存布局",
       "value": 3,
       "visible": true,
       "expand": true
@@ -3682,6 +3973,76 @@
     {
       "source": "math 线性代数 Matrix 矩阵分解",
       "target": "math 线性代数 Matrix 矩阵分解 非负矩阵分解",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 线性代数 Matrix 矩阵分解",
+      "target": "math 线性代数 Matrix 矩阵分解 特征分解",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 线性代数 Matrix 矩阵分解",
+      "target": "math 线性代数 Matrix 矩阵分解 极分解",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 线性代数 Matrix 范数与条件数",
+      "target": "math 线性代数 Matrix 范数与条件数 Frobenius范数与谱范数",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 线性代数 Matrix 范数与条件数",
+      "target": "math 线性代数 Matrix 范数与条件数 核范数",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 线性代数 Matrix 范数与条件数",
+      "target": "math 线性代数 Matrix 范数与条件数 矩阵扰动理论",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 线性代数 Matrix 矩阵微积分",
+      "target": "math 线性代数 Matrix 矩阵微积分 分子布局与分母布局",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 线性代数 Matrix 矩阵微积分",
+      "target": "math 线性代数 Matrix 矩阵微积分 迹技巧求导",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 线性代数 Matrix 矩阵微积分",
+      "target": "math 线性代数 Matrix 矩阵微积分 行列式与逆的导数",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 线性代数 Matrix 矩阵微积分",
+      "target": "math 线性代数 Matrix 矩阵微积分 常见层的梯度",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 线性代数 Matrix 矩阵函数与矩阵指数",
+      "target": "math 线性代数 Matrix 矩阵函数与矩阵指数 矩阵对数与平方根",
       "value": 4,
       "visible": true,
       "expand": true

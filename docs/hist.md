@@ -4,6 +4,29 @@
 
 #### **Created**
 
+- 2026-12-16 18:11&nbsp;&nbsp; [低秩加对角结构](/0256_线性代数_Matrix_低秩加对角结构)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:低秩加对角结构
+- 2026-12-16 18:11&nbsp;&nbsp; [Toeplitz 与循环矩阵](/0255_线性代数_Matrix_Toeplitz与循环矩阵)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:Toeplitz与循环矩阵
+- 2026-12-16 18:11&nbsp;&nbsp; [稀疏矩阵](/0254_线性代数_Matrix_稀疏矩阵)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:稀疏矩阵
+- 2026-12-16 18:11&nbsp;&nbsp; [内存布局 NCHW NHWC](/0253_线性代数_张量基础_内存布局)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:张量基础 :bookmark:内存布局
+- 2026-12-16 18:11&nbsp;&nbsp; [张量收缩 einsum](/0252_线性代数_张量基础_张量收缩einsum)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:张量基础 :bookmark:张量收缩einsum
+- 2026-12-16 18:11&nbsp;&nbsp; [张量形状与广播](/0251_线性代数_张量基础_张量形状与广播)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:张量基础 :bookmark:张量形状与广播
+- 2026-12-16 18:11&nbsp;&nbsp; [常见层的梯度 Linear Softmax LayerNorm](/0250_线性代数_Matrix_矩阵微积分_常见层的梯度)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:矩阵微积分 :bookmark:常见层的梯度
+- 2026-12-16 18:11&nbsp;&nbsp; [行列式与逆的导数](/0249_线性代数_Matrix_矩阵微积分_行列式与逆的导数)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:矩阵微积分 :bookmark:行列式与逆的导数
+- 2026-12-16 18:11&nbsp;&nbsp; [迹技巧求导](/0248_线性代数_Matrix_矩阵微积分_迹技巧求导)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:矩阵微积分 :bookmark:迹技巧求导
+- 2026-12-16 18:11&nbsp;&nbsp; [分子布局与分母布局](/0247_线性代数_Matrix_矩阵微积分_分子布局与分母布局)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:矩阵微积分 :bookmark:分子布局与分母布局
+- 2026-12-16 18:11&nbsp;&nbsp; [矩阵对数与平方根](/0246_线性代数_Matrix_矩阵函数与矩阵指数_矩阵对数与平方根)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:矩阵函数与矩阵指数 :bookmark:矩阵对数与平方根
+- 2026-12-16 18:11&nbsp;&nbsp; [矩阵扰动理论](/0245_线性代数_Matrix_范数与条件数_矩阵扰动理论)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:范数与条件数 :bookmark:矩阵扰动理论
+- 2026-12-16 18:11&nbsp;&nbsp; [核范数](/0244_线性代数_Matrix_范数与条件数_核范数)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:范数与条件数 :bookmark:核范数
+- 2026-12-16 18:11&nbsp;&nbsp; [Frobenius 范数与谱范数](/0243_线性代数_Matrix_范数与条件数_Frobenius范数与谱范数)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:范数与条件数 :bookmark:Frobenius范数与谱范数
+- 2026-12-16 18:10&nbsp;&nbsp; [随机投影](/0242_线性代数_PCA_随机投影)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:PCA :bookmark:随机投影
+- 2026-12-16 18:10&nbsp;&nbsp; [核 PCA](/0241_线性代数_PCA_核PCA)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:PCA :bookmark:核PCA
+- 2026-12-16 18:10&nbsp;&nbsp; [LDA 线性判别分析](/0240_线性代数_PCA_LDA线性判别分析)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:PCA :bookmark:LDA线性判别分析
+- 2026-12-16 18:10&nbsp;&nbsp; [白化](/0239_线性代数_PCA_白化)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:PCA :bookmark:白化
+- 2026-12-16 18:10&nbsp;&nbsp; [Tucker 与 CP 张量分解](/0238_线性代数_张量基础_Tucker与CP张量分解)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:张量基础 :bookmark:Tucker与CP张量分解
+- 2026-12-16 18:10&nbsp;&nbsp; [随机化 SVD](/0237_线性代数_SVD_随机化SVD)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:SVD :bookmark:随机化SVD
+- 2026-12-16 18:10&nbsp;&nbsp; [低秩近似 Eckart-Young](/0236_线性代数_Matrix_矩阵分解_低秩近似Eckart_Young)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:矩阵分解 :bookmark:低秩近似Eckart :bookmark:Young
+- 2026-12-16 18:10&nbsp;&nbsp; [极分解](/0235_线性代数_Matrix_矩阵分解_极分解)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:矩阵分解 :bookmark:极分解
+- 2026-12-16 18:10&nbsp;&nbsp; [特征分解](/0234_线性代数_Matrix_矩阵分解_特征分解)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:矩阵分解 :bookmark:特征分解
 - 2026-12-16 18:03&nbsp;&nbsp; [Jordan 标准形](/0233_线性代数_特征值与特征向量_Jordan标准形)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:特征值与特征向量 :bookmark:Jordan标准形
 - 2026-12-16 18:03&nbsp;&nbsp; [幂迭代](/0232_线性代数_特征值与特征向量_幂迭代)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:特征值与特征向量 :bookmark:幂迭代
 - 2026-12-16 18:03&nbsp;&nbsp; [瑞利商](/0231_线性代数_特征值与特征向量_瑞利商)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:特征值与特征向量 :bookmark:瑞利商
@@ -238,6 +261,29 @@
 
 #### **Updated**
 
+- 2026-12-16 18:11&nbsp;&nbsp; [低秩加对角结构](/0256_线性代数_Matrix_低秩加对角结构)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:低秩加对角结构
+- 2026-12-16 18:11&nbsp;&nbsp; [Toeplitz 与循环矩阵](/0255_线性代数_Matrix_Toeplitz与循环矩阵)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:Toeplitz与循环矩阵
+- 2026-12-16 18:11&nbsp;&nbsp; [稀疏矩阵](/0254_线性代数_Matrix_稀疏矩阵)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:稀疏矩阵
+- 2026-12-16 18:11&nbsp;&nbsp; [内存布局 NCHW NHWC](/0253_线性代数_张量基础_内存布局)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:张量基础 :bookmark:内存布局
+- 2026-12-16 18:11&nbsp;&nbsp; [张量收缩 einsum](/0252_线性代数_张量基础_张量收缩einsum)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:张量基础 :bookmark:张量收缩einsum
+- 2026-12-16 18:11&nbsp;&nbsp; [张量形状与广播](/0251_线性代数_张量基础_张量形状与广播)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:张量基础 :bookmark:张量形状与广播
+- 2026-12-16 18:11&nbsp;&nbsp; [常见层的梯度 Linear Softmax LayerNorm](/0250_线性代数_Matrix_矩阵微积分_常见层的梯度)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:矩阵微积分 :bookmark:常见层的梯度
+- 2026-12-16 18:11&nbsp;&nbsp; [行列式与逆的导数](/0249_线性代数_Matrix_矩阵微积分_行列式与逆的导数)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:矩阵微积分 :bookmark:行列式与逆的导数
+- 2026-12-16 18:11&nbsp;&nbsp; [迹技巧求导](/0248_线性代数_Matrix_矩阵微积分_迹技巧求导)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:矩阵微积分 :bookmark:迹技巧求导
+- 2026-12-16 18:11&nbsp;&nbsp; [分子布局与分母布局](/0247_线性代数_Matrix_矩阵微积分_分子布局与分母布局)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:矩阵微积分 :bookmark:分子布局与分母布局
+- 2026-12-16 18:11&nbsp;&nbsp; [矩阵对数与平方根](/0246_线性代数_Matrix_矩阵函数与矩阵指数_矩阵对数与平方根)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:矩阵函数与矩阵指数 :bookmark:矩阵对数与平方根
+- 2026-12-16 18:11&nbsp;&nbsp; [矩阵扰动理论](/0245_线性代数_Matrix_范数与条件数_矩阵扰动理论)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:范数与条件数 :bookmark:矩阵扰动理论
+- 2026-12-16 18:11&nbsp;&nbsp; [核范数](/0244_线性代数_Matrix_范数与条件数_核范数)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:范数与条件数 :bookmark:核范数
+- 2026-12-16 18:11&nbsp;&nbsp; [Frobenius 范数与谱范数](/0243_线性代数_Matrix_范数与条件数_Frobenius范数与谱范数)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:范数与条件数 :bookmark:Frobenius范数与谱范数
+- 2026-12-16 18:10&nbsp;&nbsp; [随机投影](/0242_线性代数_PCA_随机投影)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:PCA :bookmark:随机投影
+- 2026-12-16 18:10&nbsp;&nbsp; [核 PCA](/0241_线性代数_PCA_核PCA)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:PCA :bookmark:核PCA
+- 2026-12-16 18:10&nbsp;&nbsp; [LDA 线性判别分析](/0240_线性代数_PCA_LDA线性判别分析)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:PCA :bookmark:LDA线性判别分析
+- 2026-12-16 18:10&nbsp;&nbsp; [白化](/0239_线性代数_PCA_白化)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:PCA :bookmark:白化
+- 2026-12-16 18:10&nbsp;&nbsp; [Tucker 与 CP 张量分解](/0238_线性代数_张量基础_Tucker与CP张量分解)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:张量基础 :bookmark:Tucker与CP张量分解
+- 2026-12-16 18:10&nbsp;&nbsp; [随机化 SVD](/0237_线性代数_SVD_随机化SVD)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:SVD :bookmark:随机化SVD
+- 2026-12-16 18:10&nbsp;&nbsp; [低秩近似 Eckart-Young](/0236_线性代数_Matrix_矩阵分解_低秩近似Eckart_Young)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:矩阵分解 :bookmark:低秩近似Eckart :bookmark:Young
+- 2026-12-16 18:10&nbsp;&nbsp; [极分解](/0235_线性代数_Matrix_矩阵分解_极分解)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:矩阵分解 :bookmark:极分解
+- 2026-12-16 18:10&nbsp;&nbsp; [特征分解](/0234_线性代数_Matrix_矩阵分解_特征分解)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:矩阵分解 :bookmark:特征分解
 - 2026-12-16 18:04&nbsp;&nbsp; [[Math RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/math/0161_RoadMap.md&base=https://junxnone.github.io/math/%23)](/0161_RoadMap)&nbsp;&nbsp; :bookmark:RoadMap
 - 2026-12-16 18:03&nbsp;&nbsp; [Jordan 标准形](/0233_线性代数_特征值与特征向量_Jordan标准形)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:特征值与特征向量 :bookmark:Jordan标准形
 - 2026-12-16 18:03&nbsp;&nbsp; [幂迭代](/0232_线性代数_特征值与特征向量_幂迭代)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:特征值与特征向量 :bookmark:幂迭代
