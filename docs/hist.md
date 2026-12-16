@@ -261,6 +261,7 @@
 
 #### **Updated**
 
+- 2026-12-16 18:12&nbsp;&nbsp; [[Math RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/math/0161_RoadMap.md&base=https://junxnone.github.io/math/%23)](/0161_RoadMap)&nbsp;&nbsp; :bookmark:RoadMap
 - 2026-12-16 18:11&nbsp;&nbsp; [低秩加对角结构](/0256_线性代数_Matrix_低秩加对角结构)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:低秩加对角结构
 - 2026-12-16 18:11&nbsp;&nbsp; [Toeplitz 与循环矩阵](/0255_线性代数_Matrix_Toeplitz与循环矩阵)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:Toeplitz与循环矩阵
 - 2026-12-16 18:11&nbsp;&nbsp; [稀疏矩阵](/0254_线性代数_Matrix_稀疏矩阵)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:稀疏矩阵
@@ -284,7 +285,6 @@
 - 2026-12-16 18:10&nbsp;&nbsp; [低秩近似 Eckart-Young](/0236_线性代数_Matrix_矩阵分解_低秩近似Eckart_Young)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:矩阵分解 :bookmark:低秩近似Eckart :bookmark:Young
 - 2026-12-16 18:10&nbsp;&nbsp; [极分解](/0235_线性代数_Matrix_矩阵分解_极分解)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:矩阵分解 :bookmark:极分解
 - 2026-12-16 18:10&nbsp;&nbsp; [特征分解](/0234_线性代数_Matrix_矩阵分解_特征分解)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:矩阵分解 :bookmark:特征分解
-- 2026-12-16 18:04&nbsp;&nbsp; [[Math RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/math/0161_RoadMap.md&base=https://junxnone.github.io/math/%23)](/0161_RoadMap)&nbsp;&nbsp; :bookmark:RoadMap
 - 2026-12-16 18:03&nbsp;&nbsp; [Jordan 标准形](/0233_线性代数_特征值与特征向量_Jordan标准形)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:特征值与特征向量 :bookmark:Jordan标准形
 - 2026-12-16 18:03&nbsp;&nbsp; [幂迭代](/0232_线性代数_特征值与特征向量_幂迭代)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:特征值与特征向量 :bookmark:幂迭代
 - 2026-12-16 18:03&nbsp;&nbsp; [瑞利商](/0231_线性代数_特征值与特征向量_瑞利商)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:特征值与特征向量 :bookmark:瑞利商
