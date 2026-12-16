@@ -3160,6 +3160,105 @@
       "childLinks": []
     },
     {
+      "id": "math 图论 图的表示与遍历 拓扑排序",
+      "group": 3,
+      "title": "拓扑排序",
+      "url": "https://junxnone.github.io/math/#/0393_图论_图的表示与遍历_拓扑排序",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 图论 图的表示与遍历 有向无环图DAG",
+      "group": 3,
+      "title": "有向无环图 DAG",
+      "url": "https://junxnone.github.io/math/#/0394_图论_图的表示与遍历_有向无环图DAG",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 图论 树 KD树",
+      "group": 3,
+      "title": "KD 树",
+      "url": "https://junxnone.github.io/math/#/0395_图论_树_KD树",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 图论 最短路径 A星搜索",
+      "group": 3,
+      "title": "A* 搜索",
+      "url": "https://junxnone.github.io/math/#/0396_图论_最短路径_A星搜索",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 图论 匹配 匈牙利算法",
+      "group": 3,
+      "title": "匈牙利算法",
+      "url": "https://junxnone.github.io/math/#/0397_图论_匹配_匈牙利算法",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 图论 网络流 最小割与图割分割",
+      "group": 3,
+      "title": "最小割与图割分割",
+      "url": "https://junxnone.github.io/math/#/0398_图论_网络流_最小割与图割分割",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 图论 NP难问题 团与独立集",
+      "group": 3,
+      "title": "团与独立集",
+      "url": "https://junxnone.github.io/math/#/0399_图论_NP难问题_团与独立集",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 图论 谱图论 图拉普拉斯矩阵",
+      "group": 3,
+      "title": "图拉普拉斯矩阵",
+      "url": "https://junxnone.github.io/math/#/0400_图论_谱图论_图拉普拉斯矩阵",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 图论 谱图论 谱聚类",
+      "group": 3,
+      "title": "谱聚类",
+      "url": "https://junxnone.github.io/math/#/0401_图论_谱图论_谱聚类",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 图论 图神经网络基础 消息传递",
+      "group": 3,
+      "title": "消息传递",
+      "url": "https://junxnone.github.io/math/#/0402_图论_图神经网络基础_消息传递",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 图论 图神经网络基础 图卷积GCN",
+      "group": 3,
+      "title": "图卷积 GCN",
+      "url": "https://junxnone.github.io/math/#/0403_图论_图神经网络基础_图卷积GCN",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "math 线性代数 Matrix 矩阵分解 LU分解",
       "group": 4,
       "title": "LU分解",
@@ -5921,6 +6020,27 @@
       "expand": true
     },
     {
+      "source": "math 图论 图的表示与遍历",
+      "target": "math 图论 图的表示与遍历 拓扑排序",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 图论 图的表示与遍历",
+      "target": "math 图论 图的表示与遍历 有向无环图DAG",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 图论 最短路径",
+      "target": "math 图论 最短路径 A星搜索",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "math 图论 树",
       "target": "math 图论 树 四叉树与八叉树进阶",
       "value": 3,
@@ -5928,8 +6048,64 @@
       "expand": true
     },
     {
+      "source": "math 图论 树",
+      "target": "math 图论 树 KD树",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 图论 网络流",
+      "target": "math 图论 网络流 最小割与图割分割",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 图论 匹配",
+      "target": "math 图论 匹配 匈牙利算法",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "math 图论 谱图论",
       "target": "math 图论 谱图论 PageRank",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 图论 谱图论",
+      "target": "math 图论 谱图论 图拉普拉斯矩阵",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 图论 谱图论",
+      "target": "math 图论 谱图论 谱聚类",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 图论 NP难问题",
+      "target": "math 图论 NP难问题 团与独立集",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 图论 图神经网络基础",
+      "target": "math 图论 图神经网络基础 消息传递",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 图论 图神经网络基础",
+      "target": "math 图论 图神经网络基础 图卷积GCN",
       "value": 3,
       "visible": true,
       "expand": true
