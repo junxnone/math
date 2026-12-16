@@ -4,6 +4,15 @@
 
 #### **Created**
 
+- 2026-12-16 18:43&nbsp;&nbsp; [AdaGrad RMSProp](/0319_优化理论_一阶方法与随机梯度_AdaGrad与RMSProp)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:一阶方法与随机梯度 :bookmark:AdaGrad与RMSProp
+- 2026-12-16 18:43&nbsp;&nbsp; [Momentum 与 Nesterov](/0318_优化理论_一阶方法与随机梯度_Momentum与Nesterov)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:一阶方法与随机梯度 :bookmark:Momentum与Nesterov
+- 2026-12-16 18:43&nbsp;&nbsp; [梯度下降](/0317_优化理论_一阶方法与随机梯度_梯度下降)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:一阶方法与随机梯度 :bookmark:梯度下降
+- 2026-12-16 18:43&nbsp;&nbsp; [收敛速率](/0316_优化理论_无约束优化_收敛速率)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:无约束优化 :bookmark:收敛速率
+- 2026-12-16 18:43&nbsp;&nbsp; [信赖域](/0315_优化理论_无约束优化_信赖域)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:无约束优化 :bookmark:信赖域
+- 2026-12-16 18:43&nbsp;&nbsp; [线搜索与 Armijo 条件](/0314_优化理论_无约束优化_线搜索与Armijo条件)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:无约束优化 :bookmark:线搜索与Armijo条件
+- 2026-12-16 18:43&nbsp;&nbsp; [共轭函数](/0313_优化理论_凸集与凸函数_共轭函数)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:凸集与凸函数 :bookmark:共轭函数
+- 2026-12-16 18:43&nbsp;&nbsp; [次梯度](/0312_优化理论_凸集与凸函数_次梯度)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:凸集与凸函数 :bookmark:次梯度
+- 2026-12-16 18:43&nbsp;&nbsp; [强凸与光滑](/0311_优化理论_凸集与凸函数_强凸与光滑)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:凸集与凸函数 :bookmark:强凸与光滑
 - 2026-12-16 18:32&nbsp;&nbsp; [评价指标 Precision Recall AUC](/0310_数理统计_评价指标)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:评价指标
 - 2026-12-16 18:32&nbsp;&nbsp; [VC 维](/0309_数理统计_VC维)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:VC维
 - 2026-12-16 18:32&nbsp;&nbsp; [PAC 学习](/0308_数理统计_PAC学习)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:PAC学习
@@ -315,6 +324,15 @@
 
 #### **Updated**
 
+- 2026-12-16 18:43&nbsp;&nbsp; [AdaGrad RMSProp](/0319_优化理论_一阶方法与随机梯度_AdaGrad与RMSProp)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:一阶方法与随机梯度 :bookmark:AdaGrad与RMSProp
+- 2026-12-16 18:43&nbsp;&nbsp; [Momentum 与 Nesterov](/0318_优化理论_一阶方法与随机梯度_Momentum与Nesterov)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:一阶方法与随机梯度 :bookmark:Momentum与Nesterov
+- 2026-12-16 18:43&nbsp;&nbsp; [梯度下降](/0317_优化理论_一阶方法与随机梯度_梯度下降)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:一阶方法与随机梯度 :bookmark:梯度下降
+- 2026-12-16 18:43&nbsp;&nbsp; [收敛速率](/0316_优化理论_无约束优化_收敛速率)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:无约束优化 :bookmark:收敛速率
+- 2026-12-16 18:43&nbsp;&nbsp; [信赖域](/0315_优化理论_无约束优化_信赖域)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:无约束优化 :bookmark:信赖域
+- 2026-12-16 18:43&nbsp;&nbsp; [线搜索与 Armijo 条件](/0314_优化理论_无约束优化_线搜索与Armijo条件)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:无约束优化 :bookmark:线搜索与Armijo条件
+- 2026-12-16 18:43&nbsp;&nbsp; [共轭函数](/0313_优化理论_凸集与凸函数_共轭函数)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:凸集与凸函数 :bookmark:共轭函数
+- 2026-12-16 18:43&nbsp;&nbsp; [次梯度](/0312_优化理论_凸集与凸函数_次梯度)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:凸集与凸函数 :bookmark:次梯度
+- 2026-12-16 18:43&nbsp;&nbsp; [强凸与光滑](/0311_优化理论_凸集与凸函数_强凸与光滑)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:凸集与凸函数 :bookmark:强凸与光滑
 - 2026-12-16 18:33&nbsp;&nbsp; [[Math RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/math/0161_RoadMap.md&base=https://junxnone.github.io/math/%23)](/0161_RoadMap)&nbsp;&nbsp; :bookmark:RoadMap
 - 2026-12-16 18:32&nbsp;&nbsp; [评价指标 Precision Recall AUC](/0310_数理统计_评价指标)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:评价指标
 - 2026-12-16 18:32&nbsp;&nbsp; [VC 维](/0309_数理统计_VC维)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:VC维

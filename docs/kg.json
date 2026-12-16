@@ -2521,6 +2521,87 @@
       "childLinks": []
     },
     {
+      "id": "math 优化理论 凸集与凸函数 强凸与光滑",
+      "group": 3,
+      "title": "强凸与光滑",
+      "url": "https://junxnone.github.io/math/#/0311_优化理论_凸集与凸函数_强凸与光滑",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 优化理论 凸集与凸函数 次梯度",
+      "group": 3,
+      "title": "次梯度",
+      "url": "https://junxnone.github.io/math/#/0312_优化理论_凸集与凸函数_次梯度",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 优化理论 凸集与凸函数 共轭函数",
+      "group": 3,
+      "title": "共轭函数",
+      "url": "https://junxnone.github.io/math/#/0313_优化理论_凸集与凸函数_共轭函数",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 优化理论 无约束优化 线搜索与Armijo条件",
+      "group": 3,
+      "title": "线搜索与 Armijo 条件",
+      "url": "https://junxnone.github.io/math/#/0314_优化理论_无约束优化_线搜索与Armijo条件",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 优化理论 无约束优化 信赖域",
+      "group": 3,
+      "title": "信赖域",
+      "url": "https://junxnone.github.io/math/#/0315_优化理论_无约束优化_信赖域",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 优化理论 无约束优化 收敛速率",
+      "group": 3,
+      "title": "收敛速率",
+      "url": "https://junxnone.github.io/math/#/0316_优化理论_无约束优化_收敛速率",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 优化理论 一阶方法与随机梯度 梯度下降",
+      "group": 3,
+      "title": "梯度下降",
+      "url": "https://junxnone.github.io/math/#/0317_优化理论_一阶方法与随机梯度_梯度下降",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 优化理论 一阶方法与随机梯度 Momentum与Nesterov",
+      "group": 3,
+      "title": "Momentum 与 Nesterov",
+      "url": "https://junxnone.github.io/math/#/0318_优化理论_一阶方法与随机梯度_Momentum与Nesterov",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 优化理论 一阶方法与随机梯度 AdaGrad与RMSProp",
+      "group": 3,
+      "title": "AdaGrad RMSProp",
+      "url": "https://junxnone.github.io/math/#/0319_优化理论_一阶方法与随机梯度_AdaGrad与RMSProp",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "math 线性代数 Matrix 矩阵分解 LU分解",
       "group": 4,
       "title": "LU分解",
@@ -4506,6 +4587,48 @@
       "expand": true
     },
     {
+      "source": "math 优化理论 凸集与凸函数",
+      "target": "math 优化理论 凸集与凸函数 强凸与光滑",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 优化理论 凸集与凸函数",
+      "target": "math 优化理论 凸集与凸函数 次梯度",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 优化理论 凸集与凸函数",
+      "target": "math 优化理论 凸集与凸函数 共轭函数",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 优化理论 无约束优化",
+      "target": "math 优化理论 无约束优化 线搜索与Armijo条件",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 优化理论 无约束优化",
+      "target": "math 优化理论 无约束优化 信赖域",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 优化理论 无约束优化",
+      "target": "math 优化理论 无约束优化 收敛速率",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "math 优化理论 约束优化与对偶",
       "target": "math 优化理论 约束优化与对偶 ADMM",
       "value": 3,
@@ -4522,6 +4645,27 @@
     {
       "source": "math 优化理论 线性规划",
       "target": "math 优化理论 线性规划 最优传输",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 优化理论 一阶方法与随机梯度",
+      "target": "math 优化理论 一阶方法与随机梯度 梯度下降",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 优化理论 一阶方法与随机梯度",
+      "target": "math 优化理论 一阶方法与随机梯度 Momentum与Nesterov",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 优化理论 一阶方法与随机梯度",
+      "target": "math 优化理论 一阶方法与随机梯度 AdaGrad与RMSProp",
       "value": 3,
       "visible": true,
       "expand": true
