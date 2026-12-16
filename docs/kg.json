@@ -2737,6 +2737,177 @@
       "childLinks": []
     },
     {
+      "id": "math 信号与傅里叶变换 信号与线性系统 冲激响应",
+      "group": 3,
+      "title": "冲激响应",
+      "url": "https://junxnone.github.io/math/#/0339_信号与傅里叶变换_信号与线性系统_冲激响应",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 信号与傅里叶变换 信号与线性系统 互相关",
+      "group": 3,
+      "title": "互相关",
+      "url": "https://junxnone.github.io/math/#/0340_信号与傅里叶变换_信号与线性系统_互相关",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 信号与傅里叶变换 信号与线性系统 因果与稳定",
+      "group": 3,
+      "title": "因果与稳定",
+      "url": "https://junxnone.github.io/math/#/0341_信号与傅里叶变换_信号与线性系统_因果与稳定",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 信号与傅里叶变换 连续傅里叶变换 卷积定理",
+      "group": 3,
+      "title": "卷积定理",
+      "url": "https://junxnone.github.io/math/#/0342_信号与傅里叶变换_连续傅里叶变换_卷积定理",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 信号与傅里叶变换 连续傅里叶变换 Parseval定理",
+      "group": 3,
+      "title": "Parseval 定理",
+      "url": "https://junxnone.github.io/math/#/0343_信号与傅里叶变换_连续傅里叶变换_Parseval定理",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 信号与傅里叶变换 离散傅里叶变换与FFT 二维DFT与图像频谱",
+      "group": 3,
+      "title": "二维 DFT 与图像频谱",
+      "url": "https://junxnone.github.io/math/#/0344_信号与傅里叶变换_离散傅里叶变换与FFT_二维DFT与图像频谱",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 信号与傅里叶变换 离散傅里叶变换与FFT DCT",
+      "group": 3,
+      "title": "DCT",
+      "url": "https://junxnone.github.io/math/#/0345_信号与傅里叶变换_离散傅里叶变换与FFT_DCT",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 信号与傅里叶变换 离散傅里叶变换与FFT 相位相关",
+      "group": 3,
+      "title": "相位相关",
+      "url": "https://junxnone.github.io/math/#/0346_信号与傅里叶变换_离散傅里叶变换与FFT_相位相关",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 信号与傅里叶变换 短时傅里叶与小波 梅尔频谱",
+      "group": 3,
+      "title": "梅尔频谱",
+      "url": "https://junxnone.github.io/math/#/0347_信号与傅里叶变换_短时傅里叶与小波_梅尔频谱",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 信号与傅里叶变换 采样定理 混叠与抗混叠",
+      "group": 3,
+      "title": "混叠与抗混叠",
+      "url": "https://junxnone.github.io/math/#/0348_信号与傅里叶变换_采样定理_混叠与抗混叠",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 信号与傅里叶变换 采样定理 上采样与下采样",
+      "group": 3,
+      "title": "上采样与下采样",
+      "url": "https://junxnone.github.io/math/#/0349_信号与傅里叶变换_采样定理_上采样与下采样",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 信号与傅里叶变换 滤波器 双边滤波",
+      "group": 3,
+      "title": "双边滤波",
+      "url": "https://junxnone.github.io/math/#/0351_信号与傅里叶变换_滤波器_双边滤波",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 信号与傅里叶变换 卷积 im2col与GEMM",
+      "group": 3,
+      "title": "im2col 与 GEMM",
+      "url": "https://junxnone.github.io/math/#/0354_信号与傅里叶变换_卷积_im2col与GEMM",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 信号与傅里叶变换 卷积 Winograd卷积",
+      "group": 3,
+      "title": "Winograd 卷积",
+      "url": "https://junxnone.github.io/math/#/0355_信号与傅里叶变换_卷积_Winograd卷积",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 信号与傅里叶变换 卷积 FFT卷积",
+      "group": 3,
+      "title": "FFT 卷积",
+      "url": "https://junxnone.github.io/math/#/0356_信号与傅里叶变换_卷积_FFT卷积",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 信号与傅里叶变换 卷积 可分离卷积",
+      "group": 3,
+      "title": "可分离卷积",
+      "url": "https://junxnone.github.io/math/#/0357_信号与傅里叶变换_卷积_可分离卷积",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 数值计算 误差与浮点数 灾难性抵消",
+      "group": 3,
+      "title": "灾难性抵消",
+      "url": "https://junxnone.github.io/math/#/0358_数值计算_误差与浮点数_灾难性抵消",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 数值计算 误差与浮点数 Kahan求和",
+      "group": 3,
+      "title": "Kahan 求和",
+      "url": "https://junxnone.github.io/math/#/0359_数值计算_误差与浮点数_Kahan求和",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 数值计算 误差与浮点数 在线softmax与Welford方差",
+      "group": 3,
+      "title": "在线 softmax 与 Welford 方差",
+      "url": "https://junxnone.github.io/math/#/0361_数值计算_误差与浮点数_在线softmax与Welford方差",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "math 线性代数 Matrix 矩阵分解 LU分解",
       "group": 4,
       "title": "LU分解",
@@ -2998,6 +3169,24 @@
       "childLinks": []
     },
     {
+      "id": "math 信号与傅里叶变换 滤波器 卡尔曼滤波 扩展卡尔曼与UKF",
+      "group": 4,
+      "title": "扩展卡尔曼与 UKF",
+      "url": "https://junxnone.github.io/math/#/0352_信号与傅里叶变换_滤波器_卡尔曼滤波_扩展卡尔曼与UKF",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 信号与傅里叶变换 滤波器 卡尔曼滤波 粒子滤波",
+      "group": 4,
+      "title": "粒子滤波",
+      "url": "https://junxnone.github.io/math/#/0353_信号与傅里叶变换_滤波器_卡尔曼滤波_粒子滤波",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "math 线性代数 Matrix 秩 秩 零化度定理",
       "group": 5,
       "title": "秩-零化度定理",
@@ -3029,6 +3218,15 @@
       "group": 5,
       "title": "AR MA ARIMA",
       "url": "https://junxnone.github.io/math/#/0283_概率论_随机过程初步_AR_MA_ARIMA",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 数值计算 误差与浮点数 数值稳定的softmax与log sum exp",
+      "group": 5,
+      "title": "数值稳定的 softmax 与 log-sum-exp",
+      "url": "https://junxnone.github.io/math/#/0360_数值计算_误差与浮点数_数值稳定的softmax与log_sum_exp",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -5094,6 +5292,104 @@
       "expand": true
     },
     {
+      "source": "math 信号与傅里叶变换 信号与线性系统",
+      "target": "math 信号与傅里叶变换 信号与线性系统 冲激响应",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 信号与傅里叶变换 信号与线性系统",
+      "target": "math 信号与傅里叶变换 信号与线性系统 互相关",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 信号与傅里叶变换 信号与线性系统",
+      "target": "math 信号与傅里叶变换 信号与线性系统 因果与稳定",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 信号与傅里叶变换 卷积",
+      "target": "math 信号与傅里叶变换 卷积 im2col与GEMM",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 信号与傅里叶变换 卷积",
+      "target": "math 信号与傅里叶变换 卷积 Winograd卷积",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 信号与傅里叶变换 卷积",
+      "target": "math 信号与傅里叶变换 卷积 FFT卷积",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 信号与傅里叶变换 卷积",
+      "target": "math 信号与傅里叶变换 卷积 可分离卷积",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 信号与傅里叶变换 连续傅里叶变换",
+      "target": "math 信号与傅里叶变换 连续傅里叶变换 卷积定理",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 信号与傅里叶变换 连续傅里叶变换",
+      "target": "math 信号与傅里叶变换 连续傅里叶变换 Parseval定理",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 信号与傅里叶变换 离散傅里叶变换与FFT",
+      "target": "math 信号与傅里叶变换 离散傅里叶变换与FFT 二维DFT与图像频谱",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 信号与傅里叶变换 离散傅里叶变换与FFT",
+      "target": "math 信号与傅里叶变换 离散傅里叶变换与FFT DCT",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 信号与傅里叶变换 离散傅里叶变换与FFT",
+      "target": "math 信号与傅里叶变换 离散傅里叶变换与FFT 相位相关",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 信号与傅里叶变换 采样定理",
+      "target": "math 信号与傅里叶变换 采样定理 混叠与抗混叠",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 信号与傅里叶变换 采样定理",
+      "target": "math 信号与傅里叶变换 采样定理 上采样与下采样",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "math 信号与傅里叶变换 滤波器",
       "target": "math 信号与傅里叶变换 滤波器 高斯滤波器进阶",
       "value": 3,
@@ -5103,6 +5399,41 @@
     {
       "source": "math 信号与傅里叶变换 滤波器",
       "target": "math 信号与傅里叶变换 滤波器 卡尔曼滤波",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 信号与傅里叶变换 滤波器",
+      "target": "math 信号与傅里叶变换 滤波器 双边滤波",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 信号与傅里叶变换 短时傅里叶与小波",
+      "target": "math 信号与傅里叶变换 短时傅里叶与小波 梅尔频谱",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 数值计算 误差与浮点数",
+      "target": "math 数值计算 误差与浮点数 灾难性抵消",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 数值计算 误差与浮点数",
+      "target": "math 数值计算 误差与浮点数 Kahan求和",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 数值计算 误差与浮点数",
+      "target": "math 数值计算 误差与浮点数 在线softmax与Welford方差",
       "value": 3,
       "visible": true,
       "expand": true
@@ -5299,6 +5630,20 @@
     {
       "source": "math 数理统计 贝叶斯统计 变分推断",
       "target": "math 数理统计 贝叶斯统计 变分推断 ELBO",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 信号与傅里叶变换 滤波器 卡尔曼滤波",
+      "target": "math 信号与傅里叶变换 滤波器 卡尔曼滤波 扩展卡尔曼与UKF",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 信号与傅里叶变换 滤波器 卡尔曼滤波",
+      "target": "math 信号与傅里叶变换 滤波器 卡尔曼滤波 粒子滤波",
       "value": 4,
       "visible": true,
       "expand": true

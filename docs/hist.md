@@ -4,6 +4,28 @@
 
 #### **Created**
 
+- 2026-12-16 19:03&nbsp;&nbsp; [在线 softmax 与 Welford 方差](/0361_数值计算_误差与浮点数_在线softmax与Welford方差)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:误差与浮点数 :bookmark:在线softmax与Welford方差
+- 2026-12-16 19:03&nbsp;&nbsp; [数值稳定的 softmax 与 log-sum-exp](/0360_数值计算_误差与浮点数_数值稳定的softmax与log_sum_exp)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:误差与浮点数 :bookmark:数值稳定的softmax与log :bookmark:sum :bookmark:exp
+- 2026-12-16 19:03&nbsp;&nbsp; [Kahan 求和](/0359_数值计算_误差与浮点数_Kahan求和)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:误差与浮点数 :bookmark:Kahan求和
+- 2026-12-16 19:03&nbsp;&nbsp; [灾难性抵消](/0358_数值计算_误差与浮点数_灾难性抵消)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:误差与浮点数 :bookmark:灾难性抵消
+- 2026-12-16 19:03&nbsp;&nbsp; [可分离卷积](/0357_信号与傅里叶变换_卷积_可分离卷积)&nbsp;&nbsp; :bookmark:信号与傅里叶变换 :bookmark:卷积 :bookmark:可分离卷积
+- 2026-12-16 19:03&nbsp;&nbsp; [FFT 卷积](/0356_信号与傅里叶变换_卷积_FFT卷积)&nbsp;&nbsp; :bookmark:信号与傅里叶变换 :bookmark:卷积 :bookmark:FFT卷积
+- 2026-12-16 19:03&nbsp;&nbsp; [Winograd 卷积](/0355_信号与傅里叶变换_卷积_Winograd卷积)&nbsp;&nbsp; :bookmark:信号与傅里叶变换 :bookmark:卷积 :bookmark:Winograd卷积
+- 2026-12-16 19:03&nbsp;&nbsp; [im2col 与 GEMM](/0354_信号与傅里叶变换_卷积_im2col与GEMM)&nbsp;&nbsp; :bookmark:信号与傅里叶变换 :bookmark:卷积 :bookmark:im2col与GEMM
+- 2026-12-16 19:03&nbsp;&nbsp; [粒子滤波](/0353_信号与傅里叶变换_滤波器_卡尔曼滤波_粒子滤波)&nbsp;&nbsp; :bookmark:信号与傅里叶变换 :bookmark:滤波器 :bookmark:卡尔曼滤波 :bookmark:粒子滤波
+- 2026-12-16 19:03&nbsp;&nbsp; [扩展卡尔曼与 UKF](/0352_信号与傅里叶变换_滤波器_卡尔曼滤波_扩展卡尔曼与UKF)&nbsp;&nbsp; :bookmark:信号与傅里叶变换 :bookmark:滤波器 :bookmark:卡尔曼滤波 :bookmark:扩展卡尔曼与UKF
+- 2026-12-16 19:03&nbsp;&nbsp; [双边滤波](/0351_信号与傅里叶变换_滤波器_双边滤波)&nbsp;&nbsp; :bookmark:信号与傅里叶变换 :bookmark:滤波器 :bookmark:双边滤波
+- 2026-12-16 19:02&nbsp;&nbsp; [上采样与下采样](/0349_信号与傅里叶变换_采样定理_上采样与下采样)&nbsp;&nbsp; :bookmark:信号与傅里叶变换 :bookmark:采样定理 :bookmark:上采样与下采样
+- 2026-12-16 19:02&nbsp;&nbsp; [混叠与抗混叠](/0348_信号与傅里叶变换_采样定理_混叠与抗混叠)&nbsp;&nbsp; :bookmark:信号与傅里叶变换 :bookmark:采样定理 :bookmark:混叠与抗混叠
+- 2026-12-16 19:02&nbsp;&nbsp; [梅尔频谱](/0347_信号与傅里叶变换_短时傅里叶与小波_梅尔频谱)&nbsp;&nbsp; :bookmark:信号与傅里叶变换 :bookmark:短时傅里叶与小波 :bookmark:梅尔频谱
+- 2026-12-16 19:02&nbsp;&nbsp; [相位相关](/0346_信号与傅里叶变换_离散傅里叶变换与FFT_相位相关)&nbsp;&nbsp; :bookmark:信号与傅里叶变换 :bookmark:离散傅里叶变换与FFT :bookmark:相位相关
+- 2026-12-16 19:02&nbsp;&nbsp; [DCT](/0345_信号与傅里叶变换_离散傅里叶变换与FFT_DCT)&nbsp;&nbsp; :bookmark:信号与傅里叶变换 :bookmark:离散傅里叶变换与FFT :bookmark:DCT
+- 2026-12-16 19:02&nbsp;&nbsp; [二维 DFT 与图像频谱](/0344_信号与傅里叶变换_离散傅里叶变换与FFT_二维DFT与图像频谱)&nbsp;&nbsp; :bookmark:信号与傅里叶变换 :bookmark:离散傅里叶变换与FFT :bookmark:二维DFT与图像频谱
+- 2026-12-16 19:02&nbsp;&nbsp; [Parseval 定理](/0343_信号与傅里叶变换_连续傅里叶变换_Parseval定理)&nbsp;&nbsp; :bookmark:信号与傅里叶变换 :bookmark:连续傅里叶变换 :bookmark:Parseval定理
+- 2026-12-16 19:02&nbsp;&nbsp; [卷积定理](/0342_信号与傅里叶变换_连续傅里叶变换_卷积定理)&nbsp;&nbsp; :bookmark:信号与傅里叶变换 :bookmark:连续傅里叶变换 :bookmark:卷积定理
+- 2026-12-16 19:02&nbsp;&nbsp; [因果与稳定](/0341_信号与傅里叶变换_信号与线性系统_因果与稳定)&nbsp;&nbsp; :bookmark:信号与傅里叶变换 :bookmark:信号与线性系统 :bookmark:因果与稳定
+- 2026-12-16 19:02&nbsp;&nbsp; [互相关](/0340_信号与傅里叶变换_信号与线性系统_互相关)&nbsp;&nbsp; :bookmark:信号与傅里叶变换 :bookmark:信号与线性系统 :bookmark:互相关
+- 2026-12-16 19:02&nbsp;&nbsp; [冲激响应](/0339_信号与傅里叶变换_信号与线性系统_冲激响应)&nbsp;&nbsp; :bookmark:信号与傅里叶变换 :bookmark:信号与线性系统 :bookmark:冲激响应
 - 2026-12-16 18:45&nbsp;&nbsp; [贝叶斯优化](/0338_优化理论_非凸优化_贝叶斯优化)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:非凸优化 :bookmark:贝叶斯优化
 - 2026-12-16 18:45&nbsp;&nbsp; [遗传算法与进化策略](/0337_优化理论_非凸优化_遗传算法与进化策略)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:非凸优化 :bookmark:遗传算法与进化策略
 - 2026-12-16 18:45&nbsp;&nbsp; [损失曲面](/0336_优化理论_非凸优化_损失曲面)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:非凸优化 :bookmark:损失曲面
@@ -343,6 +365,28 @@
 
 #### **Updated**
 
+- 2026-12-16 19:03&nbsp;&nbsp; [在线 softmax 与 Welford 方差](/0361_数值计算_误差与浮点数_在线softmax与Welford方差)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:误差与浮点数 :bookmark:在线softmax与Welford方差
+- 2026-12-16 19:03&nbsp;&nbsp; [数值稳定的 softmax 与 log-sum-exp](/0360_数值计算_误差与浮点数_数值稳定的softmax与log_sum_exp)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:误差与浮点数 :bookmark:数值稳定的softmax与log :bookmark:sum :bookmark:exp
+- 2026-12-16 19:03&nbsp;&nbsp; [Kahan 求和](/0359_数值计算_误差与浮点数_Kahan求和)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:误差与浮点数 :bookmark:Kahan求和
+- 2026-12-16 19:03&nbsp;&nbsp; [灾难性抵消](/0358_数值计算_误差与浮点数_灾难性抵消)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:误差与浮点数 :bookmark:灾难性抵消
+- 2026-12-16 19:03&nbsp;&nbsp; [可分离卷积](/0357_信号与傅里叶变换_卷积_可分离卷积)&nbsp;&nbsp; :bookmark:信号与傅里叶变换 :bookmark:卷积 :bookmark:可分离卷积
+- 2026-12-16 19:03&nbsp;&nbsp; [FFT 卷积](/0356_信号与傅里叶变换_卷积_FFT卷积)&nbsp;&nbsp; :bookmark:信号与傅里叶变换 :bookmark:卷积 :bookmark:FFT卷积
+- 2026-12-16 19:03&nbsp;&nbsp; [Winograd 卷积](/0355_信号与傅里叶变换_卷积_Winograd卷积)&nbsp;&nbsp; :bookmark:信号与傅里叶变换 :bookmark:卷积 :bookmark:Winograd卷积
+- 2026-12-16 19:03&nbsp;&nbsp; [im2col 与 GEMM](/0354_信号与傅里叶变换_卷积_im2col与GEMM)&nbsp;&nbsp; :bookmark:信号与傅里叶变换 :bookmark:卷积 :bookmark:im2col与GEMM
+- 2026-12-16 19:03&nbsp;&nbsp; [粒子滤波](/0353_信号与傅里叶变换_滤波器_卡尔曼滤波_粒子滤波)&nbsp;&nbsp; :bookmark:信号与傅里叶变换 :bookmark:滤波器 :bookmark:卡尔曼滤波 :bookmark:粒子滤波
+- 2026-12-16 19:03&nbsp;&nbsp; [扩展卡尔曼与 UKF](/0352_信号与傅里叶变换_滤波器_卡尔曼滤波_扩展卡尔曼与UKF)&nbsp;&nbsp; :bookmark:信号与傅里叶变换 :bookmark:滤波器 :bookmark:卡尔曼滤波 :bookmark:扩展卡尔曼与UKF
+- 2026-12-16 19:03&nbsp;&nbsp; [双边滤波](/0351_信号与傅里叶变换_滤波器_双边滤波)&nbsp;&nbsp; :bookmark:信号与傅里叶变换 :bookmark:滤波器 :bookmark:双边滤波
+- 2026-12-16 19:02&nbsp;&nbsp; [上采样与下采样](/0349_信号与傅里叶变换_采样定理_上采样与下采样)&nbsp;&nbsp; :bookmark:信号与傅里叶变换 :bookmark:采样定理 :bookmark:上采样与下采样
+- 2026-12-16 19:02&nbsp;&nbsp; [混叠与抗混叠](/0348_信号与傅里叶变换_采样定理_混叠与抗混叠)&nbsp;&nbsp; :bookmark:信号与傅里叶变换 :bookmark:采样定理 :bookmark:混叠与抗混叠
+- 2026-12-16 19:02&nbsp;&nbsp; [梅尔频谱](/0347_信号与傅里叶变换_短时傅里叶与小波_梅尔频谱)&nbsp;&nbsp; :bookmark:信号与傅里叶变换 :bookmark:短时傅里叶与小波 :bookmark:梅尔频谱
+- 2026-12-16 19:02&nbsp;&nbsp; [相位相关](/0346_信号与傅里叶变换_离散傅里叶变换与FFT_相位相关)&nbsp;&nbsp; :bookmark:信号与傅里叶变换 :bookmark:离散傅里叶变换与FFT :bookmark:相位相关
+- 2026-12-16 19:02&nbsp;&nbsp; [DCT](/0345_信号与傅里叶变换_离散傅里叶变换与FFT_DCT)&nbsp;&nbsp; :bookmark:信号与傅里叶变换 :bookmark:离散傅里叶变换与FFT :bookmark:DCT
+- 2026-12-16 19:02&nbsp;&nbsp; [二维 DFT 与图像频谱](/0344_信号与傅里叶变换_离散傅里叶变换与FFT_二维DFT与图像频谱)&nbsp;&nbsp; :bookmark:信号与傅里叶变换 :bookmark:离散傅里叶变换与FFT :bookmark:二维DFT与图像频谱
+- 2026-12-16 19:02&nbsp;&nbsp; [Parseval 定理](/0343_信号与傅里叶变换_连续傅里叶变换_Parseval定理)&nbsp;&nbsp; :bookmark:信号与傅里叶变换 :bookmark:连续傅里叶变换 :bookmark:Parseval定理
+- 2026-12-16 19:02&nbsp;&nbsp; [卷积定理](/0342_信号与傅里叶变换_连续傅里叶变换_卷积定理)&nbsp;&nbsp; :bookmark:信号与傅里叶变换 :bookmark:连续傅里叶变换 :bookmark:卷积定理
+- 2026-12-16 19:02&nbsp;&nbsp; [因果与稳定](/0341_信号与傅里叶变换_信号与线性系统_因果与稳定)&nbsp;&nbsp; :bookmark:信号与傅里叶变换 :bookmark:信号与线性系统 :bookmark:因果与稳定
+- 2026-12-16 19:02&nbsp;&nbsp; [互相关](/0340_信号与傅里叶变换_信号与线性系统_互相关)&nbsp;&nbsp; :bookmark:信号与傅里叶变换 :bookmark:信号与线性系统 :bookmark:互相关
+- 2026-12-16 19:02&nbsp;&nbsp; [冲激响应](/0339_信号与傅里叶变换_信号与线性系统_冲激响应)&nbsp;&nbsp; :bookmark:信号与傅里叶变换 :bookmark:信号与线性系统 :bookmark:冲激响应
 - 2026-12-16 18:45&nbsp;&nbsp; [[Math RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/math/0161_RoadMap.md&base=https://junxnone.github.io/math/%23)](/0161_RoadMap)&nbsp;&nbsp; :bookmark:RoadMap
 - 2026-12-16 18:45&nbsp;&nbsp; [贝叶斯优化](/0338_优化理论_非凸优化_贝叶斯优化)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:非凸优化 :bookmark:贝叶斯优化
 - 2026-12-16 18:45&nbsp;&nbsp; [遗传算法与进化策略](/0337_优化理论_非凸优化_遗传算法与进化策略)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:非凸优化 :bookmark:遗传算法与进化策略
