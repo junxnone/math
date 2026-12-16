@@ -315,6 +315,7 @@
 
 #### **Updated**
 
+- 2026-12-16 18:33&nbsp;&nbsp; [[Math RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/math/0161_RoadMap.md&base=https://junxnone.github.io/math/%23)](/0161_RoadMap)&nbsp;&nbsp; :bookmark:RoadMap
 - 2026-12-16 18:32&nbsp;&nbsp; [评价指标 Precision Recall AUC](/0310_数理统计_评价指标)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:评价指标
 - 2026-12-16 18:32&nbsp;&nbsp; [VC 维](/0309_数理统计_VC维)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:VC维
 - 2026-12-16 18:32&nbsp;&nbsp; [PAC 学习](/0308_数理统计_PAC学习)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:PAC学习
@@ -341,7 +342,6 @@
 - 2026-12-16 18:31&nbsp;&nbsp; [最大似然估计 MLE](/0287_数理统计_点估计_最大似然估计)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:点估计 :bookmark:最大似然估计
 - 2026-12-16 18:31&nbsp;&nbsp; [经验分布](/0286_数理统计_抽样与统计量_经验分布)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:抽样与统计量 :bookmark:经验分布
 - 2026-12-16 18:31&nbsp;&nbsp; [卡方 t F 分布](/0285_数理统计_抽样与统计量_卡方t与F分布)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:抽样与统计量 :bookmark:卡方t与F分布
-- 2026-12-16 18:23&nbsp;&nbsp; [[Math RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/math/0161_RoadMap.md&base=https://junxnone.github.io/math/%23)](/0161_RoadMap)&nbsp;&nbsp; :bookmark:RoadMap
 - 2026-12-16 18:23&nbsp;&nbsp; [功率谱密度](/0284_概率论_随机过程初步_功率谱密度)&nbsp;&nbsp; :bookmark:概率论 :bookmark:随机过程初步 :bookmark:功率谱密度
 - 2026-12-16 18:23&nbsp;&nbsp; [AR MA ARIMA](/0283_概率论_随机过程初步_AR_MA_ARIMA)&nbsp;&nbsp; :bookmark:概率论 :bookmark:随机过程初步 :bookmark:AR :bookmark:MA :bookmark:ARIMA
 - 2026-12-16 18:23&nbsp;&nbsp; [平稳性与自相关](/0282_概率论_随机过程初步_平稳性与自相关)&nbsp;&nbsp; :bookmark:概率论 :bookmark:随机过程初步 :bookmark:平稳性与自相关
