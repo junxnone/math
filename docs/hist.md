@@ -4,6 +4,18 @@
 
 #### **Created**
 
+- 2026-12-16 18:32&nbsp;&nbsp; [岭回归与 Lasso](/0296_数理统计_回归分析_岭回归与Lasso)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:回归分析 :bookmark:岭回归与Lasso
+- 2026-12-16 18:32&nbsp;&nbsp; [效应量与统计功效](/0295_数理统计_假设检验_效应量与统计功效)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:假设检验 :bookmark:效应量与统计功效
+- 2026-12-16 18:32&nbsp;&nbsp; [多重检验校正](/0294_数理统计_假设检验_多重检验校正)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:假设检验 :bookmark:多重检验校正
+- 2026-12-16 18:32&nbsp;&nbsp; [t 检验](/0293_数理统计_假设检验_t检验)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:假设检验 :bookmark:t检验
+- 2026-12-16 18:31&nbsp;&nbsp; [p 值与显著性](/0292_数理统计_假设检验_p值与显著性)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:假设检验 :bookmark:p值与显著性
+- 2026-12-16 18:31&nbsp;&nbsp; [充分统计量](/0291_数理统计_点估计_充分统计量)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:点估计 :bookmark:充分统计量
+- 2026-12-16 18:31&nbsp;&nbsp; [Fisher 信息与 Cramer-Rao 界](/0290_数理统计_点估计_Fisher信息与Cramer_Rao界)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:点估计 :bookmark:Fisher信息与Cramer :bookmark:Rao界
+- 2026-12-16 18:31&nbsp;&nbsp; [偏差与方差](/0289_数理统计_点估计_偏差与方差)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:点估计 :bookmark:偏差与方差
+- 2026-12-16 18:31&nbsp;&nbsp; [最大后验估计 MAP](/0288_数理统计_点估计_最大后验估计)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:点估计 :bookmark:最大后验估计
+- 2026-12-16 18:31&nbsp;&nbsp; [最大似然估计 MLE](/0287_数理统计_点估计_最大似然估计)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:点估计 :bookmark:最大似然估计
+- 2026-12-16 18:31&nbsp;&nbsp; [经验分布](/0286_数理统计_抽样与统计量_经验分布)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:抽样与统计量 :bookmark:经验分布
+- 2026-12-16 18:31&nbsp;&nbsp; [卡方 t F 分布](/0285_数理统计_抽样与统计量_卡方t与F分布)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:抽样与统计量 :bookmark:卡方t与F分布
 - 2026-12-16 18:23&nbsp;&nbsp; [功率谱密度](/0284_概率论_随机过程初步_功率谱密度)&nbsp;&nbsp; :bookmark:概率论 :bookmark:随机过程初步 :bookmark:功率谱密度
 - 2026-12-16 18:23&nbsp;&nbsp; [AR MA ARIMA](/0283_概率论_随机过程初步_AR_MA_ARIMA)&nbsp;&nbsp; :bookmark:概率论 :bookmark:随机过程初步 :bookmark:AR :bookmark:MA :bookmark:ARIMA
 - 2026-12-16 18:23&nbsp;&nbsp; [平稳性与自相关](/0282_概率论_随机过程初步_平稳性与自相关)&nbsp;&nbsp; :bookmark:概率论 :bookmark:随机过程初步 :bookmark:平稳性与自相关
@@ -289,6 +301,18 @@
 
 #### **Updated**
 
+- 2026-12-16 18:32&nbsp;&nbsp; [岭回归与 Lasso](/0296_数理统计_回归分析_岭回归与Lasso)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:回归分析 :bookmark:岭回归与Lasso
+- 2026-12-16 18:32&nbsp;&nbsp; [效应量与统计功效](/0295_数理统计_假设检验_效应量与统计功效)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:假设检验 :bookmark:效应量与统计功效
+- 2026-12-16 18:32&nbsp;&nbsp; [多重检验校正](/0294_数理统计_假设检验_多重检验校正)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:假设检验 :bookmark:多重检验校正
+- 2026-12-16 18:32&nbsp;&nbsp; [t 检验](/0293_数理统计_假设检验_t检验)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:假设检验 :bookmark:t检验
+- 2026-12-16 18:31&nbsp;&nbsp; [p 值与显著性](/0292_数理统计_假设检验_p值与显著性)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:假设检验 :bookmark:p值与显著性
+- 2026-12-16 18:31&nbsp;&nbsp; [充分统计量](/0291_数理统计_点估计_充分统计量)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:点估计 :bookmark:充分统计量
+- 2026-12-16 18:31&nbsp;&nbsp; [Fisher 信息与 Cramer-Rao 界](/0290_数理统计_点估计_Fisher信息与Cramer_Rao界)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:点估计 :bookmark:Fisher信息与Cramer :bookmark:Rao界
+- 2026-12-16 18:31&nbsp;&nbsp; [偏差与方差](/0289_数理统计_点估计_偏差与方差)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:点估计 :bookmark:偏差与方差
+- 2026-12-16 18:31&nbsp;&nbsp; [最大后验估计 MAP](/0288_数理统计_点估计_最大后验估计)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:点估计 :bookmark:最大后验估计
+- 2026-12-16 18:31&nbsp;&nbsp; [最大似然估计 MLE](/0287_数理统计_点估计_最大似然估计)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:点估计 :bookmark:最大似然估计
+- 2026-12-16 18:31&nbsp;&nbsp; [经验分布](/0286_数理统计_抽样与统计量_经验分布)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:抽样与统计量 :bookmark:经验分布
+- 2026-12-16 18:31&nbsp;&nbsp; [卡方 t F 分布](/0285_数理统计_抽样与统计量_卡方t与F分布)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:抽样与统计量 :bookmark:卡方t与F分布
 - 2026-12-16 18:23&nbsp;&nbsp; [[Math RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/math/0161_RoadMap.md&base=https://junxnone.github.io/math/%23)](/0161_RoadMap)&nbsp;&nbsp; :bookmark:RoadMap
 - 2026-12-16 18:23&nbsp;&nbsp; [功率谱密度](/0284_概率论_随机过程初步_功率谱密度)&nbsp;&nbsp; :bookmark:概率论 :bookmark:随机过程初步 :bookmark:功率谱密度
 - 2026-12-16 18:23&nbsp;&nbsp; [AR MA ARIMA](/0283_概率论_随机过程初步_AR_MA_ARIMA)&nbsp;&nbsp; :bookmark:概率论 :bookmark:随机过程初步 :bookmark:AR :bookmark:MA :bookmark:ARIMA

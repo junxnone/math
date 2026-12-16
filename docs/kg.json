@@ -2323,6 +2323,105 @@
       "childLinks": []
     },
     {
+      "id": "math 数理统计 抽样与统计量 卡方t与F分布",
+      "group": 3,
+      "title": "卡方 t F 分布",
+      "url": "https://junxnone.github.io/math/#/0285_数理统计_抽样与统计量_卡方t与F分布",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 数理统计 抽样与统计量 经验分布",
+      "group": 3,
+      "title": "经验分布",
+      "url": "https://junxnone.github.io/math/#/0286_数理统计_抽样与统计量_经验分布",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 数理统计 点估计 最大似然估计",
+      "group": 3,
+      "title": "最大似然估计 MLE",
+      "url": "https://junxnone.github.io/math/#/0287_数理统计_点估计_最大似然估计",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 数理统计 点估计 最大后验估计",
+      "group": 3,
+      "title": "最大后验估计 MAP",
+      "url": "https://junxnone.github.io/math/#/0288_数理统计_点估计_最大后验估计",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 数理统计 点估计 偏差与方差",
+      "group": 3,
+      "title": "偏差与方差",
+      "url": "https://junxnone.github.io/math/#/0289_数理统计_点估计_偏差与方差",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 数理统计 点估计 充分统计量",
+      "group": 3,
+      "title": "充分统计量",
+      "url": "https://junxnone.github.io/math/#/0291_数理统计_点估计_充分统计量",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 数理统计 假设检验 p值与显著性",
+      "group": 3,
+      "title": "p 值与显著性",
+      "url": "https://junxnone.github.io/math/#/0292_数理统计_假设检验_p值与显著性",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 数理统计 假设检验 t检验",
+      "group": 3,
+      "title": "t 检验",
+      "url": "https://junxnone.github.io/math/#/0293_数理统计_假设检验_t检验",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 数理统计 假设检验 多重检验校正",
+      "group": 3,
+      "title": "多重检验校正",
+      "url": "https://junxnone.github.io/math/#/0294_数理统计_假设检验_多重检验校正",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 数理统计 假设检验 效应量与统计功效",
+      "group": 3,
+      "title": "效应量与统计功效",
+      "url": "https://junxnone.github.io/math/#/0295_数理统计_假设检验_效应量与统计功效",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 数理统计 回归分析 岭回归与Lasso",
+      "group": 3,
+      "title": "岭回归与 Lasso",
+      "url": "https://junxnone.github.io/math/#/0296_数理统计_回归分析_岭回归与Lasso",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "math 线性代数 Matrix 矩阵分解 LU分解",
       "group": 4,
       "title": "LU分解",
@@ -2507,6 +2606,15 @@
       "group": 4,
       "title": "Langevin 动力学",
       "url": "https://junxnone.github.io/math/#/0280_概率论_随机过程初步_布朗运动与伊藤积分_Langevin动力学",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 数理统计 点估计 Fisher信息与Cramer Rao界",
+      "group": 4,
+      "title": "Fisher 信息与 Cramer-Rao 界",
+      "url": "https://junxnone.github.io/math/#/0290_数理统计_点估计_Fisher信息与Cramer_Rao界",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -4097,6 +4205,20 @@
       "expand": true
     },
     {
+      "source": "math 数理统计 抽样与统计量",
+      "target": "math 数理统计 抽样与统计量 卡方t与F分布",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 数理统计 抽样与统计量",
+      "target": "math 数理统计 抽样与统计量 经验分布",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "math 数理统计 点估计",
       "target": "math 数理统计 点估计 EM算法",
       "value": 3,
@@ -4104,8 +4226,71 @@
       "expand": true
     },
     {
+      "source": "math 数理统计 点估计",
+      "target": "math 数理统计 点估计 最大似然估计",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 数理统计 点估计",
+      "target": "math 数理统计 点估计 最大后验估计",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 数理统计 点估计",
+      "target": "math 数理统计 点估计 偏差与方差",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 数理统计 点估计",
+      "target": "math 数理统计 点估计 充分统计量",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 数理统计 假设检验",
+      "target": "math 数理统计 假设检验 p值与显著性",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 数理统计 假设检验",
+      "target": "math 数理统计 假设检验 t检验",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 数理统计 假设检验",
+      "target": "math 数理统计 假设检验 多重检验校正",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 数理统计 假设检验",
+      "target": "math 数理统计 假设检验 效应量与统计功效",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "math 数理统计 回归分析",
       "target": "math 数理统计 回归分析 最小二乘进阶",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 数理统计 回归分析",
+      "target": "math 数理统计 回归分析 岭回归与Lasso",
       "value": 3,
       "visible": true,
       "expand": true
