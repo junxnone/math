@@ -4,6 +4,31 @@
 
 #### **Created**
 
+- 2026-12-16 17:56&nbsp;&nbsp; [泛函分析初步](/0211_微积分_泛函分析初步)&nbsp;&nbsp; :bookmark:微积分 :bookmark:泛函分析初步
+- 2026-12-16 17:56&nbsp;&nbsp; [实分析初步](/0210_微积分_实分析初步)&nbsp;&nbsp; :bookmark:微积分 :bookmark:实分析初步
+- 2026-12-16 17:56&nbsp;&nbsp; [热方程与扩散](/0209_微积分_偏微分方程初步_热方程与扩散)&nbsp;&nbsp; :bookmark:微积分 :bookmark:偏微分方程初步 :bookmark:热方程与扩散
+- 2026-12-16 17:55&nbsp;&nbsp; [稳定性与相图](/0208_微积分_常微分方程_稳定性与相图)&nbsp;&nbsp; :bookmark:微积分 :bookmark:常微分方程 :bookmark:稳定性与相图
+- 2026-12-16 17:55&nbsp;&nbsp; [线性常微分方程组](/0207_微积分_常微分方程_线性常微分方程组)&nbsp;&nbsp; :bookmark:微积分 :bookmark:常微分方程 :bookmark:线性常微分方程组
+- 2026-12-16 17:55&nbsp;&nbsp; [散度定理与斯托克斯定理](/0206_微积分_曲线曲面积分与场论_散度定理与斯托克斯定理)&nbsp;&nbsp; :bookmark:微积分 :bookmark:曲线曲面积分与场论 :bookmark:散度定理与斯托克斯定理
+- 2026-12-16 17:55&nbsp;&nbsp; [极坐标与球坐标](/0205_微积分_重积分_极坐标与球坐标)&nbsp;&nbsp; :bookmark:微积分 :bookmark:重积分 :bookmark:极坐标与球坐标
+- 2026-12-16 17:55&nbsp;&nbsp; [换元与雅可比行列式](/0204_微积分_重积分_换元与雅可比行列式)&nbsp;&nbsp; :bookmark:微积分 :bookmark:重积分 :bookmark:换元与雅可比行列式
+- 2026-12-16 17:55&nbsp;&nbsp; [鞍点与二阶条件](/0203_微积分_极值与拉格朗日乘数_鞍点与二阶条件)&nbsp;&nbsp; :bookmark:微积分 :bookmark:极值与拉格朗日乘数 :bookmark:鞍点与二阶条件
+- 2026-12-16 17:55&nbsp;&nbsp; [隐函数定理](/0202_微积分_多元函数微分_隐函数定理)&nbsp;&nbsp; :bookmark:微积分 :bookmark:多元函数微分 :bookmark:隐函数定理
+- 2026-12-16 17:55&nbsp;&nbsp; [多元泰勒展开](/0201_微积分_多元函数微分_多元泰勒展开)&nbsp;&nbsp; :bookmark:微积分 :bookmark:多元函数微分 :bookmark:多元泰勒展开
+- 2026-12-16 17:55&nbsp;&nbsp; [Hessian 矩阵](/0200_微积分_多元函数微分_Hessian矩阵)&nbsp;&nbsp; :bookmark:微积分 :bookmark:多元函数微分 :bookmark:Hessian矩阵
+- 2026-12-16 17:55&nbsp;&nbsp; [多元链式法则](/0199_微积分_多元函数微分_多元链式法则)&nbsp;&nbsp; :bookmark:微积分 :bookmark:多元函数微分 :bookmark:多元链式法则
+- 2026-12-16 17:55&nbsp;&nbsp; [偏导数与全微分](/0198_微积分_多元函数微分_偏导数与全微分)&nbsp;&nbsp; :bookmark:微积分 :bookmark:多元函数微分 :bookmark:偏导数与全微分
+- 2026-12-16 17:55&nbsp;&nbsp; [傅里叶级数](/0197_微积分_级数_傅里叶级数)&nbsp;&nbsp; :bookmark:微积分 :bookmark:级数 :bookmark:傅里叶级数
+- 2026-12-16 17:55&nbsp;&nbsp; [幂级数与收敛半径](/0196_微积分_级数_幂级数与收敛半径)&nbsp;&nbsp; :bookmark:微积分 :bookmark:级数 :bookmark:幂级数与收敛半径
+- 2026-12-16 17:55&nbsp;&nbsp; [Gamma 函数与 Beta 函数](/0195_微积分_积分_Gamma函数与Beta函数)&nbsp;&nbsp; :bookmark:微积分 :bookmark:积分 :bookmark:Gamma函数与Beta函数
+- 2026-12-16 17:55&nbsp;&nbsp; [高斯积分](/0194_微积分_积分_高斯积分)&nbsp;&nbsp; :bookmark:微积分 :bookmark:积分 :bookmark:高斯积分
+- 2026-12-16 17:55&nbsp;&nbsp; [反常积分](/0193_微积分_积分_反常积分)&nbsp;&nbsp; :bookmark:微积分 :bookmark:积分 :bookmark:反常积分
+- 2026-12-16 17:55&nbsp;&nbsp; [换元积分与分部积分](/0192_微积分_积分_换元积分与分部积分)&nbsp;&nbsp; :bookmark:微积分 :bookmark:积分 :bookmark:换元积分与分部积分
+- 2026-12-16 17:55&nbsp;&nbsp; [Lipschitz 连续](/0191_微积分_极限与连续_Lipschitz连续)&nbsp;&nbsp; :bookmark:微积分 :bookmark:极限与连续 :bookmark:Lipschitz连续
+- 2026-12-16 17:55&nbsp;&nbsp; [函数凹凸性与拐点](/0190_微积分_导数与微分_函数凹凸性与拐点)&nbsp;&nbsp; :bookmark:微积分 :bookmark:导数与微分 :bookmark:函数凹凸性与拐点
+- 2026-12-16 17:54&nbsp;&nbsp; [常见函数导数表](/0189_微积分_导数与微分_常见函数导数表)&nbsp;&nbsp; :bookmark:微积分 :bookmark:导数与微分 :bookmark:常见函数导数表
+- 2026-12-16 17:54&nbsp;&nbsp; [无穷小阶与大 O 记号](/0188_微积分_极限与连续_无穷小阶与大O记号)&nbsp;&nbsp; :bookmark:微积分 :bookmark:极限与连续 :bookmark:无穷小阶与大O记号
+- 2026-12-16 17:54&nbsp;&nbsp; [洛必达法则](/0187_微积分_中值定理与泰勒公式_洛必达法则)&nbsp;&nbsp; :bookmark:微积分 :bookmark:中值定理与泰勒公式 :bookmark:洛必达法则
 - 2026-12-16 17:48&nbsp;&nbsp; [常用数学符号](/0186_Math_常用数学符号)&nbsp;&nbsp; :bookmark:Math :bookmark:常用数学符号
 - 2026-12-16 17:48&nbsp;&nbsp; [求和符号与连乘符号](/0185_Math_求和符号与连乘符号)&nbsp;&nbsp; :bookmark:Math :bookmark:求和符号与连乘符号
 - 2026-12-16 17:48&nbsp;&nbsp; [不等式 AM-GM 柯西](/0184_Math_不等式AM_GM柯西)&nbsp;&nbsp; :bookmark:Math :bookmark:不等式AM :bookmark:GM柯西
@@ -191,6 +216,31 @@
 
 #### **Updated**
 
+- 2026-12-16 17:56&nbsp;&nbsp; [泛函分析初步](/0211_微积分_泛函分析初步)&nbsp;&nbsp; :bookmark:微积分 :bookmark:泛函分析初步
+- 2026-12-16 17:56&nbsp;&nbsp; [实分析初步](/0210_微积分_实分析初步)&nbsp;&nbsp; :bookmark:微积分 :bookmark:实分析初步
+- 2026-12-16 17:56&nbsp;&nbsp; [热方程与扩散](/0209_微积分_偏微分方程初步_热方程与扩散)&nbsp;&nbsp; :bookmark:微积分 :bookmark:偏微分方程初步 :bookmark:热方程与扩散
+- 2026-12-16 17:55&nbsp;&nbsp; [稳定性与相图](/0208_微积分_常微分方程_稳定性与相图)&nbsp;&nbsp; :bookmark:微积分 :bookmark:常微分方程 :bookmark:稳定性与相图
+- 2026-12-16 17:55&nbsp;&nbsp; [线性常微分方程组](/0207_微积分_常微分方程_线性常微分方程组)&nbsp;&nbsp; :bookmark:微积分 :bookmark:常微分方程 :bookmark:线性常微分方程组
+- 2026-12-16 17:55&nbsp;&nbsp; [散度定理与斯托克斯定理](/0206_微积分_曲线曲面积分与场论_散度定理与斯托克斯定理)&nbsp;&nbsp; :bookmark:微积分 :bookmark:曲线曲面积分与场论 :bookmark:散度定理与斯托克斯定理
+- 2026-12-16 17:55&nbsp;&nbsp; [极坐标与球坐标](/0205_微积分_重积分_极坐标与球坐标)&nbsp;&nbsp; :bookmark:微积分 :bookmark:重积分 :bookmark:极坐标与球坐标
+- 2026-12-16 17:55&nbsp;&nbsp; [换元与雅可比行列式](/0204_微积分_重积分_换元与雅可比行列式)&nbsp;&nbsp; :bookmark:微积分 :bookmark:重积分 :bookmark:换元与雅可比行列式
+- 2026-12-16 17:55&nbsp;&nbsp; [鞍点与二阶条件](/0203_微积分_极值与拉格朗日乘数_鞍点与二阶条件)&nbsp;&nbsp; :bookmark:微积分 :bookmark:极值与拉格朗日乘数 :bookmark:鞍点与二阶条件
+- 2026-12-16 17:55&nbsp;&nbsp; [隐函数定理](/0202_微积分_多元函数微分_隐函数定理)&nbsp;&nbsp; :bookmark:微积分 :bookmark:多元函数微分 :bookmark:隐函数定理
+- 2026-12-16 17:55&nbsp;&nbsp; [多元泰勒展开](/0201_微积分_多元函数微分_多元泰勒展开)&nbsp;&nbsp; :bookmark:微积分 :bookmark:多元函数微分 :bookmark:多元泰勒展开
+- 2026-12-16 17:55&nbsp;&nbsp; [Hessian 矩阵](/0200_微积分_多元函数微分_Hessian矩阵)&nbsp;&nbsp; :bookmark:微积分 :bookmark:多元函数微分 :bookmark:Hessian矩阵
+- 2026-12-16 17:55&nbsp;&nbsp; [多元链式法则](/0199_微积分_多元函数微分_多元链式法则)&nbsp;&nbsp; :bookmark:微积分 :bookmark:多元函数微分 :bookmark:多元链式法则
+- 2026-12-16 17:55&nbsp;&nbsp; [偏导数与全微分](/0198_微积分_多元函数微分_偏导数与全微分)&nbsp;&nbsp; :bookmark:微积分 :bookmark:多元函数微分 :bookmark:偏导数与全微分
+- 2026-12-16 17:55&nbsp;&nbsp; [傅里叶级数](/0197_微积分_级数_傅里叶级数)&nbsp;&nbsp; :bookmark:微积分 :bookmark:级数 :bookmark:傅里叶级数
+- 2026-12-16 17:55&nbsp;&nbsp; [幂级数与收敛半径](/0196_微积分_级数_幂级数与收敛半径)&nbsp;&nbsp; :bookmark:微积分 :bookmark:级数 :bookmark:幂级数与收敛半径
+- 2026-12-16 17:55&nbsp;&nbsp; [Gamma 函数与 Beta 函数](/0195_微积分_积分_Gamma函数与Beta函数)&nbsp;&nbsp; :bookmark:微积分 :bookmark:积分 :bookmark:Gamma函数与Beta函数
+- 2026-12-16 17:55&nbsp;&nbsp; [高斯积分](/0194_微积分_积分_高斯积分)&nbsp;&nbsp; :bookmark:微积分 :bookmark:积分 :bookmark:高斯积分
+- 2026-12-16 17:55&nbsp;&nbsp; [反常积分](/0193_微积分_积分_反常积分)&nbsp;&nbsp; :bookmark:微积分 :bookmark:积分 :bookmark:反常积分
+- 2026-12-16 17:55&nbsp;&nbsp; [换元积分与分部积分](/0192_微积分_积分_换元积分与分部积分)&nbsp;&nbsp; :bookmark:微积分 :bookmark:积分 :bookmark:换元积分与分部积分
+- 2026-12-16 17:55&nbsp;&nbsp; [Lipschitz 连续](/0191_微积分_极限与连续_Lipschitz连续)&nbsp;&nbsp; :bookmark:微积分 :bookmark:极限与连续 :bookmark:Lipschitz连续
+- 2026-12-16 17:55&nbsp;&nbsp; [函数凹凸性与拐点](/0190_微积分_导数与微分_函数凹凸性与拐点)&nbsp;&nbsp; :bookmark:微积分 :bookmark:导数与微分 :bookmark:函数凹凸性与拐点
+- 2026-12-16 17:54&nbsp;&nbsp; [常见函数导数表](/0189_微积分_导数与微分_常见函数导数表)&nbsp;&nbsp; :bookmark:微积分 :bookmark:导数与微分 :bookmark:常见函数导数表
+- 2026-12-16 17:54&nbsp;&nbsp; [无穷小阶与大 O 记号](/0188_微积分_极限与连续_无穷小阶与大O记号)&nbsp;&nbsp; :bookmark:微积分 :bookmark:极限与连续 :bookmark:无穷小阶与大O记号
+- 2026-12-16 17:54&nbsp;&nbsp; [洛必达法则](/0187_微积分_中值定理与泰勒公式_洛必达法则)&nbsp;&nbsp; :bookmark:微积分 :bookmark:中值定理与泰勒公式 :bookmark:洛必达法则
 - 2026-12-16 17:49&nbsp;&nbsp; [[Math RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/math/0161_RoadMap.md&base=https://junxnone.github.io/math/%23)](/0161_RoadMap)&nbsp;&nbsp; :bookmark:RoadMap
 - 2026-12-16 17:48&nbsp;&nbsp; [常用数学符号](/0186_Math_常用数学符号)&nbsp;&nbsp; :bookmark:Math :bookmark:常用数学符号
 - 2026-12-16 17:48&nbsp;&nbsp; [求和符号与连乘符号](/0185_Math_求和符号与连乘符号)&nbsp;&nbsp; :bookmark:Math :bookmark:求和符号与连乘符号

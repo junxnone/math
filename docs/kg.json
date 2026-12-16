@@ -1018,6 +1018,24 @@
       "childLinks": []
     },
     {
+      "id": "math 微积分 实分析初步",
+      "group": 2,
+      "title": "实分析初步",
+      "url": "https://junxnone.github.io/math/#/0210_微积分_实分析初步",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 微积分 泛函分析初步",
+      "group": 2,
+      "title": "泛函分析初步",
+      "url": "https://junxnone.github.io/math/#/0211_微积分_泛函分析初步",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "math 概率论 常见分布 高斯分布进阶",
       "group": 3,
       "title": "高斯分布进阶",
@@ -1630,6 +1648,213 @@
       "childLinks": []
     },
     {
+      "id": "math 微积分 中值定理与泰勒公式 洛必达法则",
+      "group": 3,
+      "title": "洛必达法则",
+      "url": "https://junxnone.github.io/math/#/0187_微积分_中值定理与泰勒公式_洛必达法则",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 微积分 极限与连续 无穷小阶与大O记号",
+      "group": 3,
+      "title": "无穷小阶与大 O 记号",
+      "url": "https://junxnone.github.io/math/#/0188_微积分_极限与连续_无穷小阶与大O记号",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 微积分 导数与微分 常见函数导数表",
+      "group": 3,
+      "title": "常见函数导数表",
+      "url": "https://junxnone.github.io/math/#/0189_微积分_导数与微分_常见函数导数表",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 微积分 导数与微分 函数凹凸性与拐点",
+      "group": 3,
+      "title": "函数凹凸性与拐点",
+      "url": "https://junxnone.github.io/math/#/0190_微积分_导数与微分_函数凹凸性与拐点",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 微积分 极限与连续 Lipschitz连续",
+      "group": 3,
+      "title": "Lipschitz 连续",
+      "url": "https://junxnone.github.io/math/#/0191_微积分_极限与连续_Lipschitz连续",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 微积分 积分 换元积分与分部积分",
+      "group": 3,
+      "title": "换元积分与分部积分",
+      "url": "https://junxnone.github.io/math/#/0192_微积分_积分_换元积分与分部积分",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 微积分 积分 反常积分",
+      "group": 3,
+      "title": "反常积分",
+      "url": "https://junxnone.github.io/math/#/0193_微积分_积分_反常积分",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 微积分 积分 高斯积分",
+      "group": 3,
+      "title": "高斯积分",
+      "url": "https://junxnone.github.io/math/#/0194_微积分_积分_高斯积分",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 微积分 积分 Gamma函数与Beta函数",
+      "group": 3,
+      "title": "Gamma 函数与 Beta 函数",
+      "url": "https://junxnone.github.io/math/#/0195_微积分_积分_Gamma函数与Beta函数",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 微积分 级数 幂级数与收敛半径",
+      "group": 3,
+      "title": "幂级数与收敛半径",
+      "url": "https://junxnone.github.io/math/#/0196_微积分_级数_幂级数与收敛半径",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 微积分 级数 傅里叶级数",
+      "group": 3,
+      "title": "傅里叶级数",
+      "url": "https://junxnone.github.io/math/#/0197_微积分_级数_傅里叶级数",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 微积分 多元函数微分 偏导数与全微分",
+      "group": 3,
+      "title": "偏导数与全微分",
+      "url": "https://junxnone.github.io/math/#/0198_微积分_多元函数微分_偏导数与全微分",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 微积分 多元函数微分 多元链式法则",
+      "group": 3,
+      "title": "多元链式法则",
+      "url": "https://junxnone.github.io/math/#/0199_微积分_多元函数微分_多元链式法则",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 微积分 多元函数微分 Hessian矩阵",
+      "group": 3,
+      "title": "Hessian 矩阵",
+      "url": "https://junxnone.github.io/math/#/0200_微积分_多元函数微分_Hessian矩阵",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 微积分 多元函数微分 多元泰勒展开",
+      "group": 3,
+      "title": "多元泰勒展开",
+      "url": "https://junxnone.github.io/math/#/0201_微积分_多元函数微分_多元泰勒展开",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 微积分 多元函数微分 隐函数定理",
+      "group": 3,
+      "title": "隐函数定理",
+      "url": "https://junxnone.github.io/math/#/0202_微积分_多元函数微分_隐函数定理",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 微积分 极值与拉格朗日乘数 鞍点与二阶条件",
+      "group": 3,
+      "title": "鞍点与二阶条件",
+      "url": "https://junxnone.github.io/math/#/0203_微积分_极值与拉格朗日乘数_鞍点与二阶条件",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 微积分 重积分 换元与雅可比行列式",
+      "group": 3,
+      "title": "换元与雅可比行列式",
+      "url": "https://junxnone.github.io/math/#/0204_微积分_重积分_换元与雅可比行列式",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 微积分 重积分 极坐标与球坐标",
+      "group": 3,
+      "title": "极坐标与球坐标",
+      "url": "https://junxnone.github.io/math/#/0205_微积分_重积分_极坐标与球坐标",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 微积分 曲线曲面积分与场论 散度定理与斯托克斯定理",
+      "group": 3,
+      "title": "散度定理与斯托克斯定理",
+      "url": "https://junxnone.github.io/math/#/0206_微积分_曲线曲面积分与场论_散度定理与斯托克斯定理",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 微积分 常微分方程 线性常微分方程组",
+      "group": 3,
+      "title": "线性常微分方程组",
+      "url": "https://junxnone.github.io/math/#/0207_微积分_常微分方程_线性常微分方程组",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 微积分 常微分方程 稳定性与相图",
+      "group": 3,
+      "title": "稳定性与相图",
+      "url": "https://junxnone.github.io/math/#/0208_微积分_常微分方程_稳定性与相图",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 微积分 偏微分方程初步 热方程与扩散",
+      "group": 3,
+      "title": "热方程与扩散",
+      "url": "https://junxnone.github.io/math/#/0209_微积分_偏微分方程初步_热方程与扩散",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "math 线性代数 Matrix 矩阵分解 LU分解",
       "group": 4,
       "title": "LU分解",
@@ -2076,6 +2301,20 @@
     {
       "source": "math 微积分",
       "target": "math 微积分 微分几何初步",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 微积分",
+      "target": "math 微积分 实分析初步",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 微积分",
+      "target": "math 微积分 泛函分析初步",
       "value": 2,
       "visible": true,
       "expand": true
@@ -2592,6 +2831,83 @@
       "expand": true
     },
     {
+      "source": "math 微积分 极限与连续",
+      "target": "math 微积分 极限与连续 无穷小阶与大O记号",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 微积分 极限与连续",
+      "target": "math 微积分 极限与连续 Lipschitz连续",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 微积分 导数与微分",
+      "target": "math 微积分 导数与微分 常见函数导数表",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 微积分 导数与微分",
+      "target": "math 微积分 导数与微分 函数凹凸性与拐点",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 微积分 中值定理与泰勒公式",
+      "target": "math 微积分 中值定理与泰勒公式 洛必达法则",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 微积分 积分",
+      "target": "math 微积分 积分 换元积分与分部积分",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 微积分 积分",
+      "target": "math 微积分 积分 反常积分",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 微积分 积分",
+      "target": "math 微积分 积分 高斯积分",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 微积分 积分",
+      "target": "math 微积分 积分 Gamma函数与Beta函数",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 微积分 级数",
+      "target": "math 微积分 级数 幂级数与收敛半径",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 微积分 级数",
+      "target": "math 微积分 级数 傅里叶级数",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "math 微积分 多元函数微分",
       "target": "math 微积分 多元函数微分 梯度与方向导数进阶",
       "value": 3,
@@ -2599,8 +2915,85 @@
       "expand": true
     },
     {
+      "source": "math 微积分 多元函数微分",
+      "target": "math 微积分 多元函数微分 偏导数与全微分",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 微积分 多元函数微分",
+      "target": "math 微积分 多元函数微分 多元链式法则",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 微积分 多元函数微分",
+      "target": "math 微积分 多元函数微分 Hessian矩阵",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 微积分 多元函数微分",
+      "target": "math 微积分 多元函数微分 多元泰勒展开",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 微积分 多元函数微分",
+      "target": "math 微积分 多元函数微分 隐函数定理",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 微积分 重积分",
+      "target": "math 微积分 重积分 换元与雅可比行列式",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 微积分 重积分",
+      "target": "math 微积分 重积分 极坐标与球坐标",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 微积分 曲线曲面积分与场论",
+      "target": "math 微积分 曲线曲面积分与场论 散度定理与斯托克斯定理",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 微积分 常微分方程",
+      "target": "math 微积分 常微分方程 线性常微分方程组",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 微积分 常微分方程",
+      "target": "math 微积分 常微分方程 稳定性与相图",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "math 微积分 极值与拉格朗日乘数",
       "target": "math 微积分 极值与拉格朗日乘数 拉格朗日乘数法进阶",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 微积分 极值与拉格朗日乘数",
+      "target": "math 微积分 极值与拉格朗日乘数 鞍点与二阶条件",
       "value": 3,
       "visible": true,
       "expand": true
@@ -2916,6 +3309,13 @@
     {
       "source": "math 图论 谱图论",
       "target": "math 图论 谱图论 PageRank",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 微积分 偏微分方程初步",
+      "target": "math 微积分 偏微分方程初步 热方程与扩散",
       "value": 3,
       "visible": true,
       "expand": true
