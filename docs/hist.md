@@ -4,6 +4,25 @@
 
 #### **Created**
 
+- 2026-12-16 18:03&nbsp;&nbsp; [幂迭代](/0232_线性代数_特征值与特征向量_幂迭代)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:特征值与特征向量 :bookmark:幂迭代
+- 2026-12-16 18:03&nbsp;&nbsp; [瑞利商](/0231_线性代数_特征值与特征向量_瑞利商)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:特征值与特征向量 :bookmark:瑞利商
+- 2026-12-16 18:03&nbsp;&nbsp; [对角化](/0229_线性代数_特征值与特征向量_对角化)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:特征值与特征向量 :bookmark:对角化
+- 2026-12-16 18:03&nbsp;&nbsp; [仿射变换](/0228_线性代数_线性变换_仿射变换)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:线性变换 :bookmark:仿射变换
+- 2026-12-16 18:03&nbsp;&nbsp; [旋转 缩放 剪切 反射](/0227_线性代数_线性变换_旋转缩放剪切反射)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:线性变换 :bookmark:旋转缩放剪切反射
+- 2026-12-16 18:03&nbsp;&nbsp; [基变换与相似矩阵](/0226_线性代数_线性变换_基变换与相似矩阵)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:线性变换 :bookmark:基变换与相似矩阵
+- 2026-12-16 18:03&nbsp;&nbsp; [秩-零化度定理](/0225_线性代数_Matrix_秩_秩_零化度定理)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:秩 :bookmark:秩 :bookmark:零化度定理
+- 2026-12-16 18:03&nbsp;&nbsp; [高斯消元](/0223_线性代数_线性方程组_高斯消元)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:线性方程组 :bookmark:高斯消元
+- 2026-12-16 18:03&nbsp;&nbsp; [爱因斯坦求和约定](/0222_线性代数_Matrix_爱因斯坦求和约定)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:爱因斯坦求和约定
+- 2026-12-16 18:03&nbsp;&nbsp; [特殊矩阵](/0221_线性代数_Matrix_特殊矩阵)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:特殊矩阵
+- 2026-12-16 18:03&nbsp;&nbsp; [分块矩阵](/0220_线性代数_Matrix_分块矩阵)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:分块矩阵
+- 2026-12-16 18:02&nbsp;&nbsp; [格拉姆-施密特正交化](/0219_线性代数_向量空间_格拉姆_施密特正交化)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:向量空间 :bookmark:格拉姆 :bookmark:施密特正交化
+- 2026-12-16 18:02&nbsp;&nbsp; [正交补](/0218_线性代数_向量空间_正交补)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:向量空间 :bookmark:正交补
+- 2026-12-16 18:02&nbsp;&nbsp; [四个基本子空间](/0217_线性代数_向量空间_四个基本子空间)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:向量空间 :bookmark:四个基本子空间
+- 2026-12-16 18:02&nbsp;&nbsp; [子空间](/0216_线性代数_向量空间_子空间)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:向量空间 :bookmark:子空间
+- 2026-12-16 18:02&nbsp;&nbsp; [基与维数](/0215_线性代数_向量空间_基与维数)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:向量空间 :bookmark:基与维数
+- 2026-12-16 18:02&nbsp;&nbsp; [叉积](/0214_线性代数_Vector_叉积)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Vector :bookmark:叉积
+- 2026-12-16 18:02&nbsp;&nbsp; [余弦相似度](/0213_线性代数_Vector_余弦相似度)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Vector :bookmark:余弦相似度
+- 2026-12-16 18:02&nbsp;&nbsp; [内积与夹角](/0212_线性代数_Vector_内积与夹角)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Vector :bookmark:内积与夹角
 - 2026-12-16 17:56&nbsp;&nbsp; [泛函分析初步](/0211_微积分_泛函分析初步)&nbsp;&nbsp; :bookmark:微积分 :bookmark:泛函分析初步
 - 2026-12-16 17:56&nbsp;&nbsp; [实分析初步](/0210_微积分_实分析初步)&nbsp;&nbsp; :bookmark:微积分 :bookmark:实分析初步
 - 2026-12-16 17:56&nbsp;&nbsp; [热方程与扩散](/0209_微积分_偏微分方程初步_热方程与扩散)&nbsp;&nbsp; :bookmark:微积分 :bookmark:偏微分方程初步 :bookmark:热方程与扩散
@@ -216,6 +235,25 @@
 
 #### **Updated**
 
+- 2026-12-16 18:03&nbsp;&nbsp; [幂迭代](/0232_线性代数_特征值与特征向量_幂迭代)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:特征值与特征向量 :bookmark:幂迭代
+- 2026-12-16 18:03&nbsp;&nbsp; [瑞利商](/0231_线性代数_特征值与特征向量_瑞利商)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:特征值与特征向量 :bookmark:瑞利商
+- 2026-12-16 18:03&nbsp;&nbsp; [对角化](/0229_线性代数_特征值与特征向量_对角化)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:特征值与特征向量 :bookmark:对角化
+- 2026-12-16 18:03&nbsp;&nbsp; [仿射变换](/0228_线性代数_线性变换_仿射变换)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:线性变换 :bookmark:仿射变换
+- 2026-12-16 18:03&nbsp;&nbsp; [旋转 缩放 剪切 反射](/0227_线性代数_线性变换_旋转缩放剪切反射)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:线性变换 :bookmark:旋转缩放剪切反射
+- 2026-12-16 18:03&nbsp;&nbsp; [基变换与相似矩阵](/0226_线性代数_线性变换_基变换与相似矩阵)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:线性变换 :bookmark:基变换与相似矩阵
+- 2026-12-16 18:03&nbsp;&nbsp; [秩-零化度定理](/0225_线性代数_Matrix_秩_秩_零化度定理)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:秩 :bookmark:秩 :bookmark:零化度定理
+- 2026-12-16 18:03&nbsp;&nbsp; [高斯消元](/0223_线性代数_线性方程组_高斯消元)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:线性方程组 :bookmark:高斯消元
+- 2026-12-16 18:03&nbsp;&nbsp; [爱因斯坦求和约定](/0222_线性代数_Matrix_爱因斯坦求和约定)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:爱因斯坦求和约定
+- 2026-12-16 18:03&nbsp;&nbsp; [特殊矩阵](/0221_线性代数_Matrix_特殊矩阵)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:特殊矩阵
+- 2026-12-16 18:03&nbsp;&nbsp; [分块矩阵](/0220_线性代数_Matrix_分块矩阵)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:分块矩阵
+- 2026-12-16 18:02&nbsp;&nbsp; [格拉姆-施密特正交化](/0219_线性代数_向量空间_格拉姆_施密特正交化)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:向量空间 :bookmark:格拉姆 :bookmark:施密特正交化
+- 2026-12-16 18:02&nbsp;&nbsp; [正交补](/0218_线性代数_向量空间_正交补)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:向量空间 :bookmark:正交补
+- 2026-12-16 18:02&nbsp;&nbsp; [四个基本子空间](/0217_线性代数_向量空间_四个基本子空间)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:向量空间 :bookmark:四个基本子空间
+- 2026-12-16 18:02&nbsp;&nbsp; [子空间](/0216_线性代数_向量空间_子空间)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:向量空间 :bookmark:子空间
+- 2026-12-16 18:02&nbsp;&nbsp; [基与维数](/0215_线性代数_向量空间_基与维数)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:向量空间 :bookmark:基与维数
+- 2026-12-16 18:02&nbsp;&nbsp; [叉积](/0214_线性代数_Vector_叉积)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Vector :bookmark:叉积
+- 2026-12-16 18:02&nbsp;&nbsp; [余弦相似度](/0213_线性代数_Vector_余弦相似度)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Vector :bookmark:余弦相似度
+- 2026-12-16 18:02&nbsp;&nbsp; [内积与夹角](/0212_线性代数_Vector_内积与夹角)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Vector :bookmark:内积与夹角
 - 2026-12-16 17:56&nbsp;&nbsp; [[Math RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/math/0161_RoadMap.md&base=https://junxnone.github.io/math/%23)](/0161_RoadMap)&nbsp;&nbsp; :bookmark:RoadMap
 - 2026-12-16 17:56&nbsp;&nbsp; [泛函分析初步](/0211_微积分_泛函分析初步)&nbsp;&nbsp; :bookmark:微积分 :bookmark:泛函分析初步
 - 2026-12-16 17:56&nbsp;&nbsp; [实分析初步](/0210_微积分_实分析初步)&nbsp;&nbsp; :bookmark:微积分 :bookmark:实分析初步
