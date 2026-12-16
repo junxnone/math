@@ -2305,6 +2305,24 @@
       "childLinks": []
     },
     {
+      "id": "math 概率论 随机过程初步 平稳性与自相关",
+      "group": 3,
+      "title": "平稳性与自相关",
+      "url": "https://junxnone.github.io/math/#/0282_概率论_随机过程初步_平稳性与自相关",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 概率论 随机过程初步 功率谱密度",
+      "group": 3,
+      "title": "功率谱密度",
+      "url": "https://junxnone.github.io/math/#/0284_概率论_随机过程初步_功率谱密度",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "math 线性代数 Matrix 矩阵分解 LU分解",
       "group": 4,
       "title": "LU分解",
@@ -2449,6 +2467,51 @@
       "childLinks": []
     },
     {
+      "id": "math 概率论 随机过程初步 马尔可夫过程进阶 平稳分布",
+      "group": 4,
+      "title": "平稳分布",
+      "url": "https://junxnone.github.io/math/#/0276_概率论_随机过程初步_马尔可夫过程进阶_平稳分布",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 概率论 随机过程初步 马尔可夫过程进阶 遍历性",
+      "group": 4,
+      "title": "遍历性",
+      "url": "https://junxnone.github.io/math/#/0277_概率论_随机过程初步_马尔可夫过程进阶_遍历性",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 概率论 随机过程初步 马尔可夫决策过程 Bellman方程",
+      "group": 4,
+      "title": "Bellman 方程",
+      "url": "https://junxnone.github.io/math/#/0278_概率论_随机过程初步_马尔可夫决策过程_Bellman方程",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 概率论 随机过程初步 布朗运动与伊藤积分 随机微分方程SDE",
+      "group": 4,
+      "title": "随机微分方程 SDE",
+      "url": "https://junxnone.github.io/math/#/0279_概率论_随机过程初步_布朗运动与伊藤积分_随机微分方程SDE",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 概率论 随机过程初步 布朗运动与伊藤积分 Langevin动力学",
+      "group": 4,
+      "title": "Langevin 动力学",
+      "url": "https://junxnone.github.io/math/#/0280_概率论_随机过程初步_布朗运动与伊藤积分_Langevin动力学",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "math 线性代数 Matrix 秩 秩 零化度定理",
       "group": 5,
       "title": "秩-零化度定理",
@@ -2462,6 +2525,24 @@
       "group": 5,
       "title": "低秩近似 Eckart-Young",
       "url": "https://junxnone.github.io/math/#/0236_线性代数_Matrix_矩阵分解_低秩近似Eckart_Young",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 概率论 随机过程初步 布朗运动与伊藤积分 Fokker Planck方程",
+      "group": 5,
+      "title": "Fokker-Planck 方程",
+      "url": "https://junxnone.github.io/math/#/0281_概率论_随机过程初步_布朗运动与伊藤积分_Fokker_Planck方程",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 概率论 随机过程初步 AR MA ARIMA",
+      "group": 5,
+      "title": "AR MA ARIMA",
+      "url": "https://junxnone.github.io/math/#/0283_概率论_随机过程初步_AR_MA_ARIMA",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -4002,6 +4083,20 @@
       "expand": true
     },
     {
+      "source": "math 概率论 随机过程初步",
+      "target": "math 概率论 随机过程初步 平稳性与自相关",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 概率论 随机过程初步",
+      "target": "math 概率论 随机过程初步 功率谱密度",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "math 数理统计 点估计",
       "target": "math 数理统计 点估计 EM算法",
       "value": 3,
@@ -4247,6 +4342,20 @@
       "expand": true
     },
     {
+      "source": "math 概率论 随机过程初步 马尔可夫过程进阶",
+      "target": "math 概率论 随机过程初步 马尔可夫过程进阶 平稳分布",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 概率论 随机过程初步 马尔可夫过程进阶",
+      "target": "math 概率论 随机过程初步 马尔可夫过程进阶 遍历性",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "math 线性代数 Matrix 矩阵分解",
       "target": "math 线性代数 Matrix 矩阵分解 LU分解",
       "value": 4,
@@ -4347,6 +4456,27 @@
     {
       "source": "math 概率论 期望方差与矩 概率不等式",
       "target": "math 概率论 期望方差与矩 概率不等式 集中不等式Hoeffding",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 概率论 随机过程初步 布朗运动与伊藤积分",
+      "target": "math 概率论 随机过程初步 布朗运动与伊藤积分 随机微分方程SDE",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 概率论 随机过程初步 布朗运动与伊藤积分",
+      "target": "math 概率论 随机过程初步 布朗运动与伊藤积分 Langevin动力学",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 概率论 随机过程初步 马尔可夫决策过程",
+      "target": "math 概率论 随机过程初步 马尔可夫决策过程 Bellman方程",
       "value": 4,
       "visible": true,
       "expand": true
