@@ -973,6 +973,51 @@
       "childLinks": []
     },
     {
+      "id": "math Math 指数与对数",
+      "group": 2,
+      "title": "指数与对数",
+      "url": "https://junxnone.github.io/math/#/0181_Math_指数与对数",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math Math 三角函数与恒等式",
+      "group": 2,
+      "title": "三角函数与恒等式",
+      "url": "https://junxnone.github.io/math/#/0182_Math_三角函数与恒等式",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math Math 复数与欧拉公式",
+      "group": 2,
+      "title": "复数与欧拉公式",
+      "url": "https://junxnone.github.io/math/#/0183_Math_复数与欧拉公式",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math Math 求和符号与连乘符号",
+      "group": 2,
+      "title": "求和符号与连乘符号",
+      "url": "https://junxnone.github.io/math/#/0185_Math_求和符号与连乘符号",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math Math 常用数学符号",
+      "group": 2,
+      "title": "常用数学符号",
+      "url": "https://junxnone.github.io/math/#/0186_Math_常用数学符号",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "math 概率论 常见分布 高斯分布进阶",
       "group": 3,
       "title": "高斯分布进阶",
@@ -1504,6 +1549,87 @@
       "childLinks": []
     },
     {
+      "id": "math 离散数学 集合与关系 函数与映射",
+      "group": 3,
+      "title": "函数与映射",
+      "url": "https://junxnone.github.io/math/#/0173_离散数学_集合与关系_函数与映射",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 离散数学 集合与关系 单射满射双射",
+      "group": 3,
+      "title": "单射 满射 双射",
+      "url": "https://junxnone.github.io/math/#/0174_离散数学_集合与关系_单射满射双射",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 离散数学 集合与关系 等价关系与划分",
+      "group": 3,
+      "title": "等价关系与划分",
+      "url": "https://junxnone.github.io/math/#/0175_离散数学_集合与关系_等价关系与划分",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 离散数学 集合与关系 可数与不可数",
+      "group": 3,
+      "title": "可数与不可数",
+      "url": "https://junxnone.github.io/math/#/0176_离散数学_集合与关系_可数与不可数",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 离散数学 命题逻辑 谓词逻辑与量词",
+      "group": 3,
+      "title": "谓词逻辑与量词",
+      "url": "https://junxnone.github.io/math/#/0177_离散数学_命题逻辑_谓词逻辑与量词",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 离散数学 命题逻辑 直接证明与反证法",
+      "group": 3,
+      "title": "直接证明与反证法",
+      "url": "https://junxnone.github.io/math/#/0178_离散数学_命题逻辑_直接证明与反证法",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 离散数学 命题逻辑 数学归纳法",
+      "group": 3,
+      "title": "数学归纳法",
+      "url": "https://junxnone.github.io/math/#/0179_离散数学_命题逻辑_数学归纳法",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 离散数学 命题逻辑 构造性证明与反例",
+      "group": 3,
+      "title": "构造性证明与反例",
+      "url": "https://junxnone.github.io/math/#/0180_离散数学_命题逻辑_构造性证明与反例",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math Math 不等式AM GM柯西",
+      "group": 3,
+      "title": "不等式 AM-GM 柯西",
+      "url": "https://junxnone.github.io/math/#/0184_Math_不等式AM_GM柯西",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "math 线性代数 Matrix 矩阵分解 LU分解",
       "group": 4,
       "title": "LU分解",
@@ -1622,6 +1748,41 @@
       "source": "math",
       "target": "math RoadMap",
       "value": 1,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math Math",
+      "target": "math Math 指数与对数",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math Math",
+      "target": "math Math 三角函数与恒等式",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math Math",
+      "target": "math Math 复数与欧拉公式",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math Math",
+      "target": "math Math 求和符号与连乘符号",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math Math",
+      "target": "math Math 常用数学符号",
+      "value": 2,
       "visible": true,
       "expand": true
     },
@@ -2650,6 +2811,62 @@
     {
       "source": "math 信息论 信道容量",
       "target": "math 信息论 信道容量 纠错码",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 离散数学 集合与关系",
+      "target": "math 离散数学 集合与关系 函数与映射",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 离散数学 集合与关系",
+      "target": "math 离散数学 集合与关系 单射满射双射",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 离散数学 集合与关系",
+      "target": "math 离散数学 集合与关系 等价关系与划分",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 离散数学 集合与关系",
+      "target": "math 离散数学 集合与关系 可数与不可数",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 离散数学 命题逻辑",
+      "target": "math 离散数学 命题逻辑 谓词逻辑与量词",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 离散数学 命题逻辑",
+      "target": "math 离散数学 命题逻辑 直接证明与反证法",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 离散数学 命题逻辑",
+      "target": "math 离散数学 命题逻辑 数学归纳法",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 离散数学 命题逻辑",
+      "target": "math 离散数学 命题逻辑 构造性证明与反例",
       "value": 3,
       "visible": true,
       "expand": true
