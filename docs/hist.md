@@ -191,6 +191,7 @@
 
 #### **Updated**
 
+- 2026-12-16 17:49&nbsp;&nbsp; [[Math RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/math/0161_RoadMap.md&base=https://junxnone.github.io/math/%23)](/0161_RoadMap)&nbsp;&nbsp; :bookmark:RoadMap
 - 2026-12-16 17:48&nbsp;&nbsp; [常用数学符号](/0186_Math_常用数学符号)&nbsp;&nbsp; :bookmark:Math :bookmark:常用数学符号
 - 2026-12-16 17:48&nbsp;&nbsp; [求和符号与连乘符号](/0185_Math_求和符号与连乘符号)&nbsp;&nbsp; :bookmark:Math :bookmark:求和符号与连乘符号
 - 2026-12-16 17:48&nbsp;&nbsp; [不等式 AM-GM 柯西](/0184_Math_不等式AM_GM柯西)&nbsp;&nbsp; :bookmark:Math :bookmark:不等式AM :bookmark:GM柯西
@@ -205,7 +206,6 @@
 - 2026-12-16 17:47&nbsp;&nbsp; [等价关系与划分](/0175_离散数学_集合与关系_等价关系与划分)&nbsp;&nbsp; :bookmark:离散数学 :bookmark:集合与关系 :bookmark:等价关系与划分
 - 2026-12-16 17:47&nbsp;&nbsp; [单射 满射 双射](/0174_离散数学_集合与关系_单射满射双射)&nbsp;&nbsp; :bookmark:离散数学 :bookmark:集合与关系 :bookmark:单射满射双射
 - 2026-12-16 17:47&nbsp;&nbsp; [函数与映射](/0173_离散数学_集合与关系_函数与映射)&nbsp;&nbsp; :bookmark:离散数学 :bookmark:集合与关系 :bookmark:函数与映射
-- 2026-12-16 17:41&nbsp;&nbsp; [[Math RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/math/0161_RoadMap.md&base=https://junxnone.github.io/math/%23)](/0161_RoadMap)&nbsp;&nbsp; :bookmark:RoadMap
 - 2026-12-16 17:40&nbsp;&nbsp; [熵编码与模型压缩](/0172_信息论_信源编码_熵编码与模型压缩)&nbsp;&nbsp; :bookmark:信息论 :bookmark:信源编码 :bookmark:熵编码与模型压缩
 - 2026-12-16 17:40&nbsp;&nbsp; [算术编码](/0171_信息论_信源编码_算术编码)&nbsp;&nbsp; :bookmark:信息论 :bookmark:信源编码 :bookmark:算术编码
 - 2026-12-16 17:40&nbsp;&nbsp; [Huffman 编码](/0170_信息论_信源编码_Huffman编码)&nbsp;&nbsp; :bookmark:信息论 :bookmark:信源编码 :bookmark:Huffman编码
