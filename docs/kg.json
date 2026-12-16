@@ -1144,6 +1144,15 @@
       "childLinks": []
     },
     {
+      "id": "math 离散数学 复杂度分析与大O",
+      "group": 2,
+      "title": "复杂度分析与大 O",
+      "url": "https://junxnone.github.io/math/#/0389_离散数学_复杂度分析与大O",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "math 概率论 常见分布 高斯分布进阶",
       "group": 3,
       "title": "高斯分布进阶",
@@ -3061,6 +3070,69 @@
       "childLinks": []
     },
     {
+      "id": "math 离散数学 命题逻辑 布尔代数",
+      "group": 3,
+      "title": "布尔代数",
+      "url": "https://junxnone.github.io/math/#/0382_离散数学_命题逻辑_布尔代数",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 离散数学 组合计数 鸽巢原理",
+      "group": 3,
+      "title": "鸽巢原理",
+      "url": "https://junxnone.github.io/math/#/0383_离散数学_组合计数_鸽巢原理",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 离散数学 组合计数 容斥原理",
+      "group": 3,
+      "title": "容斥原理",
+      "url": "https://junxnone.github.io/math/#/0384_离散数学_组合计数_容斥原理",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 离散数学 组合计数 卡特兰数",
+      "group": 3,
+      "title": "卡特兰数",
+      "url": "https://junxnone.github.io/math/#/0385_离散数学_组合计数_卡特兰数",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 离散数学 数论基础 模运算",
+      "group": 3,
+      "title": "模运算",
+      "url": "https://junxnone.github.io/math/#/0386_离散数学_数论基础_模运算",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 离散数学 代数结构 群环域",
+      "group": 3,
+      "title": "群 环 域",
+      "url": "https://junxnone.github.io/math/#/0387_离散数学_代数结构_群环域",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 离散数学 代数结构 有限域",
+      "group": 3,
+      "title": "有限域",
+      "url": "https://junxnone.github.io/math/#/0388_离散数学_代数结构_有限域",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "math 线性代数 Matrix 矩阵分解 LU分解",
       "group": 4,
       "title": "LU分解",
@@ -4158,6 +4230,13 @@
     {
       "source": "math 离散数学",
       "target": "math 离散数学 随机算法与哈希",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 离散数学",
+      "target": "math 离散数学 复杂度分析与大O",
       "value": 2,
       "visible": true,
       "expand": true
@@ -5488,6 +5567,55 @@
     {
       "source": "math 离散数学 命题逻辑",
       "target": "math 离散数学 命题逻辑 构造性证明与反例",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 离散数学 命题逻辑",
+      "target": "math 离散数学 命题逻辑 布尔代数",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 离散数学 组合计数",
+      "target": "math 离散数学 组合计数 鸽巢原理",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 离散数学 组合计数",
+      "target": "math 离散数学 组合计数 容斥原理",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 离散数学 组合计数",
+      "target": "math 离散数学 组合计数 卡特兰数",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 离散数学 代数结构",
+      "target": "math 离散数学 代数结构 群环域",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 离散数学 代数结构",
+      "target": "math 离散数学 代数结构 有限域",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 离散数学 数论基础",
+      "target": "math 离散数学 数论基础 模运算",
       "value": 3,
       "visible": true,
       "expand": true
