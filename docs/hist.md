@@ -4,6 +4,26 @@
 
 #### **Created**
 
+- 2026-12-16 19:04&nbsp;&nbsp; [浮点结果的确定性](/0381_数值计算_浮点结果的确定性)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:浮点结果的确定性
+- 2026-12-16 19:04&nbsp;&nbsp; [并行归约](/0380_数值计算_并行归约)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:并行归约
+- 2026-12-16 19:04&nbsp;&nbsp; [稀疏矩阵存储 CSR CSC](/0379_数值计算_稀疏矩阵存储CSR与CSC)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:稀疏矩阵存储CSR与CSC
+- 2026-12-16 19:04&nbsp;&nbsp; [算法复杂度](/0378_数值计算_算法复杂度)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:算法复杂度
+- 2026-12-16 19:04&nbsp;&nbsp; [Lanczos 方法](/0377_数值计算_特征值数值算法_Lanczos方法)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:特征值数值算法 :bookmark:Lanczos方法
+- 2026-12-16 19:04&nbsp;&nbsp; [QR 算法](/0376_数值计算_特征值数值算法_QR算法)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:特征值数值算法 :bookmark:QR算法
+- 2026-12-16 19:04&nbsp;&nbsp; [有限差分法](/0375_数值计算_常微分方程数值解_有限差分法)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:常微分方程数值解 :bookmark:有限差分法
+- 2026-12-16 19:04&nbsp;&nbsp; [刚性方程](/0374_数值计算_常微分方程数值解_刚性方程)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:常微分方程数值解 :bookmark:刚性方程
+- 2026-12-16 19:04&nbsp;&nbsp; [欧拉法与 Runge-Kutta](/0373_数值计算_常微分方程数值解_欧拉法与Runge_Kutta)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:常微分方程数值解 :bookmark:欧拉法与Runge :bookmark:Kutta
+- 2026-12-16 19:04&nbsp;&nbsp; [蒙特卡洛积分](/0372_数值计算_数值微分与积分_蒙特卡洛积分)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:数值微分与积分 :bookmark:蒙特卡洛积分
+- 2026-12-16 19:04&nbsp;&nbsp; [计算图与反向传播](/0371_数值计算_数值微分与积分_自动微分_计算图与反向传播)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:数值微分与积分 :bookmark:自动微分 :bookmark:计算图与反向传播
+- 2026-12-16 19:04&nbsp;&nbsp; [梯度检查](/0370_数值计算_数值微分与积分_自动微分_梯度检查)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:数值微分与积分 :bookmark:自动微分 :bookmark:梯度检查
+- 2026-12-16 19:03&nbsp;&nbsp; [激活函数的近似计算](/0369_数值计算_插值与拟合_激活函数的近似计算)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:插值与拟合 :bookmark:激活函数的近似计算
+- 2026-12-16 19:03&nbsp;&nbsp; [多项式与切比雪夫逼近](/0368_数值计算_插值与拟合_多项式与切比雪夫逼近)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:插值与拟合 :bookmark:多项式与切比雪夫逼近
+- 2026-12-16 19:03&nbsp;&nbsp; [样条](/0367_数值计算_插值与拟合_样条)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:插值与拟合 :bookmark:样条
+- 2026-12-16 19:03&nbsp;&nbsp; [双线性与双三次插值](/0366_数值计算_插值与拟合_双线性与双三次插值)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:插值与拟合 :bookmark:双线性与双三次插值
+- 2026-12-16 19:03&nbsp;&nbsp; [预条件](/0365_数值计算_线性方程组的数值解法_预条件)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:线性方程组的数值解法 :bookmark:预条件
+- 2026-12-16 19:03&nbsp;&nbsp; [Krylov 子空间方法](/0364_数值计算_线性方程组的数值解法_Krylov子空间方法)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:线性方程组的数值解法 :bookmark:Krylov子空间方法
+- 2026-12-16 19:03&nbsp;&nbsp; [共轭梯度法](/0363_数值计算_线性方程组的数值解法_共轭梯度法)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:线性方程组的数值解法 :bookmark:共轭梯度法
+- 2026-12-16 19:03&nbsp;&nbsp; [选主元](/0362_数值计算_线性方程组的数值解法_选主元)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:线性方程组的数值解法 :bookmark:选主元
 - 2026-12-16 19:03&nbsp;&nbsp; [在线 softmax 与 Welford 方差](/0361_数值计算_误差与浮点数_在线softmax与Welford方差)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:误差与浮点数 :bookmark:在线softmax与Welford方差
 - 2026-12-16 19:03&nbsp;&nbsp; [数值稳定的 softmax 与 log-sum-exp](/0360_数值计算_误差与浮点数_数值稳定的softmax与log_sum_exp)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:误差与浮点数 :bookmark:数值稳定的softmax与log :bookmark:sum :bookmark:exp
 - 2026-12-16 19:03&nbsp;&nbsp; [Kahan 求和](/0359_数值计算_误差与浮点数_Kahan求和)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:误差与浮点数 :bookmark:Kahan求和
@@ -365,6 +385,26 @@
 
 #### **Updated**
 
+- 2026-12-16 19:04&nbsp;&nbsp; [浮点结果的确定性](/0381_数值计算_浮点结果的确定性)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:浮点结果的确定性
+- 2026-12-16 19:04&nbsp;&nbsp; [并行归约](/0380_数值计算_并行归约)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:并行归约
+- 2026-12-16 19:04&nbsp;&nbsp; [稀疏矩阵存储 CSR CSC](/0379_数值计算_稀疏矩阵存储CSR与CSC)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:稀疏矩阵存储CSR与CSC
+- 2026-12-16 19:04&nbsp;&nbsp; [算法复杂度](/0378_数值计算_算法复杂度)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:算法复杂度
+- 2026-12-16 19:04&nbsp;&nbsp; [Lanczos 方法](/0377_数值计算_特征值数值算法_Lanczos方法)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:特征值数值算法 :bookmark:Lanczos方法
+- 2026-12-16 19:04&nbsp;&nbsp; [QR 算法](/0376_数值计算_特征值数值算法_QR算法)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:特征值数值算法 :bookmark:QR算法
+- 2026-12-16 19:04&nbsp;&nbsp; [有限差分法](/0375_数值计算_常微分方程数值解_有限差分法)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:常微分方程数值解 :bookmark:有限差分法
+- 2026-12-16 19:04&nbsp;&nbsp; [刚性方程](/0374_数值计算_常微分方程数值解_刚性方程)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:常微分方程数值解 :bookmark:刚性方程
+- 2026-12-16 19:04&nbsp;&nbsp; [欧拉法与 Runge-Kutta](/0373_数值计算_常微分方程数值解_欧拉法与Runge_Kutta)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:常微分方程数值解 :bookmark:欧拉法与Runge :bookmark:Kutta
+- 2026-12-16 19:04&nbsp;&nbsp; [蒙特卡洛积分](/0372_数值计算_数值微分与积分_蒙特卡洛积分)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:数值微分与积分 :bookmark:蒙特卡洛积分
+- 2026-12-16 19:04&nbsp;&nbsp; [计算图与反向传播](/0371_数值计算_数值微分与积分_自动微分_计算图与反向传播)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:数值微分与积分 :bookmark:自动微分 :bookmark:计算图与反向传播
+- 2026-12-16 19:04&nbsp;&nbsp; [梯度检查](/0370_数值计算_数值微分与积分_自动微分_梯度检查)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:数值微分与积分 :bookmark:自动微分 :bookmark:梯度检查
+- 2026-12-16 19:03&nbsp;&nbsp; [激活函数的近似计算](/0369_数值计算_插值与拟合_激活函数的近似计算)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:插值与拟合 :bookmark:激活函数的近似计算
+- 2026-12-16 19:03&nbsp;&nbsp; [多项式与切比雪夫逼近](/0368_数值计算_插值与拟合_多项式与切比雪夫逼近)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:插值与拟合 :bookmark:多项式与切比雪夫逼近
+- 2026-12-16 19:03&nbsp;&nbsp; [样条](/0367_数值计算_插值与拟合_样条)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:插值与拟合 :bookmark:样条
+- 2026-12-16 19:03&nbsp;&nbsp; [双线性与双三次插值](/0366_数值计算_插值与拟合_双线性与双三次插值)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:插值与拟合 :bookmark:双线性与双三次插值
+- 2026-12-16 19:03&nbsp;&nbsp; [预条件](/0365_数值计算_线性方程组的数值解法_预条件)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:线性方程组的数值解法 :bookmark:预条件
+- 2026-12-16 19:03&nbsp;&nbsp; [Krylov 子空间方法](/0364_数值计算_线性方程组的数值解法_Krylov子空间方法)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:线性方程组的数值解法 :bookmark:Krylov子空间方法
+- 2026-12-16 19:03&nbsp;&nbsp; [共轭梯度法](/0363_数值计算_线性方程组的数值解法_共轭梯度法)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:线性方程组的数值解法 :bookmark:共轭梯度法
+- 2026-12-16 19:03&nbsp;&nbsp; [选主元](/0362_数值计算_线性方程组的数值解法_选主元)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:线性方程组的数值解法 :bookmark:选主元
 - 2026-12-16 19:03&nbsp;&nbsp; [在线 softmax 与 Welford 方差](/0361_数值计算_误差与浮点数_在线softmax与Welford方差)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:误差与浮点数 :bookmark:在线softmax与Welford方差
 - 2026-12-16 19:03&nbsp;&nbsp; [数值稳定的 softmax 与 log-sum-exp](/0360_数值计算_误差与浮点数_数值稳定的softmax与log_sum_exp)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:误差与浮点数 :bookmark:数值稳定的softmax与log :bookmark:sum :bookmark:exp
 - 2026-12-16 19:03&nbsp;&nbsp; [Kahan 求和](/0359_数值计算_误差与浮点数_Kahan求和)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:误差与浮点数 :bookmark:Kahan求和

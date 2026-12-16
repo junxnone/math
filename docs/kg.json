@@ -1108,6 +1108,42 @@
       "childLinks": []
     },
     {
+      "id": "math 数值计算 算法复杂度",
+      "group": 2,
+      "title": "算法复杂度",
+      "url": "https://junxnone.github.io/math/#/0378_数值计算_算法复杂度",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 数值计算 稀疏矩阵存储CSR与CSC",
+      "group": 2,
+      "title": "稀疏矩阵存储 CSR CSC",
+      "url": "https://junxnone.github.io/math/#/0379_数值计算_稀疏矩阵存储CSR与CSC",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 数值计算 并行归约",
+      "group": 2,
+      "title": "并行归约",
+      "url": "https://junxnone.github.io/math/#/0380_数值计算_并行归约",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 数值计算 浮点结果的确定性",
+      "group": 2,
+      "title": "浮点结果的确定性",
+      "url": "https://junxnone.github.io/math/#/0381_数值计算_浮点结果的确定性",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "math 概率论 常见分布 高斯分布进阶",
       "group": 3,
       "title": "高斯分布进阶",
@@ -2908,6 +2944,123 @@
       "childLinks": []
     },
     {
+      "id": "math 数值计算 线性方程组的数值解法 选主元",
+      "group": 3,
+      "title": "选主元",
+      "url": "https://junxnone.github.io/math/#/0362_数值计算_线性方程组的数值解法_选主元",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 数值计算 线性方程组的数值解法 共轭梯度法",
+      "group": 3,
+      "title": "共轭梯度法",
+      "url": "https://junxnone.github.io/math/#/0363_数值计算_线性方程组的数值解法_共轭梯度法",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 数值计算 线性方程组的数值解法 Krylov子空间方法",
+      "group": 3,
+      "title": "Krylov 子空间方法",
+      "url": "https://junxnone.github.io/math/#/0364_数值计算_线性方程组的数值解法_Krylov子空间方法",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 数值计算 线性方程组的数值解法 预条件",
+      "group": 3,
+      "title": "预条件",
+      "url": "https://junxnone.github.io/math/#/0365_数值计算_线性方程组的数值解法_预条件",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 数值计算 插值与拟合 双线性与双三次插值",
+      "group": 3,
+      "title": "双线性与双三次插值",
+      "url": "https://junxnone.github.io/math/#/0366_数值计算_插值与拟合_双线性与双三次插值",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 数值计算 插值与拟合 样条",
+      "group": 3,
+      "title": "样条",
+      "url": "https://junxnone.github.io/math/#/0367_数值计算_插值与拟合_样条",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 数值计算 插值与拟合 多项式与切比雪夫逼近",
+      "group": 3,
+      "title": "多项式与切比雪夫逼近",
+      "url": "https://junxnone.github.io/math/#/0368_数值计算_插值与拟合_多项式与切比雪夫逼近",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 数值计算 插值与拟合 激活函数的近似计算",
+      "group": 3,
+      "title": "激活函数的近似计算",
+      "url": "https://junxnone.github.io/math/#/0369_数值计算_插值与拟合_激活函数的近似计算",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 数值计算 数值微分与积分 蒙特卡洛积分",
+      "group": 3,
+      "title": "蒙特卡洛积分",
+      "url": "https://junxnone.github.io/math/#/0372_数值计算_数值微分与积分_蒙特卡洛积分",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 数值计算 常微分方程数值解 刚性方程",
+      "group": 3,
+      "title": "刚性方程",
+      "url": "https://junxnone.github.io/math/#/0374_数值计算_常微分方程数值解_刚性方程",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 数值计算 常微分方程数值解 有限差分法",
+      "group": 3,
+      "title": "有限差分法",
+      "url": "https://junxnone.github.io/math/#/0375_数值计算_常微分方程数值解_有限差分法",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 数值计算 特征值数值算法 QR算法",
+      "group": 3,
+      "title": "QR 算法",
+      "url": "https://junxnone.github.io/math/#/0376_数值计算_特征值数值算法_QR算法",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 数值计算 特征值数值算法 Lanczos方法",
+      "group": 3,
+      "title": "Lanczos 方法",
+      "url": "https://junxnone.github.io/math/#/0377_数值计算_特征值数值算法_Lanczos方法",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "math 线性代数 Matrix 矩阵分解 LU分解",
       "group": 4,
       "title": "LU分解",
@@ -3182,6 +3335,33 @@
       "group": 4,
       "title": "粒子滤波",
       "url": "https://junxnone.github.io/math/#/0353_信号与傅里叶变换_滤波器_卡尔曼滤波_粒子滤波",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 数值计算 数值微分与积分 自动微分 梯度检查",
+      "group": 4,
+      "title": "梯度检查",
+      "url": "https://junxnone.github.io/math/#/0370_数值计算_数值微分与积分_自动微分_梯度检查",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 数值计算 数值微分与积分 自动微分 计算图与反向传播",
+      "group": 4,
+      "title": "计算图与反向传播",
+      "url": "https://junxnone.github.io/math/#/0371_数值计算_数值微分与积分_自动微分_计算图与反向传播",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 数值计算 常微分方程数值解 欧拉法与Runge Kutta",
+      "group": 4,
+      "title": "欧拉法与 Runge-Kutta",
+      "url": "https://junxnone.github.io/math/#/0373_数值计算_常微分方程数值解_欧拉法与Runge_Kutta",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -4083,6 +4263,34 @@
     {
       "source": "math 数值计算",
       "target": "math 数值计算 特征值数值算法",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 数值计算",
+      "target": "math 数值计算 算法复杂度",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 数值计算",
+      "target": "math 数值计算 稀疏矩阵存储CSR与CSC",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 数值计算",
+      "target": "math 数值计算 并行归约",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 数值计算",
+      "target": "math 数值计算 浮点结果的确定性",
       "value": 2,
       "visible": true,
       "expand": true
@@ -5439,6 +5647,34 @@
       "expand": true
     },
     {
+      "source": "math 数值计算 线性方程组的数值解法",
+      "target": "math 数值计算 线性方程组的数值解法 选主元",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 数值计算 线性方程组的数值解法",
+      "target": "math 数值计算 线性方程组的数值解法 共轭梯度法",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 数值计算 线性方程组的数值解法",
+      "target": "math 数值计算 线性方程组的数值解法 Krylov子空间方法",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 数值计算 线性方程组的数值解法",
+      "target": "math 数值计算 线性方程组的数值解法 预条件",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "math 数值计算 插值与拟合",
       "target": "math 数值计算 插值与拟合 RANSAC进阶",
       "value": 3,
@@ -5446,8 +5682,71 @@
       "expand": true
     },
     {
+      "source": "math 数值计算 插值与拟合",
+      "target": "math 数值计算 插值与拟合 双线性与双三次插值",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 数值计算 插值与拟合",
+      "target": "math 数值计算 插值与拟合 样条",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 数值计算 插值与拟合",
+      "target": "math 数值计算 插值与拟合 多项式与切比雪夫逼近",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 数值计算 插值与拟合",
+      "target": "math 数值计算 插值与拟合 激活函数的近似计算",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "math 数值计算 数值微分与积分",
       "target": "math 数值计算 数值微分与积分 自动微分",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 数值计算 数值微分与积分",
+      "target": "math 数值计算 数值微分与积分 蒙特卡洛积分",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 数值计算 常微分方程数值解",
+      "target": "math 数值计算 常微分方程数值解 刚性方程",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 数值计算 常微分方程数值解",
+      "target": "math 数值计算 常微分方程数值解 有限差分法",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 数值计算 特征值数值算法",
+      "target": "math 数值计算 特征值数值算法 QR算法",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 数值计算 特征值数值算法",
+      "target": "math 数值计算 特征值数值算法 Lanczos方法",
       "value": 3,
       "visible": true,
       "expand": true
@@ -5651,6 +5950,20 @@
     {
       "source": "math 优化理论 线性规划 最优传输",
       "target": "math 优化理论 线性规划 最优传输 Sinkhorn算法",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 数值计算 数值微分与积分 自动微分",
+      "target": "math 数值计算 数值微分与积分 自动微分 梯度检查",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 数值计算 数值微分与积分 自动微分",
+      "target": "math 数值计算 数值微分与积分 自动微分 计算图与反向传播",
       "value": 4,
       "visible": true,
       "expand": true
