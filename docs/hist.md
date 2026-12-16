@@ -216,6 +216,7 @@
 
 #### **Updated**
 
+- 2026-12-16 17:56&nbsp;&nbsp; [[Math RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/math/0161_RoadMap.md&base=https://junxnone.github.io/math/%23)](/0161_RoadMap)&nbsp;&nbsp; :bookmark:RoadMap
 - 2026-12-16 17:56&nbsp;&nbsp; [泛函分析初步](/0211_微积分_泛函分析初步)&nbsp;&nbsp; :bookmark:微积分 :bookmark:泛函分析初步
 - 2026-12-16 17:56&nbsp;&nbsp; [实分析初步](/0210_微积分_实分析初步)&nbsp;&nbsp; :bookmark:微积分 :bookmark:实分析初步
 - 2026-12-16 17:56&nbsp;&nbsp; [热方程与扩散](/0209_微积分_偏微分方程初步_热方程与扩散)&nbsp;&nbsp; :bookmark:微积分 :bookmark:偏微分方程初步 :bookmark:热方程与扩散
@@ -241,7 +242,6 @@
 - 2026-12-16 17:54&nbsp;&nbsp; [常见函数导数表](/0189_微积分_导数与微分_常见函数导数表)&nbsp;&nbsp; :bookmark:微积分 :bookmark:导数与微分 :bookmark:常见函数导数表
 - 2026-12-16 17:54&nbsp;&nbsp; [无穷小阶与大 O 记号](/0188_微积分_极限与连续_无穷小阶与大O记号)&nbsp;&nbsp; :bookmark:微积分 :bookmark:极限与连续 :bookmark:无穷小阶与大O记号
 - 2026-12-16 17:54&nbsp;&nbsp; [洛必达法则](/0187_微积分_中值定理与泰勒公式_洛必达法则)&nbsp;&nbsp; :bookmark:微积分 :bookmark:中值定理与泰勒公式 :bookmark:洛必达法则
-- 2026-12-16 17:49&nbsp;&nbsp; [[Math RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/math/0161_RoadMap.md&base=https://junxnone.github.io/math/%23)](/0161_RoadMap)&nbsp;&nbsp; :bookmark:RoadMap
 - 2026-12-16 17:48&nbsp;&nbsp; [常用数学符号](/0186_Math_常用数学符号)&nbsp;&nbsp; :bookmark:Math :bookmark:常用数学符号
 - 2026-12-16 17:48&nbsp;&nbsp; [求和符号与连乘符号](/0185_Math_求和符号与连乘符号)&nbsp;&nbsp; :bookmark:Math :bookmark:求和符号与连乘符号
 - 2026-12-16 17:48&nbsp;&nbsp; [不等式 AM-GM 柯西](/0184_Math_不等式AM_GM柯西)&nbsp;&nbsp; :bookmark:Math :bookmark:不等式AM :bookmark:GM柯西
