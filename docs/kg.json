@@ -1090,6 +1090,24 @@
       "childLinks": []
     },
     {
+      "id": "math 数理统计 VC维",
+      "group": 2,
+      "title": "VC 维",
+      "url": "https://junxnone.github.io/math/#/0309_数理统计_VC维",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 数理统计 评价指标",
+      "group": 2,
+      "title": "评价指标 Precision Recall AUC",
+      "url": "https://junxnone.github.io/math/#/0310_数理统计_评价指标",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "math 概率论 常见分布 高斯分布进阶",
       "group": 3,
       "title": "高斯分布进阶",
@@ -3349,6 +3367,20 @@
     {
       "source": "math 数理统计",
       "target": "math 数理统计 PAC学习",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 数理统计",
+      "target": "math 数理统计 VC维",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 数理统计",
+      "target": "math 数理统计 评价指标",
       "value": 2,
       "visible": true,
       "expand": true

@@ -4,6 +4,8 @@
 
 #### **Created**
 
+- 2026-12-16 18:32&nbsp;&nbsp; [评价指标 Precision Recall AUC](/0310_数理统计_评价指标)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:评价指标
+- 2026-12-16 18:32&nbsp;&nbsp; [VC 维](/0309_数理统计_VC维)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:VC维
 - 2026-12-16 18:32&nbsp;&nbsp; [PAC 学习](/0308_数理统计_PAC学习)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:PAC学习
 - 2026-12-16 18:32&nbsp;&nbsp; [过拟合与正则化](/0307_数理统计_过拟合与正则化)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:过拟合与正则化
 - 2026-12-16 18:32&nbsp;&nbsp; [交叉验证](/0306_数理统计_交叉验证)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:交叉验证
@@ -313,6 +315,8 @@
 
 #### **Updated**
 
+- 2026-12-16 18:32&nbsp;&nbsp; [评价指标 Precision Recall AUC](/0310_数理统计_评价指标)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:评价指标
+- 2026-12-16 18:32&nbsp;&nbsp; [VC 维](/0309_数理统计_VC维)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:VC维
 - 2026-12-16 18:32&nbsp;&nbsp; [PAC 学习](/0308_数理统计_PAC学习)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:PAC学习
 - 2026-12-16 18:32&nbsp;&nbsp; [过拟合与正则化](/0307_数理统计_过拟合与正则化)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:过拟合与正则化
 - 2026-12-16 18:32&nbsp;&nbsp; [交叉验证](/0306_数理统计_交叉验证)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:交叉验证
