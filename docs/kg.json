@@ -2638,6 +2638,105 @@
       "childLinks": []
     },
     {
+      "id": "math 优化理论 二阶方法与拟牛顿 牛顿法",
+      "group": 3,
+      "title": "牛顿法",
+      "url": "https://junxnone.github.io/math/#/0324_优化理论_二阶方法与拟牛顿_牛顿法",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 优化理论 二阶方法与拟牛顿 鲁棒核函数",
+      "group": 3,
+      "title": "鲁棒核函数 Huber Cauchy",
+      "url": "https://junxnone.github.io/math/#/0328_优化理论_二阶方法与拟牛顿_鲁棒核函数",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 优化理论 约束优化与对偶 KKT条件",
+      "group": 3,
+      "title": "KKT 条件",
+      "url": "https://junxnone.github.io/math/#/0329_优化理论_约束优化与对偶_KKT条件",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 优化理论 约束优化与对偶 投影梯度法",
+      "group": 3,
+      "title": "投影梯度法",
+      "url": "https://junxnone.github.io/math/#/0330_优化理论_约束优化与对偶_投影梯度法",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 优化理论 约束优化与对偶 罚函数与增广拉格朗日",
+      "group": 3,
+      "title": "罚函数与增广拉格朗日",
+      "url": "https://junxnone.github.io/math/#/0331_优化理论_约束优化与对偶_罚函数与增广拉格朗日",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 优化理论 线性规划 单纯形法",
+      "group": 3,
+      "title": "单纯形法",
+      "url": "https://junxnone.github.io/math/#/0332_优化理论_线性规划_单纯形法",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 优化理论 线性规划 整数规划",
+      "group": 3,
+      "title": "整数规划",
+      "url": "https://junxnone.github.io/math/#/0333_优化理论_线性规划_整数规划",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 优化理论 非凸优化 鞍点与逃逸",
+      "group": 3,
+      "title": "鞍点与逃逸",
+      "url": "https://junxnone.github.io/math/#/0335_优化理论_非凸优化_鞍点与逃逸",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 优化理论 非凸优化 损失曲面",
+      "group": 3,
+      "title": "损失曲面",
+      "url": "https://junxnone.github.io/math/#/0336_优化理论_非凸优化_损失曲面",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 优化理论 非凸优化 遗传算法与进化策略",
+      "group": 3,
+      "title": "遗传算法与进化策略",
+      "url": "https://junxnone.github.io/math/#/0337_优化理论_非凸优化_遗传算法与进化策略",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 优化理论 非凸优化 贝叶斯优化",
+      "group": 3,
+      "title": "贝叶斯优化",
+      "url": "https://junxnone.github.io/math/#/0338_优化理论_非凸优化_贝叶斯优化",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "math 线性代数 Matrix 矩阵分解 LU分解",
       "group": 4,
       "title": "LU分解",
@@ -2858,6 +2957,42 @@
       "group": 4,
       "title": "ELBO",
       "url": "https://junxnone.github.io/math/#/0301_数理统计_贝叶斯统计_变分推断_ELBO",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 优化理论 二阶方法与拟牛顿 BFGS与L BFGS",
+      "group": 4,
+      "title": "BFGS 与 L-BFGS",
+      "url": "https://junxnone.github.io/math/#/0325_优化理论_二阶方法与拟牛顿_BFGS与L_BFGS",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 优化理论 二阶方法与拟牛顿 Gauss Newton",
+      "group": 4,
+      "title": "Gauss-Newton",
+      "url": "https://junxnone.github.io/math/#/0326_优化理论_二阶方法与拟牛顿_Gauss_Newton",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 优化理论 二阶方法与拟牛顿 Levenberg Marquardt",
+      "group": 4,
+      "title": "Levenberg-Marquardt",
+      "url": "https://junxnone.github.io/math/#/0327_优化理论_二阶方法与拟牛顿_Levenberg_Marquardt",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 优化理论 线性规划 最优传输 Sinkhorn算法",
+      "group": 4,
+      "title": "Sinkhorn 算法",
+      "url": "https://junxnone.github.io/math/#/0334_优化理论_线性规划_最优传输_Sinkhorn算法",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -4679,8 +4814,43 @@
       "expand": true
     },
     {
+      "source": "math 优化理论 约束优化与对偶",
+      "target": "math 优化理论 约束优化与对偶 KKT条件",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 优化理论 约束优化与对偶",
+      "target": "math 优化理论 约束优化与对偶 投影梯度法",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 优化理论 约束优化与对偶",
+      "target": "math 优化理论 约束优化与对偶 罚函数与增广拉格朗日",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "math 优化理论 线性规划",
       "target": "math 优化理论 线性规划 最优传输",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 优化理论 线性规划",
+      "target": "math 优化理论 线性规划 单纯形法",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 优化理论 线性规划",
+      "target": "math 优化理论 线性规划 整数规划",
       "value": 3,
       "visible": true,
       "expand": true
@@ -4735,8 +4905,50 @@
       "expand": true
     },
     {
+      "source": "math 优化理论 二阶方法与拟牛顿",
+      "target": "math 优化理论 二阶方法与拟牛顿 牛顿法",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 优化理论 二阶方法与拟牛顿",
+      "target": "math 优化理论 二阶方法与拟牛顿 鲁棒核函数",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "math 优化理论 非凸优化",
       "target": "math 优化理论 非凸优化 模拟退火进阶",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 优化理论 非凸优化",
+      "target": "math 优化理论 非凸优化 鞍点与逃逸",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 优化理论 非凸优化",
+      "target": "math 优化理论 非凸优化 损失曲面",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 优化理论 非凸优化",
+      "target": "math 优化理论 非凸优化 遗传算法与进化策略",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 优化理论 非凸优化",
+      "target": "math 优化理论 非凸优化 贝叶斯优化",
       "value": 3,
       "visible": true,
       "expand": true
@@ -5087,6 +5299,13 @@
     {
       "source": "math 数理统计 贝叶斯统计 变分推断",
       "target": "math 数理统计 贝叶斯统计 变分推断 ELBO",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 优化理论 线性规划 最优传输",
+      "target": "math 优化理论 线性规划 最优传输 Sinkhorn算法",
       "value": 4,
       "visible": true,
       "expand": true

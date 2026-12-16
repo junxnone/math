@@ -4,6 +4,21 @@
 
 #### **Created**
 
+- 2026-12-16 18:45&nbsp;&nbsp; [贝叶斯优化](/0338_优化理论_非凸优化_贝叶斯优化)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:非凸优化 :bookmark:贝叶斯优化
+- 2026-12-16 18:45&nbsp;&nbsp; [遗传算法与进化策略](/0337_优化理论_非凸优化_遗传算法与进化策略)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:非凸优化 :bookmark:遗传算法与进化策略
+- 2026-12-16 18:45&nbsp;&nbsp; [损失曲面](/0336_优化理论_非凸优化_损失曲面)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:非凸优化 :bookmark:损失曲面
+- 2026-12-16 18:44&nbsp;&nbsp; [鞍点与逃逸](/0335_优化理论_非凸优化_鞍点与逃逸)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:非凸优化 :bookmark:鞍点与逃逸
+- 2026-12-16 18:44&nbsp;&nbsp; [Sinkhorn 算法](/0334_优化理论_线性规划_最优传输_Sinkhorn算法)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:线性规划 :bookmark:最优传输 :bookmark:Sinkhorn算法
+- 2026-12-16 18:44&nbsp;&nbsp; [整数规划](/0333_优化理论_线性规划_整数规划)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:线性规划 :bookmark:整数规划
+- 2026-12-16 18:44&nbsp;&nbsp; [单纯形法](/0332_优化理论_线性规划_单纯形法)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:线性规划 :bookmark:单纯形法
+- 2026-12-16 18:44&nbsp;&nbsp; [罚函数与增广拉格朗日](/0331_优化理论_约束优化与对偶_罚函数与增广拉格朗日)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:约束优化与对偶 :bookmark:罚函数与增广拉格朗日
+- 2026-12-16 18:44&nbsp;&nbsp; [投影梯度法](/0330_优化理论_约束优化与对偶_投影梯度法)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:约束优化与对偶 :bookmark:投影梯度法
+- 2026-12-16 18:44&nbsp;&nbsp; [KKT 条件](/0329_优化理论_约束优化与对偶_KKT条件)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:约束优化与对偶 :bookmark:KKT条件
+- 2026-12-16 18:44&nbsp;&nbsp; [鲁棒核函数 Huber Cauchy](/0328_优化理论_二阶方法与拟牛顿_鲁棒核函数)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:二阶方法与拟牛顿 :bookmark:鲁棒核函数
+- 2026-12-16 18:44&nbsp;&nbsp; [Levenberg-Marquardt](/0327_优化理论_二阶方法与拟牛顿_Levenberg_Marquardt)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:二阶方法与拟牛顿 :bookmark:Levenberg :bookmark:Marquardt
+- 2026-12-16 18:44&nbsp;&nbsp; [Gauss-Newton](/0326_优化理论_二阶方法与拟牛顿_Gauss_Newton)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:二阶方法与拟牛顿 :bookmark:Gauss :bookmark:Newton
+- 2026-12-16 18:44&nbsp;&nbsp; [BFGS 与 L-BFGS](/0325_优化理论_二阶方法与拟牛顿_BFGS与L_BFGS)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:二阶方法与拟牛顿 :bookmark:BFGS与L :bookmark:BFGS
+- 2026-12-16 18:44&nbsp;&nbsp; [牛顿法](/0324_优化理论_二阶方法与拟牛顿_牛顿法)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:二阶方法与拟牛顿 :bookmark:牛顿法
 - 2026-12-16 18:44&nbsp;&nbsp; [近端梯度法](/0323_优化理论_一阶方法与随机梯度_近端梯度法)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:一阶方法与随机梯度 :bookmark:近端梯度法
 - 2026-12-16 18:44&nbsp;&nbsp; [梯度裁剪](/0322_优化理论_一阶方法与随机梯度_梯度裁剪)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:一阶方法与随机梯度 :bookmark:梯度裁剪
 - 2026-12-16 18:44&nbsp;&nbsp; [学习率调度 warmup cosine](/0321_优化理论_一阶方法与随机梯度_学习率调度)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:一阶方法与随机梯度 :bookmark:学习率调度
@@ -328,6 +343,21 @@
 
 #### **Updated**
 
+- 2026-12-16 18:45&nbsp;&nbsp; [贝叶斯优化](/0338_优化理论_非凸优化_贝叶斯优化)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:非凸优化 :bookmark:贝叶斯优化
+- 2026-12-16 18:45&nbsp;&nbsp; [遗传算法与进化策略](/0337_优化理论_非凸优化_遗传算法与进化策略)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:非凸优化 :bookmark:遗传算法与进化策略
+- 2026-12-16 18:45&nbsp;&nbsp; [损失曲面](/0336_优化理论_非凸优化_损失曲面)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:非凸优化 :bookmark:损失曲面
+- 2026-12-16 18:44&nbsp;&nbsp; [鞍点与逃逸](/0335_优化理论_非凸优化_鞍点与逃逸)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:非凸优化 :bookmark:鞍点与逃逸
+- 2026-12-16 18:44&nbsp;&nbsp; [Sinkhorn 算法](/0334_优化理论_线性规划_最优传输_Sinkhorn算法)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:线性规划 :bookmark:最优传输 :bookmark:Sinkhorn算法
+- 2026-12-16 18:44&nbsp;&nbsp; [整数规划](/0333_优化理论_线性规划_整数规划)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:线性规划 :bookmark:整数规划
+- 2026-12-16 18:44&nbsp;&nbsp; [单纯形法](/0332_优化理论_线性规划_单纯形法)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:线性规划 :bookmark:单纯形法
+- 2026-12-16 18:44&nbsp;&nbsp; [罚函数与增广拉格朗日](/0331_优化理论_约束优化与对偶_罚函数与增广拉格朗日)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:约束优化与对偶 :bookmark:罚函数与增广拉格朗日
+- 2026-12-16 18:44&nbsp;&nbsp; [投影梯度法](/0330_优化理论_约束优化与对偶_投影梯度法)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:约束优化与对偶 :bookmark:投影梯度法
+- 2026-12-16 18:44&nbsp;&nbsp; [KKT 条件](/0329_优化理论_约束优化与对偶_KKT条件)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:约束优化与对偶 :bookmark:KKT条件
+- 2026-12-16 18:44&nbsp;&nbsp; [鲁棒核函数 Huber Cauchy](/0328_优化理论_二阶方法与拟牛顿_鲁棒核函数)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:二阶方法与拟牛顿 :bookmark:鲁棒核函数
+- 2026-12-16 18:44&nbsp;&nbsp; [Levenberg-Marquardt](/0327_优化理论_二阶方法与拟牛顿_Levenberg_Marquardt)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:二阶方法与拟牛顿 :bookmark:Levenberg :bookmark:Marquardt
+- 2026-12-16 18:44&nbsp;&nbsp; [Gauss-Newton](/0326_优化理论_二阶方法与拟牛顿_Gauss_Newton)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:二阶方法与拟牛顿 :bookmark:Gauss :bookmark:Newton
+- 2026-12-16 18:44&nbsp;&nbsp; [BFGS 与 L-BFGS](/0325_优化理论_二阶方法与拟牛顿_BFGS与L_BFGS)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:二阶方法与拟牛顿 :bookmark:BFGS与L :bookmark:BFGS
+- 2026-12-16 18:44&nbsp;&nbsp; [牛顿法](/0324_优化理论_二阶方法与拟牛顿_牛顿法)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:二阶方法与拟牛顿 :bookmark:牛顿法
 - 2026-12-16 18:44&nbsp;&nbsp; [近端梯度法](/0323_优化理论_一阶方法与随机梯度_近端梯度法)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:一阶方法与随机梯度 :bookmark:近端梯度法
 - 2026-12-16 18:44&nbsp;&nbsp; [梯度裁剪](/0322_优化理论_一阶方法与随机梯度_梯度裁剪)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:一阶方法与随机梯度 :bookmark:梯度裁剪
 - 2026-12-16 18:44&nbsp;&nbsp; [学习率调度 warmup cosine](/0321_优化理论_一阶方法与随机梯度_学习率调度)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:一阶方法与随机梯度 :bookmark:学习率调度
