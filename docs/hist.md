@@ -4,6 +4,9 @@
 
 #### **Created**
 
+- 2026-12-16 19:12&nbsp;&nbsp; [局部敏感哈希 LSH](/0392_离散数学_随机算法与哈希_局部敏感哈希LSH)&nbsp;&nbsp; :bookmark:离散数学 :bookmark:随机算法与哈希 :bookmark:局部敏感哈希LSH
+- 2026-12-16 19:12&nbsp;&nbsp; [均摊分析](/0391_离散数学_均摊分析)&nbsp;&nbsp; :bookmark:离散数学 :bookmark:均摊分析
+- 2026-12-16 19:12&nbsp;&nbsp; [主定理](/0390_离散数学_递推与生成函数_主定理)&nbsp;&nbsp; :bookmark:离散数学 :bookmark:递推与生成函数 :bookmark:主定理
 - 2026-12-16 19:12&nbsp;&nbsp; [复杂度分析与大 O](/0389_离散数学_复杂度分析与大O)&nbsp;&nbsp; :bookmark:离散数学 :bookmark:复杂度分析与大O
 - 2026-12-16 19:12&nbsp;&nbsp; [有限域](/0388_离散数学_代数结构_有限域)&nbsp;&nbsp; :bookmark:离散数学 :bookmark:代数结构 :bookmark:有限域
 - 2026-12-16 19:12&nbsp;&nbsp; [群 环 域](/0387_离散数学_代数结构_群环域)&nbsp;&nbsp; :bookmark:离散数学 :bookmark:代数结构 :bookmark:群环域
@@ -393,6 +396,10 @@
 
 #### **Updated**
 
+- 2026-12-16 19:12&nbsp;&nbsp; [[Math RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/math/0161_RoadMap.md&base=https://junxnone.github.io/math/%23)](/0161_RoadMap)&nbsp;&nbsp; :bookmark:RoadMap
+- 2026-12-16 19:12&nbsp;&nbsp; [局部敏感哈希 LSH](/0392_离散数学_随机算法与哈希_局部敏感哈希LSH)&nbsp;&nbsp; :bookmark:离散数学 :bookmark:随机算法与哈希 :bookmark:局部敏感哈希LSH
+- 2026-12-16 19:12&nbsp;&nbsp; [均摊分析](/0391_离散数学_均摊分析)&nbsp;&nbsp; :bookmark:离散数学 :bookmark:均摊分析
+- 2026-12-16 19:12&nbsp;&nbsp; [主定理](/0390_离散数学_递推与生成函数_主定理)&nbsp;&nbsp; :bookmark:离散数学 :bookmark:递推与生成函数 :bookmark:主定理
 - 2026-12-16 19:12&nbsp;&nbsp; [复杂度分析与大 O](/0389_离散数学_复杂度分析与大O)&nbsp;&nbsp; :bookmark:离散数学 :bookmark:复杂度分析与大O
 - 2026-12-16 19:12&nbsp;&nbsp; [有限域](/0388_离散数学_代数结构_有限域)&nbsp;&nbsp; :bookmark:离散数学 :bookmark:代数结构 :bookmark:有限域
 - 2026-12-16 19:12&nbsp;&nbsp; [群 环 域](/0387_离散数学_代数结构_群环域)&nbsp;&nbsp; :bookmark:离散数学 :bookmark:代数结构 :bookmark:群环域
@@ -401,7 +408,6 @@
 - 2026-12-16 19:12&nbsp;&nbsp; [容斥原理](/0384_离散数学_组合计数_容斥原理)&nbsp;&nbsp; :bookmark:离散数学 :bookmark:组合计数 :bookmark:容斥原理
 - 2026-12-16 19:12&nbsp;&nbsp; [鸽巢原理](/0383_离散数学_组合计数_鸽巢原理)&nbsp;&nbsp; :bookmark:离散数学 :bookmark:组合计数 :bookmark:鸽巢原理
 - 2026-12-16 19:12&nbsp;&nbsp; [布尔代数](/0382_离散数学_命题逻辑_布尔代数)&nbsp;&nbsp; :bookmark:离散数学 :bookmark:命题逻辑 :bookmark:布尔代数
-- 2026-12-16 19:05&nbsp;&nbsp; [[Math RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/math/0161_RoadMap.md&base=https://junxnone.github.io/math/%23)](/0161_RoadMap)&nbsp;&nbsp; :bookmark:RoadMap
 - 2026-12-16 19:04&nbsp;&nbsp; [浮点结果的确定性](/0381_数值计算_浮点结果的确定性)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:浮点结果的确定性
 - 2026-12-16 19:04&nbsp;&nbsp; [并行归约](/0380_数值计算_并行归约)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:并行归约
 - 2026-12-16 19:04&nbsp;&nbsp; [稀疏矩阵存储 CSR CSC](/0379_数值计算_稀疏矩阵存储CSR与CSC)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:稀疏矩阵存储CSR与CSC
