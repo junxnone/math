@@ -280,6 +280,7 @@
 
 #### **Updated**
 
+- 2026-12-16 18:18&nbsp;&nbsp; [[Math RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/math/0161_RoadMap.md&base=https://junxnone.github.io/math/%23)](/0161_RoadMap)&nbsp;&nbsp; :bookmark:RoadMap
 - 2026-12-16 18:18&nbsp;&nbsp; [重参数化技巧](/0275_概率论_重参数化技巧)&nbsp;&nbsp; :bookmark:概率论 :bookmark:重参数化技巧
 - 2026-12-16 18:18&nbsp;&nbsp; [概率图模型](/0274_概率论_概率图模型)&nbsp;&nbsp; :bookmark:概率论 :bookmark:概率图模型
 - 2026-12-16 18:18&nbsp;&nbsp; [高维概率与维数灾难](/0273_概率论_高维概率与维数灾难)&nbsp;&nbsp; :bookmark:概率论 :bookmark:高维概率与维数灾难
@@ -299,7 +300,6 @@
 - 2026-12-16 18:17&nbsp;&nbsp; [边缘分布与条件分布](/0259_概率论_多维随机变量与协方差_边缘分布与条件分布)&nbsp;&nbsp; :bookmark:概率论 :bookmark:多维随机变量与协方差 :bookmark:边缘分布与条件分布
 - 2026-12-16 18:17&nbsp;&nbsp; [独立与条件独立](/0258_概率论_条件概率与贝叶斯_独立与条件独立)&nbsp;&nbsp; :bookmark:概率论 :bookmark:条件概率与贝叶斯 :bookmark:独立与条件独立
 - 2026-12-16 18:17&nbsp;&nbsp; [全概率公式](/0257_概率论_条件概率与贝叶斯_全概率公式)&nbsp;&nbsp; :bookmark:概率论 :bookmark:条件概率与贝叶斯 :bookmark:全概率公式
-- 2026-12-16 18:12&nbsp;&nbsp; [[Math RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/math/0161_RoadMap.md&base=https://junxnone.github.io/math/%23)](/0161_RoadMap)&nbsp;&nbsp; :bookmark:RoadMap
 - 2026-12-16 18:11&nbsp;&nbsp; [低秩加对角结构](/0256_线性代数_Matrix_低秩加对角结构)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:低秩加对角结构
 - 2026-12-16 18:11&nbsp;&nbsp; [Toeplitz 与循环矩阵](/0255_线性代数_Matrix_Toeplitz与循环矩阵)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:Toeplitz与循环矩阵
 - 2026-12-16 18:11&nbsp;&nbsp; [稀疏矩阵](/0254_线性代数_Matrix_稀疏矩阵)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:稀疏矩阵
