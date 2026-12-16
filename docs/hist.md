@@ -4,6 +4,18 @@
 
 #### **Created**
 
+- 2026-12-16 18:32&nbsp;&nbsp; [PAC 学习](/0308_数理统计_PAC学习)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:PAC学习
+- 2026-12-16 18:32&nbsp;&nbsp; [过拟合与正则化](/0307_数理统计_过拟合与正则化)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:过拟合与正则化
+- 2026-12-16 18:32&nbsp;&nbsp; [交叉验证](/0306_数理统计_交叉验证)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:交叉验证
+- 2026-12-16 18:32&nbsp;&nbsp; [偏差-方差分解](/0305_数理统计_偏差_方差分解)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:偏差 :bookmark:方差分解
+- 2026-12-16 18:32&nbsp;&nbsp; [秩检验](/0304_数理统计_重采样与非参数方法_秩检验)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:重采样与非参数方法 :bookmark:秩检验
+- 2026-12-16 18:32&nbsp;&nbsp; [核密度估计](/0303_数理统计_重采样与非参数方法_核密度估计)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:重采样与非参数方法 :bookmark:核密度估计
+- 2026-12-16 18:32&nbsp;&nbsp; [Bootstrap 置信区间](/0302_数理统计_重采样与非参数方法_Bootstrap置信区间)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:重采样与非参数方法 :bookmark:Bootstrap置信区间
+- 2026-12-16 18:32&nbsp;&nbsp; [ELBO](/0301_数理统计_贝叶斯统计_变分推断_ELBO)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:贝叶斯统计 :bookmark:变分推断 :bookmark:ELBO
+- 2026-12-16 18:32&nbsp;&nbsp; [Gibbs 采样](/0300_数理统计_贝叶斯统计_MCMC采样_Gibbs采样)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:贝叶斯统计 :bookmark:MCMC采样 :bookmark:Gibbs采样
+- 2026-12-16 18:32&nbsp;&nbsp; [重要性采样](/0299_数理统计_贝叶斯统计_MCMC采样_重要性采样)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:贝叶斯统计 :bookmark:MCMC采样 :bookmark:重要性采样
+- 2026-12-16 18:32&nbsp;&nbsp; [广义线性模型](/0298_数理统计_回归分析_广义线性模型)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:回归分析 :bookmark:广义线性模型
+- 2026-12-16 18:32&nbsp;&nbsp; [逻辑回归](/0297_数理统计_回归分析_逻辑回归)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:回归分析 :bookmark:逻辑回归
 - 2026-12-16 18:32&nbsp;&nbsp; [岭回归与 Lasso](/0296_数理统计_回归分析_岭回归与Lasso)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:回归分析 :bookmark:岭回归与Lasso
 - 2026-12-16 18:32&nbsp;&nbsp; [效应量与统计功效](/0295_数理统计_假设检验_效应量与统计功效)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:假设检验 :bookmark:效应量与统计功效
 - 2026-12-16 18:32&nbsp;&nbsp; [多重检验校正](/0294_数理统计_假设检验_多重检验校正)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:假设检验 :bookmark:多重检验校正
@@ -301,6 +313,18 @@
 
 #### **Updated**
 
+- 2026-12-16 18:32&nbsp;&nbsp; [PAC 学习](/0308_数理统计_PAC学习)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:PAC学习
+- 2026-12-16 18:32&nbsp;&nbsp; [过拟合与正则化](/0307_数理统计_过拟合与正则化)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:过拟合与正则化
+- 2026-12-16 18:32&nbsp;&nbsp; [交叉验证](/0306_数理统计_交叉验证)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:交叉验证
+- 2026-12-16 18:32&nbsp;&nbsp; [偏差-方差分解](/0305_数理统计_偏差_方差分解)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:偏差 :bookmark:方差分解
+- 2026-12-16 18:32&nbsp;&nbsp; [秩检验](/0304_数理统计_重采样与非参数方法_秩检验)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:重采样与非参数方法 :bookmark:秩检验
+- 2026-12-16 18:32&nbsp;&nbsp; [核密度估计](/0303_数理统计_重采样与非参数方法_核密度估计)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:重采样与非参数方法 :bookmark:核密度估计
+- 2026-12-16 18:32&nbsp;&nbsp; [Bootstrap 置信区间](/0302_数理统计_重采样与非参数方法_Bootstrap置信区间)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:重采样与非参数方法 :bookmark:Bootstrap置信区间
+- 2026-12-16 18:32&nbsp;&nbsp; [ELBO](/0301_数理统计_贝叶斯统计_变分推断_ELBO)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:贝叶斯统计 :bookmark:变分推断 :bookmark:ELBO
+- 2026-12-16 18:32&nbsp;&nbsp; [Gibbs 采样](/0300_数理统计_贝叶斯统计_MCMC采样_Gibbs采样)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:贝叶斯统计 :bookmark:MCMC采样 :bookmark:Gibbs采样
+- 2026-12-16 18:32&nbsp;&nbsp; [重要性采样](/0299_数理统计_贝叶斯统计_MCMC采样_重要性采样)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:贝叶斯统计 :bookmark:MCMC采样 :bookmark:重要性采样
+- 2026-12-16 18:32&nbsp;&nbsp; [广义线性模型](/0298_数理统计_回归分析_广义线性模型)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:回归分析 :bookmark:广义线性模型
+- 2026-12-16 18:32&nbsp;&nbsp; [逻辑回归](/0297_数理统计_回归分析_逻辑回归)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:回归分析 :bookmark:逻辑回归
 - 2026-12-16 18:32&nbsp;&nbsp; [岭回归与 Lasso](/0296_数理统计_回归分析_岭回归与Lasso)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:回归分析 :bookmark:岭回归与Lasso
 - 2026-12-16 18:32&nbsp;&nbsp; [效应量与统计功效](/0295_数理统计_假设检验_效应量与统计功效)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:假设检验 :bookmark:效应量与统计功效
 - 2026-12-16 18:32&nbsp;&nbsp; [多重检验校正](/0294_数理统计_假设检验_多重检验校正)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:假设检验 :bookmark:多重检验校正

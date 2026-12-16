@@ -1063,6 +1063,33 @@
       "childLinks": []
     },
     {
+      "id": "math 数理统计 交叉验证",
+      "group": 2,
+      "title": "交叉验证",
+      "url": "https://junxnone.github.io/math/#/0306_数理统计_交叉验证",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 数理统计 过拟合与正则化",
+      "group": 2,
+      "title": "过拟合与正则化",
+      "url": "https://junxnone.github.io/math/#/0307_数理统计_过拟合与正则化",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 数理统计 PAC学习",
+      "group": 2,
+      "title": "PAC 学习",
+      "url": "https://junxnone.github.io/math/#/0308_数理统计_PAC学习",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "math 概率论 常见分布 高斯分布进阶",
       "group": 3,
       "title": "高斯分布进阶",
@@ -2422,6 +2449,60 @@
       "childLinks": []
     },
     {
+      "id": "math 数理统计 回归分析 逻辑回归",
+      "group": 3,
+      "title": "逻辑回归",
+      "url": "https://junxnone.github.io/math/#/0297_数理统计_回归分析_逻辑回归",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 数理统计 回归分析 广义线性模型",
+      "group": 3,
+      "title": "广义线性模型",
+      "url": "https://junxnone.github.io/math/#/0298_数理统计_回归分析_广义线性模型",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 数理统计 重采样与非参数方法 Bootstrap置信区间",
+      "group": 3,
+      "title": "Bootstrap 置信区间",
+      "url": "https://junxnone.github.io/math/#/0302_数理统计_重采样与非参数方法_Bootstrap置信区间",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 数理统计 重采样与非参数方法 核密度估计",
+      "group": 3,
+      "title": "核密度估计",
+      "url": "https://junxnone.github.io/math/#/0303_数理统计_重采样与非参数方法_核密度估计",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 数理统计 重采样与非参数方法 秩检验",
+      "group": 3,
+      "title": "秩检验",
+      "url": "https://junxnone.github.io/math/#/0304_数理统计_重采样与非参数方法_秩检验",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 数理统计 偏差 方差分解",
+      "group": 3,
+      "title": "偏差-方差分解",
+      "url": "https://junxnone.github.io/math/#/0305_数理统计_偏差_方差分解",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "math 线性代数 Matrix 矩阵分解 LU分解",
       "group": 4,
       "title": "LU分解",
@@ -2615,6 +2696,33 @@
       "group": 4,
       "title": "Fisher 信息与 Cramer-Rao 界",
       "url": "https://junxnone.github.io/math/#/0290_数理统计_点估计_Fisher信息与Cramer_Rao界",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 数理统计 贝叶斯统计 MCMC采样 重要性采样",
+      "group": 4,
+      "title": "重要性采样",
+      "url": "https://junxnone.github.io/math/#/0299_数理统计_贝叶斯统计_MCMC采样_重要性采样",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 数理统计 贝叶斯统计 MCMC采样 Gibbs采样",
+      "group": 4,
+      "title": "Gibbs 采样",
+      "url": "https://junxnone.github.io/math/#/0300_数理统计_贝叶斯统计_MCMC采样_Gibbs采样",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 数理统计 贝叶斯统计 变分推断 ELBO",
+      "group": 4,
+      "title": "ELBO",
+      "url": "https://junxnone.github.io/math/#/0301_数理统计_贝叶斯统计_变分推断_ELBO",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -3220,6 +3328,27 @@
     {
       "source": "math 数理统计",
       "target": "math 数理统计 相关性分析",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 数理统计",
+      "target": "math 数理统计 交叉验证",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 数理统计",
+      "target": "math 数理统计 过拟合与正则化",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 数理统计",
+      "target": "math 数理统计 PAC学习",
       "value": 2,
       "visible": true,
       "expand": true
@@ -4296,6 +4425,20 @@
       "expand": true
     },
     {
+      "source": "math 数理统计 回归分析",
+      "target": "math 数理统计 回归分析 逻辑回归",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 数理统计 回归分析",
+      "target": "math 数理统计 回归分析 广义线性模型",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "math 数理统计 贝叶斯统计",
       "target": "math 数理统计 贝叶斯统计 MCMC采样",
       "value": 3,
@@ -4305,6 +4448,27 @@
     {
       "source": "math 数理统计 贝叶斯统计",
       "target": "math 数理统计 贝叶斯统计 变分推断",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 数理统计 重采样与非参数方法",
+      "target": "math 数理统计 重采样与非参数方法 Bootstrap置信区间",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 数理统计 重采样与非参数方法",
+      "target": "math 数理统计 重采样与非参数方法 核密度估计",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 数理统计 重采样与非参数方法",
+      "target": "math 数理统计 重采样与非参数方法 秩检验",
       "value": 3,
       "visible": true,
       "expand": true
@@ -4662,6 +4826,27 @@
     {
       "source": "math 概率论 随机过程初步 马尔可夫决策过程",
       "target": "math 概率论 随机过程初步 马尔可夫决策过程 Bellman方程",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 数理统计 贝叶斯统计 MCMC采样",
+      "target": "math 数理统计 贝叶斯统计 MCMC采样 重要性采样",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 数理统计 贝叶斯统计 MCMC采样",
+      "target": "math 数理统计 贝叶斯统计 MCMC采样 Gibbs采样",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 数理统计 贝叶斯统计 变分推断",
+      "target": "math 数理统计 贝叶斯统计 变分推断 ELBO",
       "value": 4,
       "visible": true,
       "expand": true
