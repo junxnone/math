@@ -4,13 +4,16 @@
 
 #### **Created**
 
+- 2026-12-16 18:03&nbsp;&nbsp; [Jordan 标准形](/0233_线性代数_特征值与特征向量_Jordan标准形)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:特征值与特征向量 :bookmark:Jordan标准形
 - 2026-12-16 18:03&nbsp;&nbsp; [幂迭代](/0232_线性代数_特征值与特征向量_幂迭代)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:特征值与特征向量 :bookmark:幂迭代
 - 2026-12-16 18:03&nbsp;&nbsp; [瑞利商](/0231_线性代数_特征值与特征向量_瑞利商)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:特征值与特征向量 :bookmark:瑞利商
+- 2026-12-16 18:03&nbsp;&nbsp; [谱定理](/0230_线性代数_特征值与特征向量_谱定理)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:特征值与特征向量 :bookmark:谱定理
 - 2026-12-16 18:03&nbsp;&nbsp; [对角化](/0229_线性代数_特征值与特征向量_对角化)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:特征值与特征向量 :bookmark:对角化
 - 2026-12-16 18:03&nbsp;&nbsp; [仿射变换](/0228_线性代数_线性变换_仿射变换)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:线性变换 :bookmark:仿射变换
 - 2026-12-16 18:03&nbsp;&nbsp; [旋转 缩放 剪切 反射](/0227_线性代数_线性变换_旋转缩放剪切反射)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:线性变换 :bookmark:旋转缩放剪切反射
 - 2026-12-16 18:03&nbsp;&nbsp; [基变换与相似矩阵](/0226_线性代数_线性变换_基变换与相似矩阵)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:线性变换 :bookmark:基变换与相似矩阵
 - 2026-12-16 18:03&nbsp;&nbsp; [秩-零化度定理](/0225_线性代数_Matrix_秩_秩_零化度定理)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:秩 :bookmark:秩 :bookmark:零化度定理
+- 2026-12-16 18:03&nbsp;&nbsp; [克莱姆法则](/0224_线性代数_线性方程组_克莱姆法则)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:线性方程组 :bookmark:克莱姆法则
 - 2026-12-16 18:03&nbsp;&nbsp; [高斯消元](/0223_线性代数_线性方程组_高斯消元)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:线性方程组 :bookmark:高斯消元
 - 2026-12-16 18:03&nbsp;&nbsp; [爱因斯坦求和约定](/0222_线性代数_Matrix_爱因斯坦求和约定)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:爱因斯坦求和约定
 - 2026-12-16 18:03&nbsp;&nbsp; [特殊矩阵](/0221_线性代数_Matrix_特殊矩阵)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:特殊矩阵
@@ -235,13 +238,16 @@
 
 #### **Updated**
 
+- 2026-12-16 18:03&nbsp;&nbsp; [Jordan 标准形](/0233_线性代数_特征值与特征向量_Jordan标准形)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:特征值与特征向量 :bookmark:Jordan标准形
 - 2026-12-16 18:03&nbsp;&nbsp; [幂迭代](/0232_线性代数_特征值与特征向量_幂迭代)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:特征值与特征向量 :bookmark:幂迭代
 - 2026-12-16 18:03&nbsp;&nbsp; [瑞利商](/0231_线性代数_特征值与特征向量_瑞利商)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:特征值与特征向量 :bookmark:瑞利商
+- 2026-12-16 18:03&nbsp;&nbsp; [谱定理](/0230_线性代数_特征值与特征向量_谱定理)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:特征值与特征向量 :bookmark:谱定理
 - 2026-12-16 18:03&nbsp;&nbsp; [对角化](/0229_线性代数_特征值与特征向量_对角化)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:特征值与特征向量 :bookmark:对角化
 - 2026-12-16 18:03&nbsp;&nbsp; [仿射变换](/0228_线性代数_线性变换_仿射变换)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:线性变换 :bookmark:仿射变换
 - 2026-12-16 18:03&nbsp;&nbsp; [旋转 缩放 剪切 反射](/0227_线性代数_线性变换_旋转缩放剪切反射)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:线性变换 :bookmark:旋转缩放剪切反射
 - 2026-12-16 18:03&nbsp;&nbsp; [基变换与相似矩阵](/0226_线性代数_线性变换_基变换与相似矩阵)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:线性变换 :bookmark:基变换与相似矩阵
 - 2026-12-16 18:03&nbsp;&nbsp; [秩-零化度定理](/0225_线性代数_Matrix_秩_秩_零化度定理)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:秩 :bookmark:秩 :bookmark:零化度定理
+- 2026-12-16 18:03&nbsp;&nbsp; [克莱姆法则](/0224_线性代数_线性方程组_克莱姆法则)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:线性方程组 :bookmark:克莱姆法则
 - 2026-12-16 18:03&nbsp;&nbsp; [高斯消元](/0223_线性代数_线性方程组_高斯消元)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:线性方程组 :bookmark:高斯消元
 - 2026-12-16 18:03&nbsp;&nbsp; [爱因斯坦求和约定](/0222_线性代数_Matrix_爱因斯坦求和约定)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:爱因斯坦求和约定
 - 2026-12-16 18:03&nbsp;&nbsp; [特殊矩阵](/0221_线性代数_Matrix_特殊矩阵)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:特殊矩阵

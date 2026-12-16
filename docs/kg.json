@@ -1954,6 +1954,15 @@
       "childLinks": []
     },
     {
+      "id": "math 线性代数 线性方程组 克莱姆法则",
+      "group": 3,
+      "title": "克莱姆法则",
+      "url": "https://junxnone.github.io/math/#/0224_线性代数_线性方程组_克莱姆法则",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "math 线性代数 线性变换 基变换与相似矩阵",
       "group": 3,
       "title": "基变换与相似矩阵",
@@ -1990,6 +1999,15 @@
       "childLinks": []
     },
     {
+      "id": "math 线性代数 特征值与特征向量 谱定理",
+      "group": 3,
+      "title": "谱定理",
+      "url": "https://junxnone.github.io/math/#/0230_线性代数_特征值与特征向量_谱定理",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "math 线性代数 特征值与特征向量 瑞利商",
       "group": 3,
       "title": "瑞利商",
@@ -2003,6 +2021,15 @@
       "group": 3,
       "title": "幂迭代",
       "url": "https://junxnone.github.io/math/#/0232_线性代数_特征值与特征向量_幂迭代",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 线性代数 特征值与特征向量 Jordan标准形",
+      "group": 3,
+      "title": "Jordan 标准形",
+      "url": "https://junxnone.github.io/math/#/0233_线性代数_特征值与特征向量_Jordan标准形",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -3058,8 +3085,22 @@
       "expand": true
     },
     {
+      "source": "math 线性代数 线性方程组",
+      "target": "math 线性代数 线性方程组 克莱姆法则",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "math 线性代数 特征值与特征向量",
       "target": "math 线性代数 特征值与特征向量 对角化",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 线性代数 特征值与特征向量",
+      "target": "math 线性代数 特征值与特征向量 谱定理",
       "value": 3,
       "visible": true,
       "expand": true
@@ -3074,6 +3115,13 @@
     {
       "source": "math 线性代数 特征值与特征向量",
       "target": "math 线性代数 特征值与特征向量 幂迭代",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 线性代数 特征值与特征向量",
+      "target": "math 线性代数 特征值与特征向量 Jordan标准形",
       "value": 3,
       "visible": true,
       "expand": true
