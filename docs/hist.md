@@ -289,6 +289,7 @@
 
 #### **Updated**
 
+- 2026-12-16 18:23&nbsp;&nbsp; [[Math RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/math/0161_RoadMap.md&base=https://junxnone.github.io/math/%23)](/0161_RoadMap)&nbsp;&nbsp; :bookmark:RoadMap
 - 2026-12-16 18:23&nbsp;&nbsp; [功率谱密度](/0284_概率论_随机过程初步_功率谱密度)&nbsp;&nbsp; :bookmark:概率论 :bookmark:随机过程初步 :bookmark:功率谱密度
 - 2026-12-16 18:23&nbsp;&nbsp; [AR MA ARIMA](/0283_概率论_随机过程初步_AR_MA_ARIMA)&nbsp;&nbsp; :bookmark:概率论 :bookmark:随机过程初步 :bookmark:AR :bookmark:MA :bookmark:ARIMA
 - 2026-12-16 18:23&nbsp;&nbsp; [平稳性与自相关](/0282_概率论_随机过程初步_平稳性与自相关)&nbsp;&nbsp; :bookmark:概率论 :bookmark:随机过程初步 :bookmark:平稳性与自相关
@@ -299,7 +300,6 @@
 - 2026-12-16 18:22&nbsp;&nbsp; [遍历性](/0277_概率论_随机过程初步_马尔可夫过程进阶_遍历性)&nbsp;&nbsp; :bookmark:概率论 :bookmark:随机过程初步 :bookmark:马尔可夫过程进阶 :bookmark:遍历性
 - 2026-12-16 18:22&nbsp;&nbsp; [平稳分布](/0276_概率论_随机过程初步_马尔可夫过程进阶_平稳分布)&nbsp;&nbsp; :bookmark:概率论 :bookmark:随机过程初步 :bookmark:马尔可夫过程进阶 :bookmark:平稳分布
 - 2026-12-16 18:19&nbsp;&nbsp; [全概率公式](/0257_概率论_条件概率与贝叶斯_全概率公式)&nbsp;&nbsp; :bookmark:概率论 :bookmark:条件概率与贝叶斯 :bookmark:全概率公式
-- 2026-12-16 18:18&nbsp;&nbsp; [[Math RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/math/0161_RoadMap.md&base=https://junxnone.github.io/math/%23)](/0161_RoadMap)&nbsp;&nbsp; :bookmark:RoadMap
 - 2026-12-16 18:18&nbsp;&nbsp; [重参数化技巧](/0275_概率论_重参数化技巧)&nbsp;&nbsp; :bookmark:概率论 :bookmark:重参数化技巧
 - 2026-12-16 18:18&nbsp;&nbsp; [概率图模型](/0274_概率论_概率图模型)&nbsp;&nbsp; :bookmark:概率论 :bookmark:概率图模型
 - 2026-12-16 18:18&nbsp;&nbsp; [高维概率与维数灾难](/0273_概率论_高维概率与维数灾难)&nbsp;&nbsp; :bookmark:概率论 :bookmark:高维概率与维数灾难
