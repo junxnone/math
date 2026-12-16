@@ -1036,6 +1036,33 @@
       "childLinks": []
     },
     {
+      "id": "math 概率论 高维概率与维数灾难",
+      "group": 2,
+      "title": "高维概率与维数灾难",
+      "url": "https://junxnone.github.io/math/#/0273_概率论_高维概率与维数灾难",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 概率论 概率图模型",
+      "group": 2,
+      "title": "概率图模型",
+      "url": "https://junxnone.github.io/math/#/0274_概率论_概率图模型",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 概率论 重参数化技巧",
+      "group": 2,
+      "title": "重参数化技巧",
+      "url": "https://junxnone.github.io/math/#/0275_概率论_重参数化技巧",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "math 概率论 常见分布 高斯分布进阶",
       "group": 3,
       "title": "高斯分布进阶",
@@ -2143,6 +2170,141 @@
       "childLinks": []
     },
     {
+      "id": "math 概率论 条件概率与贝叶斯 全概率公式",
+      "group": 3,
+      "title": "全概率公式",
+      "url": "https://junxnone.github.io/math/#/0257_概率论_条件概率与贝叶斯_全概率公式",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 概率论 条件概率与贝叶斯 独立与条件独立",
+      "group": 3,
+      "title": "独立与条件独立",
+      "url": "https://junxnone.github.io/math/#/0258_概率论_条件概率与贝叶斯_独立与条件独立",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 概率论 多维随机变量与协方差 边缘分布与条件分布",
+      "group": 3,
+      "title": "边缘分布与条件分布",
+      "url": "https://junxnone.github.io/math/#/0259_概率论_多维随机变量与协方差_边缘分布与条件分布",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 概率论 随机变量与分布 随机变量的变换",
+      "group": 3,
+      "title": "随机变量的变换",
+      "url": "https://junxnone.github.io/math/#/0260_概率论_随机变量与分布_随机变量的变换",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 概率论 常见分布 伯努利与二项分布",
+      "group": 3,
+      "title": "伯努利与二项分布",
+      "url": "https://junxnone.github.io/math/#/0261_概率论_常见分布_伯努利与二项分布",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 概率论 常见分布 类别分布与多项分布",
+      "group": 3,
+      "title": "类别分布与多项分布",
+      "url": "https://junxnone.github.io/math/#/0262_概率论_常见分布_类别分布与多项分布",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 概率论 常见分布 泊松分布",
+      "group": 3,
+      "title": "泊松分布",
+      "url": "https://junxnone.github.io/math/#/0263_概率论_常见分布_泊松分布",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 概率论 常见分布 均匀分布与指数分布",
+      "group": 3,
+      "title": "均匀分布与指数分布",
+      "url": "https://junxnone.github.io/math/#/0264_概率论_常见分布_均匀分布与指数分布",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 概率论 常见分布 Beta与Dirichlet分布",
+      "group": 3,
+      "title": "Beta 与 Dirichlet 分布",
+      "url": "https://junxnone.github.io/math/#/0265_概率论_常见分布_Beta与Dirichlet分布",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 概率论 常见分布 共轭先验",
+      "group": 3,
+      "title": "共轭先验",
+      "url": "https://junxnone.github.io/math/#/0266_概率论_常见分布_共轭先验",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 概率论 常见分布 混合高斯模型",
+      "group": 3,
+      "title": "混合高斯模型",
+      "url": "https://junxnone.github.io/math/#/0267_概率论_常见分布_混合高斯模型",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 概率论 期望方差与矩 条件期望",
+      "group": 3,
+      "title": "条件期望",
+      "url": "https://junxnone.github.io/math/#/0268_概率论_期望方差与矩_条件期望",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 概率论 期望方差与矩 矩母函数与特征函数",
+      "group": 3,
+      "title": "矩母函数与特征函数",
+      "url": "https://junxnone.github.io/math/#/0269_概率论_期望方差与矩_矩母函数与特征函数",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 概率论 期望方差与矩 Jensen不等式",
+      "group": 3,
+      "title": "Jensen 不等式",
+      "url": "https://junxnone.github.io/math/#/0270_概率论_期望方差与矩_Jensen不等式",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 概率论 大数定律与中心极限定理 收敛的几种方式",
+      "group": 3,
+      "title": "收敛的几种方式",
+      "url": "https://junxnone.github.io/math/#/0272_概率论_大数定律与中心极限定理_收敛的几种方式",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "math 线性代数 Matrix 矩阵分解 LU分解",
       "group": 4,
       "title": "LU分解",
@@ -2273,6 +2435,15 @@
       "group": 4,
       "title": "常见层的梯度 Linear Softmax LayerNorm",
       "url": "https://junxnone.github.io/math/#/0250_线性代数_Matrix_矩阵微积分_常见层的梯度",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 概率论 期望方差与矩 概率不等式 集中不等式Hoeffding",
+      "group": 4,
+      "title": "集中不等式 Hoeffding",
+      "url": "https://junxnone.github.io/math/#/0271_概率论_期望方差与矩_概率不等式_集中不等式Hoeffding",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -2783,6 +2954,27 @@
     {
       "source": "math 概率论",
       "target": "math 概率论 测度论基础",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 概率论",
+      "target": "math 概率论 高维概率与维数灾难",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 概率论",
+      "target": "math 概率论 概率图模型",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 概率论",
+      "target": "math 概率论 重参数化技巧",
       "value": 2,
       "visible": true,
       "expand": true
@@ -3635,6 +3827,27 @@
       "expand": true
     },
     {
+      "source": "math 概率论 条件概率与贝叶斯",
+      "target": "math 概率论 条件概率与贝叶斯 全概率公式",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 概率论 条件概率与贝叶斯",
+      "target": "math 概率论 条件概率与贝叶斯 独立与条件独立",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 概率论 随机变量与分布",
+      "target": "math 概率论 随机变量与分布 随机变量的变换",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "math 概率论 常见分布",
       "target": "math 概率论 常见分布 高斯分布进阶",
       "value": 3,
@@ -3649,8 +3862,92 @@
       "expand": true
     },
     {
+      "source": "math 概率论 常见分布",
+      "target": "math 概率论 常见分布 伯努利与二项分布",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 概率论 常见分布",
+      "target": "math 概率论 常见分布 类别分布与多项分布",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 概率论 常见分布",
+      "target": "math 概率论 常见分布 泊松分布",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 概率论 常见分布",
+      "target": "math 概率论 常见分布 均匀分布与指数分布",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 概率论 常见分布",
+      "target": "math 概率论 常见分布 Beta与Dirichlet分布",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 概率论 常见分布",
+      "target": "math 概率论 常见分布 共轭先验",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 概率论 常见分布",
+      "target": "math 概率论 常见分布 混合高斯模型",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "math 概率论 期望方差与矩",
       "target": "math 概率论 期望方差与矩 概率不等式",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 概率论 期望方差与矩",
+      "target": "math 概率论 期望方差与矩 条件期望",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 概率论 期望方差与矩",
+      "target": "math 概率论 期望方差与矩 矩母函数与特征函数",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 概率论 期望方差与矩",
+      "target": "math 概率论 期望方差与矩 Jensen不等式",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 概率论 多维随机变量与协方差",
+      "target": "math 概率论 多维随机变量与协方差 边缘分布与条件分布",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 概率论 大数定律与中心极限定理",
+      "target": "math 概率论 大数定律与中心极限定理 收敛的几种方式",
       "value": 3,
       "visible": true,
       "expand": true
@@ -4043,6 +4340,13 @@
     {
       "source": "math 线性代数 Matrix 矩阵函数与矩阵指数",
       "target": "math 线性代数 Matrix 矩阵函数与矩阵指数 矩阵对数与平方根",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 概率论 期望方差与矩 概率不等式",
+      "target": "math 概率论 期望方差与矩 概率不等式 集中不等式Hoeffding",
       "value": 4,
       "visible": true,
       "expand": true

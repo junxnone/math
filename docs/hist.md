@@ -4,6 +4,25 @@
 
 #### **Created**
 
+- 2026-12-16 18:18&nbsp;&nbsp; [重参数化技巧](/0275_概率论_重参数化技巧)&nbsp;&nbsp; :bookmark:概率论 :bookmark:重参数化技巧
+- 2026-12-16 18:18&nbsp;&nbsp; [概率图模型](/0274_概率论_概率图模型)&nbsp;&nbsp; :bookmark:概率论 :bookmark:概率图模型
+- 2026-12-16 18:18&nbsp;&nbsp; [高维概率与维数灾难](/0273_概率论_高维概率与维数灾难)&nbsp;&nbsp; :bookmark:概率论 :bookmark:高维概率与维数灾难
+- 2026-12-16 18:18&nbsp;&nbsp; [收敛的几种方式](/0272_概率论_大数定律与中心极限定理_收敛的几种方式)&nbsp;&nbsp; :bookmark:概率论 :bookmark:大数定律与中心极限定理 :bookmark:收敛的几种方式
+- 2026-12-16 18:18&nbsp;&nbsp; [集中不等式 Hoeffding](/0271_概率论_期望方差与矩_概率不等式_集中不等式Hoeffding)&nbsp;&nbsp; :bookmark:概率论 :bookmark:期望方差与矩 :bookmark:概率不等式 :bookmark:集中不等式Hoeffding
+- 2026-12-16 18:18&nbsp;&nbsp; [Jensen 不等式](/0270_概率论_期望方差与矩_Jensen不等式)&nbsp;&nbsp; :bookmark:概率论 :bookmark:期望方差与矩 :bookmark:Jensen不等式
+- 2026-12-16 18:18&nbsp;&nbsp; [矩母函数与特征函数](/0269_概率论_期望方差与矩_矩母函数与特征函数)&nbsp;&nbsp; :bookmark:概率论 :bookmark:期望方差与矩 :bookmark:矩母函数与特征函数
+- 2026-12-16 18:18&nbsp;&nbsp; [条件期望](/0268_概率论_期望方差与矩_条件期望)&nbsp;&nbsp; :bookmark:概率论 :bookmark:期望方差与矩 :bookmark:条件期望
+- 2026-12-16 18:18&nbsp;&nbsp; [混合高斯模型](/0267_概率论_常见分布_混合高斯模型)&nbsp;&nbsp; :bookmark:概率论 :bookmark:常见分布 :bookmark:混合高斯模型
+- 2026-12-16 18:18&nbsp;&nbsp; [共轭先验](/0266_概率论_常见分布_共轭先验)&nbsp;&nbsp; :bookmark:概率论 :bookmark:常见分布 :bookmark:共轭先验
+- 2026-12-16 18:17&nbsp;&nbsp; [Beta 与 Dirichlet 分布](/0265_概率论_常见分布_Beta与Dirichlet分布)&nbsp;&nbsp; :bookmark:概率论 :bookmark:常见分布 :bookmark:Beta与Dirichlet分布
+- 2026-12-16 18:17&nbsp;&nbsp; [均匀分布与指数分布](/0264_概率论_常见分布_均匀分布与指数分布)&nbsp;&nbsp; :bookmark:概率论 :bookmark:常见分布 :bookmark:均匀分布与指数分布
+- 2026-12-16 18:17&nbsp;&nbsp; [泊松分布](/0263_概率论_常见分布_泊松分布)&nbsp;&nbsp; :bookmark:概率论 :bookmark:常见分布 :bookmark:泊松分布
+- 2026-12-16 18:17&nbsp;&nbsp; [类别分布与多项分布](/0262_概率论_常见分布_类别分布与多项分布)&nbsp;&nbsp; :bookmark:概率论 :bookmark:常见分布 :bookmark:类别分布与多项分布
+- 2026-12-16 18:17&nbsp;&nbsp; [伯努利与二项分布](/0261_概率论_常见分布_伯努利与二项分布)&nbsp;&nbsp; :bookmark:概率论 :bookmark:常见分布 :bookmark:伯努利与二项分布
+- 2026-12-16 18:17&nbsp;&nbsp; [随机变量的变换](/0260_概率论_随机变量与分布_随机变量的变换)&nbsp;&nbsp; :bookmark:概率论 :bookmark:随机变量与分布 :bookmark:随机变量的变换
+- 2026-12-16 18:17&nbsp;&nbsp; [边缘分布与条件分布](/0259_概率论_多维随机变量与协方差_边缘分布与条件分布)&nbsp;&nbsp; :bookmark:概率论 :bookmark:多维随机变量与协方差 :bookmark:边缘分布与条件分布
+- 2026-12-16 18:17&nbsp;&nbsp; [独立与条件独立](/0258_概率论_条件概率与贝叶斯_独立与条件独立)&nbsp;&nbsp; :bookmark:概率论 :bookmark:条件概率与贝叶斯 :bookmark:独立与条件独立
+- 2026-12-16 18:17&nbsp;&nbsp; [全概率公式](/0257_概率论_条件概率与贝叶斯_全概率公式)&nbsp;&nbsp; :bookmark:概率论 :bookmark:条件概率与贝叶斯 :bookmark:全概率公式
 - 2026-12-16 18:11&nbsp;&nbsp; [低秩加对角结构](/0256_线性代数_Matrix_低秩加对角结构)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:低秩加对角结构
 - 2026-12-16 18:11&nbsp;&nbsp; [Toeplitz 与循环矩阵](/0255_线性代数_Matrix_Toeplitz与循环矩阵)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:Toeplitz与循环矩阵
 - 2026-12-16 18:11&nbsp;&nbsp; [稀疏矩阵](/0254_线性代数_Matrix_稀疏矩阵)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:稀疏矩阵
@@ -261,6 +280,25 @@
 
 #### **Updated**
 
+- 2026-12-16 18:18&nbsp;&nbsp; [重参数化技巧](/0275_概率论_重参数化技巧)&nbsp;&nbsp; :bookmark:概率论 :bookmark:重参数化技巧
+- 2026-12-16 18:18&nbsp;&nbsp; [概率图模型](/0274_概率论_概率图模型)&nbsp;&nbsp; :bookmark:概率论 :bookmark:概率图模型
+- 2026-12-16 18:18&nbsp;&nbsp; [高维概率与维数灾难](/0273_概率论_高维概率与维数灾难)&nbsp;&nbsp; :bookmark:概率论 :bookmark:高维概率与维数灾难
+- 2026-12-16 18:18&nbsp;&nbsp; [收敛的几种方式](/0272_概率论_大数定律与中心极限定理_收敛的几种方式)&nbsp;&nbsp; :bookmark:概率论 :bookmark:大数定律与中心极限定理 :bookmark:收敛的几种方式
+- 2026-12-16 18:18&nbsp;&nbsp; [集中不等式 Hoeffding](/0271_概率论_期望方差与矩_概率不等式_集中不等式Hoeffding)&nbsp;&nbsp; :bookmark:概率论 :bookmark:期望方差与矩 :bookmark:概率不等式 :bookmark:集中不等式Hoeffding
+- 2026-12-16 18:18&nbsp;&nbsp; [Jensen 不等式](/0270_概率论_期望方差与矩_Jensen不等式)&nbsp;&nbsp; :bookmark:概率论 :bookmark:期望方差与矩 :bookmark:Jensen不等式
+- 2026-12-16 18:18&nbsp;&nbsp; [矩母函数与特征函数](/0269_概率论_期望方差与矩_矩母函数与特征函数)&nbsp;&nbsp; :bookmark:概率论 :bookmark:期望方差与矩 :bookmark:矩母函数与特征函数
+- 2026-12-16 18:18&nbsp;&nbsp; [条件期望](/0268_概率论_期望方差与矩_条件期望)&nbsp;&nbsp; :bookmark:概率论 :bookmark:期望方差与矩 :bookmark:条件期望
+- 2026-12-16 18:18&nbsp;&nbsp; [混合高斯模型](/0267_概率论_常见分布_混合高斯模型)&nbsp;&nbsp; :bookmark:概率论 :bookmark:常见分布 :bookmark:混合高斯模型
+- 2026-12-16 18:18&nbsp;&nbsp; [共轭先验](/0266_概率论_常见分布_共轭先验)&nbsp;&nbsp; :bookmark:概率论 :bookmark:常见分布 :bookmark:共轭先验
+- 2026-12-16 18:17&nbsp;&nbsp; [Beta 与 Dirichlet 分布](/0265_概率论_常见分布_Beta与Dirichlet分布)&nbsp;&nbsp; :bookmark:概率论 :bookmark:常见分布 :bookmark:Beta与Dirichlet分布
+- 2026-12-16 18:17&nbsp;&nbsp; [均匀分布与指数分布](/0264_概率论_常见分布_均匀分布与指数分布)&nbsp;&nbsp; :bookmark:概率论 :bookmark:常见分布 :bookmark:均匀分布与指数分布
+- 2026-12-16 18:17&nbsp;&nbsp; [泊松分布](/0263_概率论_常见分布_泊松分布)&nbsp;&nbsp; :bookmark:概率论 :bookmark:常见分布 :bookmark:泊松分布
+- 2026-12-16 18:17&nbsp;&nbsp; [类别分布与多项分布](/0262_概率论_常见分布_类别分布与多项分布)&nbsp;&nbsp; :bookmark:概率论 :bookmark:常见分布 :bookmark:类别分布与多项分布
+- 2026-12-16 18:17&nbsp;&nbsp; [伯努利与二项分布](/0261_概率论_常见分布_伯努利与二项分布)&nbsp;&nbsp; :bookmark:概率论 :bookmark:常见分布 :bookmark:伯努利与二项分布
+- 2026-12-16 18:17&nbsp;&nbsp; [随机变量的变换](/0260_概率论_随机变量与分布_随机变量的变换)&nbsp;&nbsp; :bookmark:概率论 :bookmark:随机变量与分布 :bookmark:随机变量的变换
+- 2026-12-16 18:17&nbsp;&nbsp; [边缘分布与条件分布](/0259_概率论_多维随机变量与协方差_边缘分布与条件分布)&nbsp;&nbsp; :bookmark:概率论 :bookmark:多维随机变量与协方差 :bookmark:边缘分布与条件分布
+- 2026-12-16 18:17&nbsp;&nbsp; [独立与条件独立](/0258_概率论_条件概率与贝叶斯_独立与条件独立)&nbsp;&nbsp; :bookmark:概率论 :bookmark:条件概率与贝叶斯 :bookmark:独立与条件独立
+- 2026-12-16 18:17&nbsp;&nbsp; [全概率公式](/0257_概率论_条件概率与贝叶斯_全概率公式)&nbsp;&nbsp; :bookmark:概率论 :bookmark:条件概率与贝叶斯 :bookmark:全概率公式
 - 2026-12-16 18:12&nbsp;&nbsp; [[Math RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/math/0161_RoadMap.md&base=https://junxnone.github.io/math/%23)](/0161_RoadMap)&nbsp;&nbsp; :bookmark:RoadMap
 - 2026-12-16 18:11&nbsp;&nbsp; [低秩加对角结构](/0256_线性代数_Matrix_低秩加对角结构)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:低秩加对角结构
 - 2026-12-16 18:11&nbsp;&nbsp; [Toeplitz 与循环矩阵](/0255_线性代数_Matrix_Toeplitz与循环矩阵)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:Toeplitz与循环矩阵
