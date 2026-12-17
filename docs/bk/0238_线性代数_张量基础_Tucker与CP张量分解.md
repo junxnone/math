@@ -3,7 +3,7 @@
 | Title     | 线性代数 张量基础 Tucker与CP张量分解                             |
 | --------- | --------------------------------------------------- |
 | Created @ | `2026-12-16T10:10:45Z`                              |
-| Updated @ | `2026-12-16T10:10:45Z`                              |
+| Updated @ | `2026-12-17T01:26:04Z`                              |
 | Labels    | \`\`                                                |
 | Edit @    | [here](https://github.com/junxnone/math/issues/238) |
 
@@ -55,7 +55,7 @@ SVD，取前几个左奇异向量作为因子矩阵 $A,B,C$，再用
 $\\mathcal{G}=\\mathcal{X}\\times\_1A^\\top\\times\_2B^\\top\\times\_3C^\\top$
 得到核心（见 [SVD](0012_线性代数_SVD.md)）。再用 HOOI（高阶正交迭代）改进，得到更好的近似。HOSVD
 并不能保证最优截断，不同于矩阵的 Eckart–Young 定理（见 [低秩近似
-Eckart-Young](0236_线性代数_Matrix_矩阵分解_低秩近似Eckart-Young.md)）。
+Eckart-Young](0236_线性代数_Matrix_矩阵分解_低秩近似Eckart_Young.md)）。
 
 ## 比较
 
