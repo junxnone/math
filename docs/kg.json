@@ -3520,6 +3520,15 @@
       "childLinks": []
     },
     {
+      "id": "math 机器学习 概率模型 分数匹配",
+      "group": 3,
+      "title": "分数匹配",
+      "url": "https://junxnone.github.io/math/#/0433_机器学习_概率模型_分数匹配",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "math 机器学习 概率模型 归一化流",
       "group": 3,
       "title": "归一化流",
