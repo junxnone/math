@@ -2,7 +2,7 @@
 Title | 信号与傅里叶变换 连续傅里叶变换 Parseval定理
 -- | --
 Created @ | `2026-12-16T11:02:36Z`
-Updated @| `2026-12-16T11:02:36Z`
+Updated @| `2026-12-17T01:26:52Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/math/issues/343)
 
@@ -56,14 +56,14 @@ $$
 ## 含义与推论
 
 - **能量分布**：把 $\lvert F(\omega)\rvert^2$ 在频带上积分，得到该频带的能量，用于滤波器设计、带宽定义（如 99% 能量带宽）
-- **压缩**：若少数系数含有绝大部分能量（能量压缩），丢弃其余系数产生的误差平方 $=$ 被丢弃系数的能量，这是 JPEG/DCT 压缩与 PCA 截断的误差公式（见 [DCT](0345_信号与傅里叶变换_离散傅里叶变换与FFT_DCT.md)、[低秩近似 Eckart-Young](0236_线性代数_Matrix_矩阵分解_低秩近似Eckart-Young.md)）
+- **压缩**：若少数系数含有绝大部分能量（能量压缩），丢弃其余系数产生的误差平方 $=$ 被丢弃系数的能量，这是 JPEG/DCT 压缩与 PCA 截断的误差公式（见 [DCT](0345_信号与傅里叶变换_离散傅里叶变换与FFT_DCT.md)、[低秩近似 Eckart-Young](0236_线性代数_Matrix_矩阵分解_低秩近似Eckart_Young.md)）
 - **测不准**：时间–频率的能量不能同时集中（Heisenberg–Gabor 不等式），由 Parseval 与导数性质导出
 - **随机信号**：平稳过程的功率 $\gamma(0)=\int S(f)df$ 是 Parseval 的统计版本（见 [功率谱密度](0284_概率论_随机过程初步_功率谱密度.md)）
 - 对神经网络：正交/酉变换保持范数，用于保持梯度范数的设计（酉 RNN）；傅里叶特征分析频率偏置（见 [Frobenius 范数与谱范数](0243_线性代数_Matrix_范数与条件数_Frobenius范数与谱范数.md)）
 
 ## 推广
 
-- 对任意标准正交基 $\{e_n\}$：$\lVert f\rVert^2=\sum\lvert\langle f,e_n\rangle\rvert^2$（Bessel 等式，**完备**基才取等，见 [泛函分析初步](0211_微积分_泛函分析初步.md)、[格拉姆-施密特正交化](0219_线性代数_向量空间_格拉姆-施密特正交化.md)）
+- 对任意标准正交基 $\{e_n\}$：$\lVert f\rVert^2=\sum\lvert\langle f,e_n\rangle\rvert^2$（Bessel 等式，**完备**基才取等，见 [泛函分析初步](0211_微积分_泛函分析初步.md)、[格拉姆-施密特正交化](0219_线性代数_向量空间_格拉姆_施密特正交化.md)）
 - 小波变换也有能量守恒（见 [短时傅里叶与小波](0105_信号与傅里叶变换_短时傅里叶与小波.md)）
 
 ## Reference
@@ -71,4 +71,5 @@ $$
 - Stein & Shakarchi, *Fourier Analysis*, Chapter 3
 - [Parseval's theorem - Wikipedia](https://en.wikipedia.org/wiki/Parseval%27s_theorem)
 - [Plancherel theorem - Wikipedia](https://en.wikipedia.org/wiki/Plancherel_theorem)
+
 
