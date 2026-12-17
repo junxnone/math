@@ -443,6 +443,7 @@
 
 #### **Updated**
 
+- 2026-12-17 09:54&nbsp;&nbsp; [扩散模型的数学](/0432_机器学习_概率模型_扩散模型的数学)&nbsp;&nbsp; :bookmark:机器学习 :bookmark:概率模型 :bookmark:扩散模型的数学
 - 2026-12-17 09:43&nbsp;&nbsp; [本质矩阵与基础矩阵](/0413_线性代数_射影几何_本质矩阵与基础矩阵)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:射影几何 :bookmark:本质矩阵与基础矩阵
 - 2026-12-17 09:43&nbsp;&nbsp; [知识蒸馏](/0438_机器学习_压缩_知识蒸馏)&nbsp;&nbsp; :bookmark:机器学习 :bookmark:压缩 :bookmark:知识蒸馏
 - 2026-12-17 09:43&nbsp;&nbsp; [注意力的矩阵形式](/0425_机器学习_表示_注意力的矩阵形式)&nbsp;&nbsp; :bookmark:机器学习 :bookmark:表示 :bookmark:注意力的矩阵形式
@@ -466,7 +467,6 @@
 - 2026-12-17 09:27&nbsp;&nbsp; [剪枝与稀疏](/0437_机器学习_压缩_剪枝与稀疏)&nbsp;&nbsp; :bookmark:机器学习 :bookmark:压缩 :bookmark:剪枝与稀疏
 - 2026-12-17 09:27&nbsp;&nbsp; [低秩分解 LoRA](/0436_机器学习_压缩_低秩分解LoRA)&nbsp;&nbsp; :bookmark:机器学习 :bookmark:压缩 :bookmark:低秩分解LoRA
 - 2026-12-17 09:27&nbsp;&nbsp; [分数匹配](/0433_机器学习_概率模型_分数匹配)&nbsp;&nbsp; :bookmark:机器学习 :bookmark:概率模型 :bookmark:分数匹配
-- 2026-12-17 09:27&nbsp;&nbsp; [扩散模型的数学](/0432_机器学习_概率模型_扩散模型的数学)&nbsp;&nbsp; :bookmark:机器学习 :bookmark:概率模型 :bookmark:扩散模型的数学
 - 2026-12-17 09:27&nbsp;&nbsp; [黎曼度量](/0423_微积分_微分几何_黎曼度量)&nbsp;&nbsp; :bookmark:微积分 :bookmark:微分几何 :bookmark:黎曼度量
 - 2026-12-17 09:27&nbsp;&nbsp; [流形与切空间](/0422_微积分_微分几何_流形与切空间)&nbsp;&nbsp; :bookmark:微积分 :bookmark:微分几何 :bookmark:流形与切空间
 - 2026-12-17 09:27&nbsp;&nbsp; [点云配准 ICP](/0418_图论_计算几何_点云配准ICP)&nbsp;&nbsp; :bookmark:图论 :bookmark:计算几何 :bookmark:点云配准ICP
