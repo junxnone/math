@@ -3,7 +3,7 @@
 | Title     | 优化理论 无约束优化 线搜索与Armijo条件                             |
 | --------- | --------------------------------------------------- |
 | Created @ | `2026-12-16T10:43:39Z`                              |
-| Updated @ | `2026-12-16T10:43:39Z`                              |
+| Updated @ | `2026-12-17T01:26:33Z`                              |
 | Labels    | \`\`                                                |
 | Edit @    | [here](https://github.com/junxnone/math/issues/314) |
 
@@ -74,7 +74,7 @@ $\\varphi$ 的驻点。
 
 表中依次为条件、作用与保证。在 Wolfe 条件下，BFGS 的曲率条件 $\\mathbf{s}^\\top\\mathbf{y}\>0$
 自动满足，保证拟牛顿矩阵保持正定（见 [BFGS 与
-L-BFGS](0325_优化理论_二阶方法与拟牛顿_BFGS与L-BFGS.md)）。
+L-BFGS](0325_优化理论_二阶方法与拟牛顿_BFGS与L_BFGS.md)）。
 
 ## 收敛性（Zoutendijk 定理）
 

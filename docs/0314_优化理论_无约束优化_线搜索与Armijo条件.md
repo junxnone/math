@@ -2,7 +2,7 @@
 Title | 优化理论 无约束优化 线搜索与Armijo条件
 -- | --
 Created @ | `2026-12-16T10:43:39Z`
-Updated @| `2026-12-16T10:43:39Z`
+Updated @| `2026-12-17T01:26:33Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/math/issues/314)
 
@@ -52,7 +52,7 @@ $$
 | 强 Wolfe | 步长接近一维极小点 | 共轭梯度法的收敛性 |
 | Goldstein | 以下界替代曲率条件 | 不需要梯度信息，但拟牛顿法中可能排除极小点 |
 
-表中依次为条件、作用与保证。在 Wolfe 条件下，BFGS 的曲率条件 $\mathbf{s}^\top\mathbf{y}>0$ 自动满足，保证拟牛顿矩阵保持正定（见 [BFGS 与 L-BFGS](0325_优化理论_二阶方法与拟牛顿_BFGS与L-BFGS.md)）。
+表中依次为条件、作用与保证。在 Wolfe 条件下，BFGS 的曲率条件 $\mathbf{s}^\top\mathbf{y}>0$ 自动满足，保证拟牛顿矩阵保持正定（见 [BFGS 与 L-BFGS](0325_优化理论_二阶方法与拟牛顿_BFGS与L_BFGS.md)）。
 
 ## 收敛性（Zoutendijk 定理）
 
@@ -81,4 +81,5 @@ $$
 - Armijo, L. (1966). Minimization of functions having Lipschitz continuous first partial derivatives
 - [Backtracking line search - Wikipedia](https://en.wikipedia.org/wiki/Backtracking_line_search)
 - [Wolfe conditions - Wikipedia](https://en.wikipedia.org/wiki/Wolfe_conditions)
+
 
