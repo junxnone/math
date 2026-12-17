@@ -3,7 +3,7 @@
 | Title     | 优化理论 二阶方法与拟牛顿 Levenberg-Marquardt                   |
 | --------- | --------------------------------------------------- |
 | Created @ | `2026-12-16T10:44:30Z`                              |
-| Updated @ | `2026-12-16T10:44:30Z`                              |
+| Updated @ | `2026-12-17T01:26:44Z`                              |
 | Labels    | \`\`                                                |
 | Edit @    | [here](https://github.com/junxnone/math/issues/327) |
 
@@ -13,7 +13,7 @@
 
 Levenberg–Marquardt（LM）算法是非线性最小二乘的标准求解器：在 Gauss–Newton 的法方程里加一个**阻尼项**
 $\\lambda I$，在“高斯–牛顿”与“梯度下降”之间自适应切换，兼顾二次收敛的速度与梯度法的稳健。Gauss–Newton 见
-[Gauss-Newton](0326_优化理论_二阶方法与拟牛顿_Gauss-Newton.md)。
+[Gauss-Newton](0326_优化理论_二阶方法与拟牛顿_Gauss_Newton.md)。
 
 ## 更新公式
 

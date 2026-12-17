@@ -2,14 +2,14 @@
 Title | 优化理论 二阶方法与拟牛顿 Levenberg-Marquardt
 -- | --
 Created @ | `2026-12-16T10:44:30Z`
-Updated @| `2026-12-16T10:44:30Z`
+Updated @| `2026-12-17T01:26:44Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/math/issues/327)
 
 ---
 # Levenberg-Marquardt
 
-Levenberg–Marquardt（LM）算法是非线性最小二乘的标准求解器：在 Gauss–Newton 的法方程里加一个**阻尼项** $\lambda I$，在“高斯–牛顿”与“梯度下降”之间自适应切换，兼顾二次收敛的速度与梯度法的稳健。Gauss–Newton 见 [Gauss-Newton](0326_优化理论_二阶方法与拟牛顿_Gauss-Newton.md)。
+Levenberg–Marquardt（LM）算法是非线性最小二乘的标准求解器：在 Gauss–Newton 的法方程里加一个**阻尼项** $\lambda I$，在“高斯–牛顿”与“梯度下降”之间自适应切换，兼顾二次收敛的速度与梯度法的稳健。Gauss–Newton 见 [Gauss-Newton](0326_优化理论_二阶方法与拟牛顿_Gauss_Newton.md)。
 
 ## 更新公式
 
@@ -78,4 +78,5 @@ $$
 - Levenberg (1944); Marquardt (1963). An algorithm for least-squares estimation of nonlinear parameters
 - Moré, J. (1978). The Levenberg–Marquardt algorithm: Implementation and theory
 - [Levenberg–Marquardt algorithm - Wikipedia](https://en.wikipedia.org/wiki/Levenberg%E2%80%93Marquardt_algorithm)
+
 
