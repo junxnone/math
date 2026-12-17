@@ -2,7 +2,7 @@
 Title | 线性代数 SVD 随机化SVD
 -- | --
 Created @ | `2026-12-16T10:10:42Z`
-Updated @| `2026-12-16T10:10:42Z`
+Updated @| `2026-12-17T01:26:02Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/math/issues/237)
 
@@ -42,7 +42,7 @@ $$
 \mathbb{E}\lVert A-QQ^\top A\rVert_2\le\Bigl(1+\sqrt{\tfrac{k}{p-1}}\Bigr)\sigma_{k+1}+\frac{e\sqrt{k+p}}{p}\Bigl(\sum_{j>k}\sigma_j^2\Bigr)^{1/2}
 $$
 
-其中 $\sigma_j$ 是 $A$ 的第 $j$ 个奇异值。右边仅比最优误差 $\sigma_{k+1}$（Eckart–Young，见 [低秩近似 Eckart-Young](0236_线性代数_Matrix_矩阵分解_低秩近似Eckart-Young.md)）大一个小因子。
+其中 $\sigma_j$ 是 $A$ 的第 $j$ 个奇异值。右边仅比最优误差 $\sigma_{k+1}$（Eckart–Young，见 [低秩近似 Eckart-Young](0236_线性代数_Matrix_矩阵分解_低秩近似Eckart_Young.md)）大一个小因子。
 
 ## 幂迭代增强
 
@@ -67,7 +67,7 @@ $$
 ## 应用
 
 - 大规模 PCA、潜在语义分析、推荐系统（见 [PCA](0046_线性代数_PCA.md)）
-- 神经网络低秩压缩（见 [低秩近似 Eckart-Young](0236_线性代数_Matrix_矩阵分解_低秩近似Eckart-Young.md)）
+- 神经网络低秩压缩（见 [低秩近似 Eckart-Young](0236_线性代数_Matrix_矩阵分解_低秩近似Eckart_Young.md)）
 - 核方法中的 Nyström 近似、随机特征（见 [随机投影](0242_线性代数_PCA_随机投影.md)）
 - 计算机视觉中的背景建模（鲁棒 PCA）
 
@@ -75,4 +75,5 @@ $$
 
 - Halko, Martinsson & Tropp (2011). Finding Structure with Randomness
 - [Randomized SVD - scikit-learn](https://scikit-learn.org/stable/modules/generated/sklearn.utils.extmath.randomized_svd.html)
+
 
