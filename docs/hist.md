@@ -443,6 +443,7 @@
 
 #### **Updated**
 
+- 2026-12-17 09:43&nbsp;&nbsp; [PnP](/0414_线性代数_射影几何_PnP)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:射影几何 :bookmark:PnP
 - 2026-12-17 09:42&nbsp;&nbsp; [单应矩阵](/0411_线性代数_射影几何_单应矩阵)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:射影几何 :bookmark:单应矩阵
 - 2026-12-17 09:42&nbsp;&nbsp; [镜头畸变](/0410_线性代数_射影几何_镜头畸变)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:射影几何 :bookmark:镜头畸变
 - 2026-12-17 09:42&nbsp;&nbsp; [相机内参与外参](/0409_线性代数_射影几何_相机内参与外参)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:射影几何 :bookmark:相机内参与外参
@@ -467,7 +468,6 @@
 - 2026-12-17 09:27&nbsp;&nbsp; [点云配准 ICP](/0418_图论_计算几何_点云配准ICP)&nbsp;&nbsp; :bookmark:图论 :bookmark:计算几何 :bookmark:点云配准ICP
 - 2026-12-17 09:27&nbsp;&nbsp; [光束法平差 BA](/0416_线性代数_射影几何_光束法平差BA)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:射影几何 :bookmark:光束法平差BA
 - 2026-12-17 09:27&nbsp;&nbsp; [三角化](/0415_线性代数_射影几何_三角化)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:射影几何 :bookmark:三角化
-- 2026-12-17 09:27&nbsp;&nbsp; [PnP](/0414_线性代数_射影几何_PnP)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:射影几何 :bookmark:PnP
 - 2026-12-17 09:27&nbsp;&nbsp; [本质矩阵与基础矩阵](/0413_线性代数_射影几何_本质矩阵与基础矩阵)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:射影几何 :bookmark:本质矩阵与基础矩阵
 - 2026-12-17 09:27&nbsp;&nbsp; [轴角与罗德里格斯公式](/0405_线性代数_线性变换_轴角与罗德里格斯公式)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:线性变换 :bookmark:轴角与罗德里格斯公式
 - 2026-12-17 09:27&nbsp;&nbsp; [局部敏感哈希 LSH](/0392_离散数学_随机算法与哈希_局部敏感哈希LSH)&nbsp;&nbsp; :bookmark:离散数学 :bookmark:随机算法与哈希 :bookmark:局部敏感哈希LSH
