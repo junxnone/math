@@ -4,6 +4,24 @@
 
 #### **Created**
 
+- 2026-12-17 09:06&nbsp;&nbsp; [曲率](/0421_微积分_微分几何_曲率)&nbsp;&nbsp; :bookmark:微积分 :bookmark:微分几何 :bookmark:曲率
+- 2026-12-17 09:06&nbsp;&nbsp; [Delaunay 三角剖分](/0420_图论_计算几何_Delaunay三角剖分)&nbsp;&nbsp; :bookmark:图论 :bookmark:计算几何 :bookmark:Delaunay三角剖分
+- 2026-12-17 09:06&nbsp;&nbsp; [IoU 与多边形求交](/0419_图论_计算几何_IoU与多边形求交)&nbsp;&nbsp; :bookmark:图论 :bookmark:计算几何 :bookmark:IoU与多边形求交
+- 2026-12-17 09:06&nbsp;&nbsp; [点云配准 ICP](/0418_图论_计算几何_点云配准ICP)&nbsp;&nbsp; :bookmark:图论 :bookmark:计算几何 :bookmark:点云配准ICP
+- 2026-12-17 09:05&nbsp;&nbsp; [凸包](/0417_图论_计算几何_凸包)&nbsp;&nbsp; :bookmark:图论 :bookmark:计算几何 :bookmark:凸包
+- 2026-12-17 09:05&nbsp;&nbsp; [光束法平差 BA](/0416_线性代数_射影几何_光束法平差BA)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:射影几何 :bookmark:光束法平差BA
+- 2026-12-17 09:05&nbsp;&nbsp; [三角化](/0415_线性代数_射影几何_三角化)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:射影几何 :bookmark:三角化
+- 2026-12-17 09:05&nbsp;&nbsp; [PnP](/0414_线性代数_射影几何_PnP)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:射影几何 :bookmark:PnP
+- 2026-12-17 09:05&nbsp;&nbsp; [本质矩阵与基础矩阵](/0413_线性代数_射影几何_本质矩阵与基础矩阵)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:射影几何 :bookmark:本质矩阵与基础矩阵
+- 2026-12-17 09:05&nbsp;&nbsp; [对极几何](/0412_线性代数_射影几何_对极几何)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:射影几何 :bookmark:对极几何
+- 2026-12-17 09:05&nbsp;&nbsp; [单应矩阵](/0411_线性代数_射影几何_单应矩阵)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:射影几何 :bookmark:单应矩阵
+- 2026-12-17 09:05&nbsp;&nbsp; [镜头畸变](/0410_线性代数_射影几何_镜头畸变)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:射影几何 :bookmark:镜头畸变
+- 2026-12-17 09:05&nbsp;&nbsp; [相机内参与外参](/0409_线性代数_射影几何_相机内参与外参)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:射影几何 :bookmark:相机内参与外参
+- 2026-12-17 09:05&nbsp;&nbsp; [针孔相机模型](/0408_线性代数_射影几何_针孔相机模型)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:射影几何 :bookmark:针孔相机模型
+- 2026-12-17 09:05&nbsp;&nbsp; [齐次坐标与无穷远点](/0407_线性代数_射影几何_齐次坐标与无穷远点)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:射影几何 :bookmark:齐次坐标与无穷远点
+- 2026-12-17 09:05&nbsp;&nbsp; [旋转插值 Slerp](/0406_线性代数_线性变换_旋转插值Slerp)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:线性变换 :bookmark:旋转插值Slerp
+- 2026-12-17 09:05&nbsp;&nbsp; [轴角与罗德里格斯公式](/0405_线性代数_线性变换_轴角与罗德里格斯公式)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:线性变换 :bookmark:轴角与罗德里格斯公式
+- 2026-12-17 09:05&nbsp;&nbsp; [欧拉角与万向锁](/0404_线性代数_线性变换_欧拉角与万向锁)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:线性变换 :bookmark:欧拉角与万向锁
 - 2026-12-16 19:18&nbsp;&nbsp; [图卷积 GCN](/0403_图论_图神经网络基础_图卷积GCN)&nbsp;&nbsp; :bookmark:图论 :bookmark:图神经网络基础 :bookmark:图卷积GCN
 - 2026-12-16 19:18&nbsp;&nbsp; [消息传递](/0402_图论_图神经网络基础_消息传递)&nbsp;&nbsp; :bookmark:图论 :bookmark:图神经网络基础 :bookmark:消息传递
 - 2026-12-16 19:18&nbsp;&nbsp; [谱聚类](/0401_图论_谱图论_谱聚类)&nbsp;&nbsp; :bookmark:图论 :bookmark:谱图论 :bookmark:谱聚类
@@ -407,6 +425,24 @@
 
 #### **Updated**
 
+- 2026-12-17 09:06&nbsp;&nbsp; [曲率](/0421_微积分_微分几何_曲率)&nbsp;&nbsp; :bookmark:微积分 :bookmark:微分几何 :bookmark:曲率
+- 2026-12-17 09:06&nbsp;&nbsp; [Delaunay 三角剖分](/0420_图论_计算几何_Delaunay三角剖分)&nbsp;&nbsp; :bookmark:图论 :bookmark:计算几何 :bookmark:Delaunay三角剖分
+- 2026-12-17 09:06&nbsp;&nbsp; [IoU 与多边形求交](/0419_图论_计算几何_IoU与多边形求交)&nbsp;&nbsp; :bookmark:图论 :bookmark:计算几何 :bookmark:IoU与多边形求交
+- 2026-12-17 09:06&nbsp;&nbsp; [点云配准 ICP](/0418_图论_计算几何_点云配准ICP)&nbsp;&nbsp; :bookmark:图论 :bookmark:计算几何 :bookmark:点云配准ICP
+- 2026-12-17 09:05&nbsp;&nbsp; [凸包](/0417_图论_计算几何_凸包)&nbsp;&nbsp; :bookmark:图论 :bookmark:计算几何 :bookmark:凸包
+- 2026-12-17 09:05&nbsp;&nbsp; [光束法平差 BA](/0416_线性代数_射影几何_光束法平差BA)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:射影几何 :bookmark:光束法平差BA
+- 2026-12-17 09:05&nbsp;&nbsp; [三角化](/0415_线性代数_射影几何_三角化)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:射影几何 :bookmark:三角化
+- 2026-12-17 09:05&nbsp;&nbsp; [PnP](/0414_线性代数_射影几何_PnP)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:射影几何 :bookmark:PnP
+- 2026-12-17 09:05&nbsp;&nbsp; [本质矩阵与基础矩阵](/0413_线性代数_射影几何_本质矩阵与基础矩阵)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:射影几何 :bookmark:本质矩阵与基础矩阵
+- 2026-12-17 09:05&nbsp;&nbsp; [对极几何](/0412_线性代数_射影几何_对极几何)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:射影几何 :bookmark:对极几何
+- 2026-12-17 09:05&nbsp;&nbsp; [单应矩阵](/0411_线性代数_射影几何_单应矩阵)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:射影几何 :bookmark:单应矩阵
+- 2026-12-17 09:05&nbsp;&nbsp; [镜头畸变](/0410_线性代数_射影几何_镜头畸变)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:射影几何 :bookmark:镜头畸变
+- 2026-12-17 09:05&nbsp;&nbsp; [相机内参与外参](/0409_线性代数_射影几何_相机内参与外参)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:射影几何 :bookmark:相机内参与外参
+- 2026-12-17 09:05&nbsp;&nbsp; [针孔相机模型](/0408_线性代数_射影几何_针孔相机模型)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:射影几何 :bookmark:针孔相机模型
+- 2026-12-17 09:05&nbsp;&nbsp; [齐次坐标与无穷远点](/0407_线性代数_射影几何_齐次坐标与无穷远点)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:射影几何 :bookmark:齐次坐标与无穷远点
+- 2026-12-17 09:05&nbsp;&nbsp; [旋转插值 Slerp](/0406_线性代数_线性变换_旋转插值Slerp)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:线性变换 :bookmark:旋转插值Slerp
+- 2026-12-17 09:05&nbsp;&nbsp; [轴角与罗德里格斯公式](/0405_线性代数_线性变换_轴角与罗德里格斯公式)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:线性变换 :bookmark:轴角与罗德里格斯公式
+- 2026-12-17 09:05&nbsp;&nbsp; [欧拉角与万向锁](/0404_线性代数_线性变换_欧拉角与万向锁)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:线性变换 :bookmark:欧拉角与万向锁
 - 2026-12-16 19:19&nbsp;&nbsp; [[Math RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/math/0161_RoadMap.md&base=https://junxnone.github.io/math/%23)](/0161_RoadMap)&nbsp;&nbsp; :bookmark:RoadMap
 - 2026-12-16 19:18&nbsp;&nbsp; [图卷积 GCN](/0403_图论_图神经网络基础_图卷积GCN)&nbsp;&nbsp; :bookmark:图论 :bookmark:图神经网络基础 :bookmark:图卷积GCN
 - 2026-12-16 19:18&nbsp;&nbsp; [消息传递](/0402_图论_图神经网络基础_消息传递)&nbsp;&nbsp; :bookmark:图论 :bookmark:图神经网络基础 :bookmark:消息传递

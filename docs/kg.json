@@ -3259,6 +3259,168 @@
       "childLinks": []
     },
     {
+      "id": "math 线性代数 线性变换 欧拉角与万向锁",
+      "group": 3,
+      "title": "欧拉角与万向锁",
+      "url": "https://junxnone.github.io/math/#/0404_线性代数_线性变换_欧拉角与万向锁",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 线性代数 线性变换 轴角与罗德里格斯公式",
+      "group": 3,
+      "title": "轴角与罗德里格斯公式",
+      "url": "https://junxnone.github.io/math/#/0405_线性代数_线性变换_轴角与罗德里格斯公式",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 线性代数 线性变换 旋转插值Slerp",
+      "group": 3,
+      "title": "旋转插值 Slerp",
+      "url": "https://junxnone.github.io/math/#/0406_线性代数_线性变换_旋转插值Slerp",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 线性代数 射影几何 齐次坐标与无穷远点",
+      "group": 3,
+      "title": "齐次坐标与无穷远点",
+      "url": "https://junxnone.github.io/math/#/0407_线性代数_射影几何_齐次坐标与无穷远点",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 线性代数 射影几何 针孔相机模型",
+      "group": 3,
+      "title": "针孔相机模型",
+      "url": "https://junxnone.github.io/math/#/0408_线性代数_射影几何_针孔相机模型",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 线性代数 射影几何 相机内参与外参",
+      "group": 3,
+      "title": "相机内参与外参",
+      "url": "https://junxnone.github.io/math/#/0409_线性代数_射影几何_相机内参与外参",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 线性代数 射影几何 镜头畸变",
+      "group": 3,
+      "title": "镜头畸变",
+      "url": "https://junxnone.github.io/math/#/0410_线性代数_射影几何_镜头畸变",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 线性代数 射影几何 单应矩阵",
+      "group": 3,
+      "title": "单应矩阵",
+      "url": "https://junxnone.github.io/math/#/0411_线性代数_射影几何_单应矩阵",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 线性代数 射影几何 对极几何",
+      "group": 3,
+      "title": "对极几何",
+      "url": "https://junxnone.github.io/math/#/0412_线性代数_射影几何_对极几何",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 线性代数 射影几何 本质矩阵与基础矩阵",
+      "group": 3,
+      "title": "本质矩阵与基础矩阵",
+      "url": "https://junxnone.github.io/math/#/0413_线性代数_射影几何_本质矩阵与基础矩阵",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 线性代数 射影几何 PnP",
+      "group": 3,
+      "title": "PnP",
+      "url": "https://junxnone.github.io/math/#/0414_线性代数_射影几何_PnP",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 线性代数 射影几何 三角化",
+      "group": 3,
+      "title": "三角化",
+      "url": "https://junxnone.github.io/math/#/0415_线性代数_射影几何_三角化",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 线性代数 射影几何 光束法平差BA",
+      "group": 3,
+      "title": "光束法平差 BA",
+      "url": "https://junxnone.github.io/math/#/0416_线性代数_射影几何_光束法平差BA",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 图论 计算几何 凸包",
+      "group": 3,
+      "title": "凸包",
+      "url": "https://junxnone.github.io/math/#/0417_图论_计算几何_凸包",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 图论 计算几何 点云配准ICP",
+      "group": 3,
+      "title": "点云配准 ICP",
+      "url": "https://junxnone.github.io/math/#/0418_图论_计算几何_点云配准ICP",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 图论 计算几何 IoU与多边形求交",
+      "group": 3,
+      "title": "IoU 与多边形求交",
+      "url": "https://junxnone.github.io/math/#/0419_图论_计算几何_IoU与多边形求交",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 图论 计算几何 Delaunay三角剖分",
+      "group": 3,
+      "title": "Delaunay 三角剖分",
+      "url": "https://junxnone.github.io/math/#/0420_图论_计算几何_Delaunay三角剖分",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 微积分 微分几何 曲率",
+      "group": 3,
+      "title": "曲率",
+      "url": "https://junxnone.github.io/math/#/0421_微积分_微分几何_曲率",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "math 线性代数 Matrix 矩阵分解 LU分解",
       "group": 4,
       "title": "LU分解",
@@ -4811,6 +4973,27 @@
     {
       "source": "math 线性代数 线性变换",
       "target": "math 线性代数 线性变换 仿射变换",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 线性代数 线性变换",
+      "target": "math 线性代数 线性变换 欧拉角与万向锁",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 线性代数 线性变换",
+      "target": "math 线性代数 线性变换 轴角与罗德里格斯公式",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 线性代数 线性变换",
+      "target": "math 线性代数 线性变换 旋转插值Slerp",
       "value": 3,
       "visible": true,
       "expand": true
