@@ -443,6 +443,8 @@
 
 #### **Updated**
 
+- 2026-12-17 09:42&nbsp;&nbsp; [消息传递](/0402_图论_图神经网络基础_消息传递)&nbsp;&nbsp; :bookmark:图论 :bookmark:图神经网络基础 :bookmark:消息传递
+- 2026-12-17 09:42&nbsp;&nbsp; [有限差分法](/0375_数值计算_常微分方程数值解_有限差分法)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:常微分方程数值解 :bookmark:有限差分法
 - 2026-12-17 09:42&nbsp;&nbsp; [刚性方程](/0374_数值计算_常微分方程数值解_刚性方程)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:常微分方程数值解 :bookmark:刚性方程
 - 2026-12-17 09:42&nbsp;&nbsp; [蒙特卡洛积分](/0372_数值计算_数值微分与积分_蒙特卡洛积分)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:数值微分与积分 :bookmark:蒙特卡洛积分
 - 2026-12-17 09:42&nbsp;&nbsp; [激活函数的近似计算](/0369_数值计算_插值与拟合_激活函数的近似计算)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:插值与拟合 :bookmark:激活函数的近似计算
@@ -529,7 +531,6 @@
 - 2026-12-17 09:05&nbsp;&nbsp; [旋转插值 Slerp](/0406_线性代数_线性变换_旋转插值Slerp)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:线性变换 :bookmark:旋转插值Slerp
 - 2026-12-17 09:05&nbsp;&nbsp; [欧拉角与万向锁](/0404_线性代数_线性变换_欧拉角与万向锁)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:线性变换 :bookmark:欧拉角与万向锁
 - 2026-12-16 19:18&nbsp;&nbsp; [图卷积 GCN](/0403_图论_图神经网络基础_图卷积GCN)&nbsp;&nbsp; :bookmark:图论 :bookmark:图神经网络基础 :bookmark:图卷积GCN
-- 2026-12-16 19:18&nbsp;&nbsp; [消息传递](/0402_图论_图神经网络基础_消息传递)&nbsp;&nbsp; :bookmark:图论 :bookmark:图神经网络基础 :bookmark:消息传递
 - 2026-12-16 19:18&nbsp;&nbsp; [谱聚类](/0401_图论_谱图论_谱聚类)&nbsp;&nbsp; :bookmark:图论 :bookmark:谱图论 :bookmark:谱聚类
 - 2026-12-16 19:18&nbsp;&nbsp; [图拉普拉斯矩阵](/0400_图论_谱图论_图拉普拉斯矩阵)&nbsp;&nbsp; :bookmark:图论 :bookmark:谱图论 :bookmark:图拉普拉斯矩阵
 - 2026-12-16 19:18&nbsp;&nbsp; [团与独立集](/0399_图论_NP难问题_团与独立集)&nbsp;&nbsp; :bookmark:图论 :bookmark:NP难问题 :bookmark:团与独立集
@@ -551,7 +552,6 @@
 - 2026-12-16 19:04&nbsp;&nbsp; [浮点结果的确定性](/0381_数值计算_浮点结果的确定性)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:浮点结果的确定性
 - 2026-12-16 19:04&nbsp;&nbsp; [并行归约](/0380_数值计算_并行归约)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:并行归约
 - 2026-12-16 19:04&nbsp;&nbsp; [稀疏矩阵存储 CSR CSC](/0379_数值计算_稀疏矩阵存储CSR与CSC)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:稀疏矩阵存储CSR与CSC
-- 2026-12-16 19:04&nbsp;&nbsp; [有限差分法](/0375_数值计算_常微分方程数值解_有限差分法)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:常微分方程数值解 :bookmark:有限差分法
 - 2026-12-16 19:04&nbsp;&nbsp; [欧拉法与 Runge-Kutta](/0373_数值计算_常微分方程数值解_欧拉法与Runge_Kutta)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:常微分方程数值解 :bookmark:欧拉法与Runge :bookmark:Kutta
 - 2026-12-16 19:04&nbsp;&nbsp; [计算图与反向传播](/0371_数值计算_数值微分与积分_自动微分_计算图与反向传播)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:数值微分与积分 :bookmark:自动微分 :bookmark:计算图与反向传播
 - 2026-12-16 19:04&nbsp;&nbsp; [梯度检查](/0370_数值计算_数值微分与积分_自动微分_梯度检查)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:数值微分与积分 :bookmark:自动微分 :bookmark:梯度检查
