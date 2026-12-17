@@ -3,7 +3,7 @@
 | Title     | 线性代数 Matrix 低秩加对角结构                                 |
 | --------- | --------------------------------------------------- |
 | Created @ | `2026-12-16T10:11:43Z`                              |
-| Updated @ | `2026-12-16T10:11:43Z`                              |
+| Updated @ | `2026-12-17T01:26:07Z`                              |
 | Labels    | \`\`                                                |
 | Edit @    | [here](https://github.com/junxnone/math/issues/256) |
 
@@ -76,7 +76,7 @@ $O(dk^2)$ 内计算，避免 $O(d^3)$。
 ## 在深度学习中
 
   - **LoRA**：$W=W\_0+BA$，在预训练权重上加低秩更新，只训练 $B,A$（见 [低秩近似
-    Eckart-Young](0236_线性代数_Matrix_矩阵分解_低秩近似Eckart-Young.md)）
+    Eckart-Young](0236_线性代数_Matrix_矩阵分解_低秩近似Eckart_Young.md)）
   - **结构化状态空间模型**：S4 把状态矩阵参数化为“对角加低秩”（DPLR）以便稳定高效地计算
   - **二阶优化器**：K-FAC、Shampoo、Fisher 的对角加低秩近似
   - **注意力的线性化**：低秩加稀疏的注意力近似
