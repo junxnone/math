@@ -3421,6 +3421,24 @@
       "childLinks": []
     },
     {
+      "id": "math 微积分 微分几何 流形与切空间",
+      "group": 3,
+      "title": "流形与切空间",
+      "url": "https://junxnone.github.io/math/#/0422_微积分_微分几何_流形与切空间",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 微积分 微分几何 黎曼度量",
+      "group": 3,
+      "title": "黎曼度量",
+      "url": "https://junxnone.github.io/math/#/0423_微积分_微分几何_黎曼度量",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "math 线性代数 Matrix 矩阵分解 LU分解",
       "group": 4,
       "title": "LU分解",

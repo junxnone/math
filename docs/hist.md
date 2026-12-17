@@ -4,6 +4,8 @@
 
 #### **Created**
 
+- 2026-12-17 09:06&nbsp;&nbsp; [黎曼度量](/0423_微积分_微分几何_黎曼度量)&nbsp;&nbsp; :bookmark:微积分 :bookmark:微分几何 :bookmark:黎曼度量
+- 2026-12-17 09:06&nbsp;&nbsp; [流形与切空间](/0422_微积分_微分几何_流形与切空间)&nbsp;&nbsp; :bookmark:微积分 :bookmark:微分几何 :bookmark:流形与切空间
 - 2026-12-17 09:06&nbsp;&nbsp; [曲率](/0421_微积分_微分几何_曲率)&nbsp;&nbsp; :bookmark:微积分 :bookmark:微分几何 :bookmark:曲率
 - 2026-12-17 09:06&nbsp;&nbsp; [Delaunay 三角剖分](/0420_图论_计算几何_Delaunay三角剖分)&nbsp;&nbsp; :bookmark:图论 :bookmark:计算几何 :bookmark:Delaunay三角剖分
 - 2026-12-17 09:06&nbsp;&nbsp; [IoU 与多边形求交](/0419_图论_计算几何_IoU与多边形求交)&nbsp;&nbsp; :bookmark:图论 :bookmark:计算几何 :bookmark:IoU与多边形求交
@@ -425,6 +427,8 @@
 
 #### **Updated**
 
+- 2026-12-17 09:06&nbsp;&nbsp; [黎曼度量](/0423_微积分_微分几何_黎曼度量)&nbsp;&nbsp; :bookmark:微积分 :bookmark:微分几何 :bookmark:黎曼度量
+- 2026-12-17 09:06&nbsp;&nbsp; [流形与切空间](/0422_微积分_微分几何_流形与切空间)&nbsp;&nbsp; :bookmark:微积分 :bookmark:微分几何 :bookmark:流形与切空间
 - 2026-12-17 09:06&nbsp;&nbsp; [曲率](/0421_微积分_微分几何_曲率)&nbsp;&nbsp; :bookmark:微积分 :bookmark:微分几何 :bookmark:曲率
 - 2026-12-17 09:06&nbsp;&nbsp; [Delaunay 三角剖分](/0420_图论_计算几何_Delaunay三角剖分)&nbsp;&nbsp; :bookmark:图论 :bookmark:计算几何 :bookmark:Delaunay三角剖分
 - 2026-12-17 09:06&nbsp;&nbsp; [IoU 与多边形求交](/0419_图论_计算几何_IoU与多边形求交)&nbsp;&nbsp; :bookmark:图论 :bookmark:计算几何 :bookmark:IoU与多边形求交
