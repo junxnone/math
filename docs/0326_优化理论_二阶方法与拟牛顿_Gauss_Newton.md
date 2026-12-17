@@ -2,7 +2,7 @@
 Title | 优化理论 二阶方法与拟牛顿 Gauss-Newton
 -- | --
 Created @ | `2026-12-16T10:44:27Z`
-Updated @| `2026-12-17T01:26:42Z`
+Updated @| `2026-12-17T01:41:57Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/math/issues/326)
 
@@ -47,7 +47,7 @@ $$
 | --- | --- | --- |
 | 牛顿 | 精确 $\nabla^2f$ | 二次收敛，需二阶导，可能不正定 |
 | Gauss–Newton | $J^\top J$ | 仅一阶导，半正定；小残差时近似牛顿 |
-| Levenberg–Marquardt | $J^\top J+\lambda I$ | 加阻尼，保证全局收敛（见 [Levenberg-Marquardt](0327_优化理论_二阶方法与拟牛顿_Levenberg-Marquardt.md)） |
+| Levenberg–Marquardt | $J^\top J+\lambda I$ | 加阻尼，保证全局收敛（见 [Levenberg-Marquardt](0327_优化理论_二阶方法与拟牛顿_Levenberg_Marquardt.md)） |
 | 梯度下降 | $\frac1\eta I$ | 最简单，病态时慢 |
 
 表中依次为方法、Hessian 近似与特点。结论：LM 是 GN 的鲁棒版本，在 $J^\top J$ 奇异或初值较差时尤为重要。
@@ -81,5 +81,6 @@ $$
 - Nocedal & Wright, *Numerical Optimization*, Section 10.3
 - Björck, *Numerical Methods for Least Squares Problems*
 - [Gauss–Newton algorithm - Wikipedia](https://en.wikipedia.org/wiki/Gauss%E2%80%93Newton_algorithm)
+
 
 
