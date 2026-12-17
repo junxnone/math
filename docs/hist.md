@@ -443,6 +443,9 @@
 
 #### **Updated**
 
+- 2026-12-17 09:43&nbsp;&nbsp; [知识蒸馏](/0438_机器学习_压缩_知识蒸馏)&nbsp;&nbsp; :bookmark:机器学习 :bookmark:压缩 :bookmark:知识蒸馏
+- 2026-12-17 09:43&nbsp;&nbsp; [注意力的矩阵形式](/0425_机器学习_表示_注意力的矩阵形式)&nbsp;&nbsp; :bookmark:机器学习 :bookmark:表示 :bookmark:注意力的矩阵形式
+- 2026-12-17 09:43&nbsp;&nbsp; [光束法平差 BA](/0416_线性代数_射影几何_光束法平差BA)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:射影几何 :bookmark:光束法平差BA
 - 2026-12-17 09:43&nbsp;&nbsp; [PnP](/0414_线性代数_射影几何_PnP)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:射影几何 :bookmark:PnP
 - 2026-12-17 09:42&nbsp;&nbsp; [单应矩阵](/0411_线性代数_射影几何_单应矩阵)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:射影几何 :bookmark:单应矩阵
 - 2026-12-17 09:42&nbsp;&nbsp; [镜头畸变](/0410_线性代数_射影几何_镜头畸变)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:射影几何 :bookmark:镜头畸变
@@ -466,7 +469,6 @@
 - 2026-12-17 09:27&nbsp;&nbsp; [黎曼度量](/0423_微积分_微分几何_黎曼度量)&nbsp;&nbsp; :bookmark:微积分 :bookmark:微分几何 :bookmark:黎曼度量
 - 2026-12-17 09:27&nbsp;&nbsp; [流形与切空间](/0422_微积分_微分几何_流形与切空间)&nbsp;&nbsp; :bookmark:微积分 :bookmark:微分几何 :bookmark:流形与切空间
 - 2026-12-17 09:27&nbsp;&nbsp; [点云配准 ICP](/0418_图论_计算几何_点云配准ICP)&nbsp;&nbsp; :bookmark:图论 :bookmark:计算几何 :bookmark:点云配准ICP
-- 2026-12-17 09:27&nbsp;&nbsp; [光束法平差 BA](/0416_线性代数_射影几何_光束法平差BA)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:射影几何 :bookmark:光束法平差BA
 - 2026-12-17 09:27&nbsp;&nbsp; [三角化](/0415_线性代数_射影几何_三角化)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:射影几何 :bookmark:三角化
 - 2026-12-17 09:27&nbsp;&nbsp; [本质矩阵与基础矩阵](/0413_线性代数_射影几何_本质矩阵与基础矩阵)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:射影几何 :bookmark:本质矩阵与基础矩阵
 - 2026-12-17 09:27&nbsp;&nbsp; [轴角与罗德里格斯公式](/0405_线性代数_线性变换_轴角与罗德里格斯公式)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:线性变换 :bookmark:轴角与罗德里格斯公式
@@ -511,7 +513,6 @@
 - 2026-12-17 09:25&nbsp;&nbsp; [正交补](/0218_线性代数_向量空间_正交补)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:向量空间 :bookmark:正交补
 - 2026-12-17 09:25&nbsp;&nbsp; [基与维数](/0215_线性代数_向量空间_基与维数)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:向量空间 :bookmark:基与维数
 - 2026-12-17 09:25&nbsp;&nbsp; [[Math RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/math/0161_RoadMap.md&base=https://junxnone.github.io/math/%23)](/0161_RoadMap)&nbsp;&nbsp; :bookmark:RoadMap
-- 2026-12-17 09:14&nbsp;&nbsp; [知识蒸馏](/0438_机器学习_压缩_知识蒸馏)&nbsp;&nbsp; :bookmark:机器学习 :bookmark:压缩 :bookmark:知识蒸馏
 - 2026-12-17 09:13&nbsp;&nbsp; [MMD](/0435_机器学习_分布距离_MMD)&nbsp;&nbsp; :bookmark:机器学习 :bookmark:分布距离 :bookmark:MMD
 - 2026-12-17 09:13&nbsp;&nbsp; [归一化流](/0434_机器学习_概率模型_归一化流)&nbsp;&nbsp; :bookmark:机器学习 :bookmark:概率模型 :bookmark:归一化流
 - 2026-12-17 09:13&nbsp;&nbsp; [VAE](/0431_机器学习_概率模型_VAE)&nbsp;&nbsp; :bookmark:机器学习 :bookmark:概率模型 :bookmark:VAE
@@ -520,7 +521,6 @@
 - 2026-12-17 09:13&nbsp;&nbsp; [参数初始化 Xavier He](/0428_机器学习_训练_参数初始化XavierHe)&nbsp;&nbsp; :bookmark:机器学习 :bookmark:训练 :bookmark:参数初始化XavierHe
 - 2026-12-17 09:13&nbsp;&nbsp; [反向传播推导](/0427_机器学习_训练_反向传播推导)&nbsp;&nbsp; :bookmark:机器学习 :bookmark:训练 :bookmark:反向传播推导
 - 2026-12-17 09:13&nbsp;&nbsp; [位置编码](/0426_机器学习_表示_位置编码)&nbsp;&nbsp; :bookmark:机器学习 :bookmark:表示 :bookmark:位置编码
-- 2026-12-17 09:13&nbsp;&nbsp; [注意力的矩阵形式](/0425_机器学习_表示_注意力的矩阵形式)&nbsp;&nbsp; :bookmark:机器学习 :bookmark:表示 :bookmark:注意力的矩阵形式
 - 2026-12-17 09:13&nbsp;&nbsp; [嵌入与距离度量](/0424_机器学习_表示_嵌入与距离度量)&nbsp;&nbsp; :bookmark:机器学习 :bookmark:表示 :bookmark:嵌入与距离度量
 - 2026-12-17 09:06&nbsp;&nbsp; [曲率](/0421_微积分_微分几何_曲率)&nbsp;&nbsp; :bookmark:微积分 :bookmark:微分几何 :bookmark:曲率
 - 2026-12-17 09:06&nbsp;&nbsp; [Delaunay 三角剖分](/0420_图论_计算几何_Delaunay三角剖分)&nbsp;&nbsp; :bookmark:图论 :bookmark:计算几何 :bookmark:Delaunay三角剖分
