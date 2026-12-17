@@ -4,6 +4,20 @@
 
 #### **Created**
 
+- 2026-12-17 09:14&nbsp;&nbsp; [知识蒸馏](/0438_机器学习_压缩_知识蒸馏)&nbsp;&nbsp; :bookmark:机器学习 :bookmark:压缩 :bookmark:知识蒸馏
+- 2026-12-17 09:14&nbsp;&nbsp; [剪枝与稀疏](/0437_机器学习_压缩_剪枝与稀疏)&nbsp;&nbsp; :bookmark:机器学习 :bookmark:压缩 :bookmark:剪枝与稀疏
+- 2026-12-17 09:13&nbsp;&nbsp; [低秩分解 LoRA](/0436_机器学习_压缩_低秩分解LoRA)&nbsp;&nbsp; :bookmark:机器学习 :bookmark:压缩 :bookmark:低秩分解LoRA
+- 2026-12-17 09:13&nbsp;&nbsp; [MMD](/0435_机器学习_分布距离_MMD)&nbsp;&nbsp; :bookmark:机器学习 :bookmark:分布距离 :bookmark:MMD
+- 2026-12-17 09:13&nbsp;&nbsp; [归一化流](/0434_机器学习_概率模型_归一化流)&nbsp;&nbsp; :bookmark:机器学习 :bookmark:概率模型 :bookmark:归一化流
+- 2026-12-17 09:13&nbsp;&nbsp; [扩散模型的数学](/0432_机器学习_概率模型_扩散模型的数学)&nbsp;&nbsp; :bookmark:机器学习 :bookmark:概率模型 :bookmark:扩散模型的数学
+- 2026-12-17 09:13&nbsp;&nbsp; [VAE](/0431_机器学习_概率模型_VAE)&nbsp;&nbsp; :bookmark:机器学习 :bookmark:概率模型 :bookmark:VAE
+- 2026-12-17 09:13&nbsp;&nbsp; [梯度消失与爆炸](/0430_机器学习_训练_梯度消失与爆炸)&nbsp;&nbsp; :bookmark:机器学习 :bookmark:训练 :bookmark:梯度消失与爆炸
+- 2026-12-17 09:13&nbsp;&nbsp; [归一化的数学](/0429_机器学习_训练_归一化的数学BNLN)&nbsp;&nbsp; :bookmark:机器学习 :bookmark:训练 :bookmark:归一化的数学BNLN
+- 2026-12-17 09:13&nbsp;&nbsp; [参数初始化 Xavier He](/0428_机器学习_训练_参数初始化XavierHe)&nbsp;&nbsp; :bookmark:机器学习 :bookmark:训练 :bookmark:参数初始化XavierHe
+- 2026-12-17 09:13&nbsp;&nbsp; [反向传播推导](/0427_机器学习_训练_反向传播推导)&nbsp;&nbsp; :bookmark:机器学习 :bookmark:训练 :bookmark:反向传播推导
+- 2026-12-17 09:13&nbsp;&nbsp; [位置编码](/0426_机器学习_表示_位置编码)&nbsp;&nbsp; :bookmark:机器学习 :bookmark:表示 :bookmark:位置编码
+- 2026-12-17 09:13&nbsp;&nbsp; [注意力的矩阵形式](/0425_机器学习_表示_注意力的矩阵形式)&nbsp;&nbsp; :bookmark:机器学习 :bookmark:表示 :bookmark:注意力的矩阵形式
+- 2026-12-17 09:13&nbsp;&nbsp; [嵌入与距离度量](/0424_机器学习_表示_嵌入与距离度量)&nbsp;&nbsp; :bookmark:机器学习 :bookmark:表示 :bookmark:嵌入与距离度量
 - 2026-12-17 09:06&nbsp;&nbsp; [黎曼度量](/0423_微积分_微分几何_黎曼度量)&nbsp;&nbsp; :bookmark:微积分 :bookmark:微分几何 :bookmark:黎曼度量
 - 2026-12-17 09:06&nbsp;&nbsp; [流形与切空间](/0422_微积分_微分几何_流形与切空间)&nbsp;&nbsp; :bookmark:微积分 :bookmark:微分几何 :bookmark:流形与切空间
 - 2026-12-17 09:06&nbsp;&nbsp; [曲率](/0421_微积分_微分几何_曲率)&nbsp;&nbsp; :bookmark:微积分 :bookmark:微分几何 :bookmark:曲率
@@ -427,6 +441,20 @@
 
 #### **Updated**
 
+- 2026-12-17 09:14&nbsp;&nbsp; [知识蒸馏](/0438_机器学习_压缩_知识蒸馏)&nbsp;&nbsp; :bookmark:机器学习 :bookmark:压缩 :bookmark:知识蒸馏
+- 2026-12-17 09:14&nbsp;&nbsp; [剪枝与稀疏](/0437_机器学习_压缩_剪枝与稀疏)&nbsp;&nbsp; :bookmark:机器学习 :bookmark:压缩 :bookmark:剪枝与稀疏
+- 2026-12-17 09:13&nbsp;&nbsp; [低秩分解 LoRA](/0436_机器学习_压缩_低秩分解LoRA)&nbsp;&nbsp; :bookmark:机器学习 :bookmark:压缩 :bookmark:低秩分解LoRA
+- 2026-12-17 09:13&nbsp;&nbsp; [MMD](/0435_机器学习_分布距离_MMD)&nbsp;&nbsp; :bookmark:机器学习 :bookmark:分布距离 :bookmark:MMD
+- 2026-12-17 09:13&nbsp;&nbsp; [归一化流](/0434_机器学习_概率模型_归一化流)&nbsp;&nbsp; :bookmark:机器学习 :bookmark:概率模型 :bookmark:归一化流
+- 2026-12-17 09:13&nbsp;&nbsp; [扩散模型的数学](/0432_机器学习_概率模型_扩散模型的数学)&nbsp;&nbsp; :bookmark:机器学习 :bookmark:概率模型 :bookmark:扩散模型的数学
+- 2026-12-17 09:13&nbsp;&nbsp; [VAE](/0431_机器学习_概率模型_VAE)&nbsp;&nbsp; :bookmark:机器学习 :bookmark:概率模型 :bookmark:VAE
+- 2026-12-17 09:13&nbsp;&nbsp; [梯度消失与爆炸](/0430_机器学习_训练_梯度消失与爆炸)&nbsp;&nbsp; :bookmark:机器学习 :bookmark:训练 :bookmark:梯度消失与爆炸
+- 2026-12-17 09:13&nbsp;&nbsp; [归一化的数学](/0429_机器学习_训练_归一化的数学BNLN)&nbsp;&nbsp; :bookmark:机器学习 :bookmark:训练 :bookmark:归一化的数学BNLN
+- 2026-12-17 09:13&nbsp;&nbsp; [参数初始化 Xavier He](/0428_机器学习_训练_参数初始化XavierHe)&nbsp;&nbsp; :bookmark:机器学习 :bookmark:训练 :bookmark:参数初始化XavierHe
+- 2026-12-17 09:13&nbsp;&nbsp; [反向传播推导](/0427_机器学习_训练_反向传播推导)&nbsp;&nbsp; :bookmark:机器学习 :bookmark:训练 :bookmark:反向传播推导
+- 2026-12-17 09:13&nbsp;&nbsp; [位置编码](/0426_机器学习_表示_位置编码)&nbsp;&nbsp; :bookmark:机器学习 :bookmark:表示 :bookmark:位置编码
+- 2026-12-17 09:13&nbsp;&nbsp; [注意力的矩阵形式](/0425_机器学习_表示_注意力的矩阵形式)&nbsp;&nbsp; :bookmark:机器学习 :bookmark:表示 :bookmark:注意力的矩阵形式
+- 2026-12-17 09:13&nbsp;&nbsp; [嵌入与距离度量](/0424_机器学习_表示_嵌入与距离度量)&nbsp;&nbsp; :bookmark:机器学习 :bookmark:表示 :bookmark:嵌入与距离度量
 - 2026-12-17 09:06&nbsp;&nbsp; [[Math RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/math/0161_RoadMap.md&base=https://junxnone.github.io/math/%23)](/0161_RoadMap)&nbsp;&nbsp; :bookmark:RoadMap
 - 2026-12-17 09:06&nbsp;&nbsp; [黎曼度量](/0423_微积分_微分几何_黎曼度量)&nbsp;&nbsp; :bookmark:微积分 :bookmark:微分几何 :bookmark:黎曼度量
 - 2026-12-17 09:06&nbsp;&nbsp; [流形与切空间](/0422_微积分_微分几何_流形与切空间)&nbsp;&nbsp; :bookmark:微积分 :bookmark:微分几何 :bookmark:流形与切空间

@@ -3439,6 +3439,132 @@
       "childLinks": []
     },
     {
+      "id": "math 机器学习 表示 嵌入与距离度量",
+      "group": 3,
+      "title": "嵌入与距离度量",
+      "url": "https://junxnone.github.io/math/#/0424_机器学习_表示_嵌入与距离度量",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 机器学习 表示 注意力的矩阵形式",
+      "group": 3,
+      "title": "注意力的矩阵形式",
+      "url": "https://junxnone.github.io/math/#/0425_机器学习_表示_注意力的矩阵形式",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 机器学习 表示 位置编码",
+      "group": 3,
+      "title": "位置编码",
+      "url": "https://junxnone.github.io/math/#/0426_机器学习_表示_位置编码",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 机器学习 训练 反向传播推导",
+      "group": 3,
+      "title": "反向传播推导",
+      "url": "https://junxnone.github.io/math/#/0427_机器学习_训练_反向传播推导",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 机器学习 训练 参数初始化XavierHe",
+      "group": 3,
+      "title": "参数初始化 Xavier He",
+      "url": "https://junxnone.github.io/math/#/0428_机器学习_训练_参数初始化XavierHe",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 机器学习 训练 归一化的数学BNLN",
+      "group": 3,
+      "title": "归一化的数学",
+      "url": "https://junxnone.github.io/math/#/0429_机器学习_训练_归一化的数学BNLN",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 机器学习 训练 梯度消失与爆炸",
+      "group": 3,
+      "title": "梯度消失与爆炸",
+      "url": "https://junxnone.github.io/math/#/0430_机器学习_训练_梯度消失与爆炸",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 机器学习 概率模型 VAE",
+      "group": 3,
+      "title": "VAE",
+      "url": "https://junxnone.github.io/math/#/0431_机器学习_概率模型_VAE",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 机器学习 概率模型 扩散模型的数学",
+      "group": 3,
+      "title": "扩散模型的数学",
+      "url": "https://junxnone.github.io/math/#/0432_机器学习_概率模型_扩散模型的数学",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 机器学习 概率模型 归一化流",
+      "group": 3,
+      "title": "归一化流",
+      "url": "https://junxnone.github.io/math/#/0434_机器学习_概率模型_归一化流",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 机器学习 分布距离 MMD",
+      "group": 3,
+      "title": "MMD",
+      "url": "https://junxnone.github.io/math/#/0435_机器学习_分布距离_MMD",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 机器学习 压缩 低秩分解LoRA",
+      "group": 3,
+      "title": "低秩分解 LoRA",
+      "url": "https://junxnone.github.io/math/#/0436_机器学习_压缩_低秩分解LoRA",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 机器学习 压缩 剪枝与稀疏",
+      "group": 3,
+      "title": "剪枝与稀疏",
+      "url": "https://junxnone.github.io/math/#/0437_机器学习_压缩_剪枝与稀疏",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "math 机器学习 压缩 知识蒸馏",
+      "group": 3,
+      "title": "知识蒸馏",
+      "url": "https://junxnone.github.io/math/#/0438_机器学习_压缩_知识蒸馏",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "math 线性代数 Matrix 矩阵分解 LU分解",
       "group": 4,
       "title": "LU分解",
