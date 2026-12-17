@@ -443,6 +443,7 @@
 
 #### **Updated**
 
+- 2026-12-17 09:43&nbsp;&nbsp; [本质矩阵与基础矩阵](/0413_线性代数_射影几何_本质矩阵与基础矩阵)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:射影几何 :bookmark:本质矩阵与基础矩阵
 - 2026-12-17 09:43&nbsp;&nbsp; [知识蒸馏](/0438_机器学习_压缩_知识蒸馏)&nbsp;&nbsp; :bookmark:机器学习 :bookmark:压缩 :bookmark:知识蒸馏
 - 2026-12-17 09:43&nbsp;&nbsp; [注意力的矩阵形式](/0425_机器学习_表示_注意力的矩阵形式)&nbsp;&nbsp; :bookmark:机器学习 :bookmark:表示 :bookmark:注意力的矩阵形式
 - 2026-12-17 09:43&nbsp;&nbsp; [光束法平差 BA](/0416_线性代数_射影几何_光束法平差BA)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:射影几何 :bookmark:光束法平差BA
@@ -470,7 +471,6 @@
 - 2026-12-17 09:27&nbsp;&nbsp; [流形与切空间](/0422_微积分_微分几何_流形与切空间)&nbsp;&nbsp; :bookmark:微积分 :bookmark:微分几何 :bookmark:流形与切空间
 - 2026-12-17 09:27&nbsp;&nbsp; [点云配准 ICP](/0418_图论_计算几何_点云配准ICP)&nbsp;&nbsp; :bookmark:图论 :bookmark:计算几何 :bookmark:点云配准ICP
 - 2026-12-17 09:27&nbsp;&nbsp; [三角化](/0415_线性代数_射影几何_三角化)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:射影几何 :bookmark:三角化
-- 2026-12-17 09:27&nbsp;&nbsp; [本质矩阵与基础矩阵](/0413_线性代数_射影几何_本质矩阵与基础矩阵)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:射影几何 :bookmark:本质矩阵与基础矩阵
 - 2026-12-17 09:27&nbsp;&nbsp; [轴角与罗德里格斯公式](/0405_线性代数_线性变换_轴角与罗德里格斯公式)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:线性变换 :bookmark:轴角与罗德里格斯公式
 - 2026-12-17 09:27&nbsp;&nbsp; [局部敏感哈希 LSH](/0392_离散数学_随机算法与哈希_局部敏感哈希LSH)&nbsp;&nbsp; :bookmark:离散数学 :bookmark:随机算法与哈希 :bookmark:局部敏感哈希LSH
 - 2026-12-17 09:27&nbsp;&nbsp; [有限域](/0388_离散数学_代数结构_有限域)&nbsp;&nbsp; :bookmark:离散数学 :bookmark:代数结构 :bookmark:有限域
