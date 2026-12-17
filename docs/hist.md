@@ -443,7 +443,11 @@
 
 #### **Updated**
 
+- 2026-12-17 09:42&nbsp;&nbsp; [单应矩阵](/0411_线性代数_射影几何_单应矩阵)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:射影几何 :bookmark:单应矩阵
+- 2026-12-17 09:42&nbsp;&nbsp; [镜头畸变](/0410_线性代数_射影几何_镜头畸变)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:射影几何 :bookmark:镜头畸变
+- 2026-12-17 09:42&nbsp;&nbsp; [相机内参与外参](/0409_线性代数_射影几何_相机内参与外参)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:射影几何 :bookmark:相机内参与外参
 - 2026-12-17 09:42&nbsp;&nbsp; [消息传递](/0402_图论_图神经网络基础_消息传递)&nbsp;&nbsp; :bookmark:图论 :bookmark:图神经网络基础 :bookmark:消息传递
+- 2026-12-17 09:42&nbsp;&nbsp; [并行归约](/0380_数值计算_并行归约)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:并行归约
 - 2026-12-17 09:42&nbsp;&nbsp; [有限差分法](/0375_数值计算_常微分方程数值解_有限差分法)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:常微分方程数值解 :bookmark:有限差分法
 - 2026-12-17 09:42&nbsp;&nbsp; [刚性方程](/0374_数值计算_常微分方程数值解_刚性方程)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:常微分方程数值解 :bookmark:刚性方程
 - 2026-12-17 09:42&nbsp;&nbsp; [蒙特卡洛积分](/0372_数值计算_数值微分与积分_蒙特卡洛积分)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:数值微分与积分 :bookmark:蒙特卡洛积分
@@ -523,9 +527,6 @@
 - 2026-12-17 09:06&nbsp;&nbsp; [IoU 与多边形求交](/0419_图论_计算几何_IoU与多边形求交)&nbsp;&nbsp; :bookmark:图论 :bookmark:计算几何 :bookmark:IoU与多边形求交
 - 2026-12-17 09:05&nbsp;&nbsp; [凸包](/0417_图论_计算几何_凸包)&nbsp;&nbsp; :bookmark:图论 :bookmark:计算几何 :bookmark:凸包
 - 2026-12-17 09:05&nbsp;&nbsp; [对极几何](/0412_线性代数_射影几何_对极几何)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:射影几何 :bookmark:对极几何
-- 2026-12-17 09:05&nbsp;&nbsp; [单应矩阵](/0411_线性代数_射影几何_单应矩阵)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:射影几何 :bookmark:单应矩阵
-- 2026-12-17 09:05&nbsp;&nbsp; [镜头畸变](/0410_线性代数_射影几何_镜头畸变)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:射影几何 :bookmark:镜头畸变
-- 2026-12-17 09:05&nbsp;&nbsp; [相机内参与外参](/0409_线性代数_射影几何_相机内参与外参)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:射影几何 :bookmark:相机内参与外参
 - 2026-12-17 09:05&nbsp;&nbsp; [针孔相机模型](/0408_线性代数_射影几何_针孔相机模型)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:射影几何 :bookmark:针孔相机模型
 - 2026-12-17 09:05&nbsp;&nbsp; [齐次坐标与无穷远点](/0407_线性代数_射影几何_齐次坐标与无穷远点)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:射影几何 :bookmark:齐次坐标与无穷远点
 - 2026-12-17 09:05&nbsp;&nbsp; [旋转插值 Slerp](/0406_线性代数_线性变换_旋转插值Slerp)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:线性变换 :bookmark:旋转插值Slerp
@@ -550,7 +551,6 @@
 - 2026-12-16 19:12&nbsp;&nbsp; [鸽巢原理](/0383_离散数学_组合计数_鸽巢原理)&nbsp;&nbsp; :bookmark:离散数学 :bookmark:组合计数 :bookmark:鸽巢原理
 - 2026-12-16 19:12&nbsp;&nbsp; [布尔代数](/0382_离散数学_命题逻辑_布尔代数)&nbsp;&nbsp; :bookmark:离散数学 :bookmark:命题逻辑 :bookmark:布尔代数
 - 2026-12-16 19:04&nbsp;&nbsp; [浮点结果的确定性](/0381_数值计算_浮点结果的确定性)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:浮点结果的确定性
-- 2026-12-16 19:04&nbsp;&nbsp; [并行归约](/0380_数值计算_并行归约)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:并行归约
 - 2026-12-16 19:04&nbsp;&nbsp; [稀疏矩阵存储 CSR CSC](/0379_数值计算_稀疏矩阵存储CSR与CSC)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:稀疏矩阵存储CSR与CSC
 - 2026-12-16 19:04&nbsp;&nbsp; [欧拉法与 Runge-Kutta](/0373_数值计算_常微分方程数值解_欧拉法与Runge_Kutta)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:常微分方程数值解 :bookmark:欧拉法与Runge :bookmark:Kutta
 - 2026-12-16 19:04&nbsp;&nbsp; [计算图与反向传播](/0371_数值计算_数值微分与积分_自动微分_计算图与反向传播)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:数值微分与积分 :bookmark:自动微分 :bookmark:计算图与反向传播
