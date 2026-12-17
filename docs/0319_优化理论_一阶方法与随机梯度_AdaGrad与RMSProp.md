@@ -2,7 +2,7 @@
 Title | 优化理论 一阶方法与随机梯度 AdaGrad与RMSProp
 -- | --
 Created @ | `2026-12-16T10:43:55Z`
-Updated @| `2026-12-16T10:43:55Z`
+Updated @| `2026-12-17T01:26:38Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/math/issues/319)
 
@@ -65,7 +65,7 @@ $$
 
 ## 与二阶方法的联系
 
-AdaGrad 的 $\mathrm{diag}(\sum\mathbf{g}\mathbf{g}^\top)$ 近似 Fisher 信息或 Gauss–Newton 矩阵的对角线（见 [Fisher 信息与 Cramer-Rao 界](0290_数理统计_点估计_Fisher信息与Cramer-Rao界.md)、[Gauss-Newton](0326_优化理论_二阶方法与拟牛顿_Gauss-Newton.md)）。Shampoo、K-FAC 等方法使用更完整的矩阵预条件，是 AdaGrad 的全矩阵推广。
+AdaGrad 的 $\mathrm{diag}(\sum\mathbf{g}\mathbf{g}^\top)$ 近似 Fisher 信息或 Gauss–Newton 矩阵的对角线（见 [Fisher 信息与 Cramer-Rao 界](0290_数理统计_点估计_Fisher信息与Cramer_Rao界.md)、[Gauss-Newton](0326_优化理论_二阶方法与拟牛顿_Gauss_Newton.md)）。Shampoo、K-FAC 等方法使用更完整的矩阵预条件，是 AdaGrad 的全矩阵推广。
 
 ## 应用
 
@@ -78,4 +78,5 @@ AdaGrad 的 $\mathrm{diag}(\sum\mathbf{g}\mathbf{g}^\top)$ 近似 Fisher 信息�
 - Duchi, Hazan & Singer (2011). Adaptive Subgradient Methods for Online Learning and Stochastic Optimization
 - Tieleman & Hinton (2012). Lecture 6.5 — RMSProp, COURSERA: Neural Networks for Machine Learning
 - [Stochastic gradient descent: AdaGrad, RMSProp - Wikipedia](https://en.wikipedia.org/wiki/Stochastic_gradient_descent#AdaGrad)
+
 
