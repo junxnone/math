@@ -2,7 +2,7 @@
 Title | 概率论 随机过程初步 布朗运动与伊藤积分 Langevin动力学
 -- | --
 Created @ | `2026-12-16T10:23:07Z`
-Updated @| `2026-12-16T10:23:07Z`
+Updated @| `2026-12-17T01:26:13Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/math/issues/280)
 
@@ -33,7 +33,7 @@ $$
 \partial_tp=\nabla\cdot\bigl(p\,\nabla U\bigr)+T\,\Delta p
 $$
 
-其中 $\Delta=\nabla^2$ 是拉普拉斯算子（见 [Fokker-Planck 方程](0281_概率论_随机过程初步_布朗运动与伊藤积分_Fokker-Planck方程.md)）。令 $\partial_tp=0$，得平稳解：
+其中 $\Delta=\nabla^2$ 是拉普拉斯算子（见 [Fokker-Planck 方程](0281_概率论_随机过程初步_布朗运动与伊藤积分_Fokker_Planck方程.md)）。令 $\partial_tp=0$，得平稳解：
 
 $$
 p_\infty(x)=\frac{1}{Z}\,e^{-U(x)/T},\qquad Z=\int e^{-U(x)/T}dx
@@ -85,4 +85,5 @@ $$
 - Welling & Teh (2011). Bayesian Learning via Stochastic Gradient Langevin Dynamics
 - Roberts & Tweedie (1996). Exponential convergence of Langevin distributions
 - [Langevin dynamics - Wikipedia](https://en.wikipedia.org/wiki/Langevin_dynamics)
+
 
