@@ -2,7 +2,7 @@
 Title | 线性代数 特征值与特征向量 Jordan标准形
 -- | --
 Created @ | `2026-12-16T10:03:44Z`
-Updated @| `2026-12-16T10:03:44Z`
+Updated @| `2026-12-17T01:26:00Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/math/issues/233)
 
@@ -45,7 +45,7 @@ $$
 (A-\lambda I)\mathbf{v}_1=\mathbf{0},\qquad(A-\lambda I)\mathbf{v}_2=\mathbf{v}_1,\qquad\dots,\qquad(A-\lambda I)\mathbf{v}_k=\mathbf{v}_{k-1}
 $$
 
-其中 $\mathbf{v}_1$ 是普通特征向量，$\mathbf{v}_2,\dots,\mathbf{v}_k$ 是广义特征向量。把这些向量按顺序作 $P$ 的列即可得到 Jordan 形。每个 $\mathbf{v}_j$ 满足 $(A-\lambda I)^j\mathbf{v}_j=0$（见 [秩-零化度定理](0225_线性代数_Matrix_秩_秩-零化度定理.md)）。
+其中 $\mathbf{v}_1$ 是普通特征向量，$\mathbf{v}_2,\dots,\mathbf{v}_k$ 是广义特征向量。把这些向量按顺序作 $P$ 的列即可得到 Jordan 形。每个 $\mathbf{v}_j$ 满足 $(A-\lambda I)^j\mathbf{v}_j=0$（见 [秩-零化度定理](0225_线性代数_Matrix_秩_秩_零化度定理.md)）。
 
 ## 幂与指数
 
@@ -71,4 +71,5 @@ Jordan 形对扰动极不稳定：任意小的扰动可以把一个 Jordan 块�
 
 - Horn & Johnson, *Matrix Analysis*, Chapter 3
 - [Jordan normal form - Wikipedia](https://en.wikipedia.org/wiki/Jordan_normal_form)
+
 
