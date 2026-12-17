@@ -3,7 +3,7 @@
 | Title     | 概率论 期望方差与矩 Jensen不等式                                |
 | --------- | --------------------------------------------------- |
 | Created @ | `2026-12-16T10:18:12Z`                              |
-| Updated @ | `2026-12-16T10:18:12Z`                              |
+| Updated @ | `2026-12-17T01:26:09Z`                              |
 | Labels    | \`\`                                                |
 | Edit @    | [here](https://github.com/junxnone/math/issues/270) |
 
@@ -52,7 +52,7 @@ $$
 | ------------------------------------------ | --------------------------------------------------------------------------------------------------------- |
 | $\\varphi(x)=x^2$                          | $(\\mathbb{E}X)^2\\le\\mathbb{E}\[X^2\]$，即 $\\mathrm{Var}(X)\\ge0$                                        |
 | $\\varphi(x)=e^x$                          | $e^{\\mathbb{E}X}\\le\\mathbb{E}\[e^X\]$（MGF 下界）                                                          |
-| $\\varphi(x)=-\\ln x$                      | $\\mathbb{E}\[\\ln X\]\\le\\ln\\mathbb{E}\[X\]$（AM-GM 不等式的概率形式，见 [不等式 AM-GM 柯西](0184_Math_不等式AM-GM柯西.md)） |
+| $\\varphi(x)=-\\ln x$                      | $\\mathbb{E}\[\\ln X\]\\le\\ln\\mathbb{E}\[X\]$（AM-GM 不等式的概率形式，见 [不等式 AM-GM 柯西](0184_Math_不等式AM_GM柯西.md)） |
 | $\\varphi(x)=\\lvert x\\rvert^p$（$p\\ge1$） | $\\lvert\\mathbb{E}X\\rvert^p\\le\\mathbb{E}\\lvert X\\rvert^p$（Lyapunov / 范数单调）                          |
 
 表中依次为所取的凸函数与结论。结论：许多经典不等式都是 Jensen 不等式的特殊情形。
