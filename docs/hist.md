@@ -427,6 +427,7 @@
 
 #### **Updated**
 
+- 2026-12-17 09:06&nbsp;&nbsp; [[Math RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/math/0161_RoadMap.md&base=https://junxnone.github.io/math/%23)](/0161_RoadMap)&nbsp;&nbsp; :bookmark:RoadMap
 - 2026-12-17 09:06&nbsp;&nbsp; [黎曼度量](/0423_微积分_微分几何_黎曼度量)&nbsp;&nbsp; :bookmark:微积分 :bookmark:微分几何 :bookmark:黎曼度量
 - 2026-12-17 09:06&nbsp;&nbsp; [流形与切空间](/0422_微积分_微分几何_流形与切空间)&nbsp;&nbsp; :bookmark:微积分 :bookmark:微分几何 :bookmark:流形与切空间
 - 2026-12-17 09:06&nbsp;&nbsp; [曲率](/0421_微积分_微分几何_曲率)&nbsp;&nbsp; :bookmark:微积分 :bookmark:微分几何 :bookmark:曲率
@@ -447,7 +448,6 @@
 - 2026-12-17 09:05&nbsp;&nbsp; [旋转插值 Slerp](/0406_线性代数_线性变换_旋转插值Slerp)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:线性变换 :bookmark:旋转插值Slerp
 - 2026-12-17 09:05&nbsp;&nbsp; [轴角与罗德里格斯公式](/0405_线性代数_线性变换_轴角与罗德里格斯公式)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:线性变换 :bookmark:轴角与罗德里格斯公式
 - 2026-12-17 09:05&nbsp;&nbsp; [欧拉角与万向锁](/0404_线性代数_线性变换_欧拉角与万向锁)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:线性变换 :bookmark:欧拉角与万向锁
-- 2026-12-16 19:19&nbsp;&nbsp; [[Math RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/math/0161_RoadMap.md&base=https://junxnone.github.io/math/%23)](/0161_RoadMap)&nbsp;&nbsp; :bookmark:RoadMap
 - 2026-12-16 19:18&nbsp;&nbsp; [图卷积 GCN](/0403_图论_图神经网络基础_图卷积GCN)&nbsp;&nbsp; :bookmark:图论 :bookmark:图神经网络基础 :bookmark:图卷积GCN
 - 2026-12-16 19:18&nbsp;&nbsp; [消息传递](/0402_图论_图神经网络基础_消息传递)&nbsp;&nbsp; :bookmark:图论 :bookmark:图神经网络基础 :bookmark:消息传递
 - 2026-12-16 19:18&nbsp;&nbsp; [谱聚类](/0401_图论_谱图论_谱聚类)&nbsp;&nbsp; :bookmark:图论 :bookmark:谱图论 :bookmark:谱聚类
