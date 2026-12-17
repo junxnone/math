@@ -2,7 +2,7 @@
 Title | 信号与傅里叶变换 离散傅里叶变换与FFT DCT
 -- | --
 Created @ | `2026-12-16T11:02:42Z`
-Updated @| `2026-12-16T11:02:42Z`
+Updated @| `2026-12-17T01:26:54Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/math/issues/345)
 
@@ -33,7 +33,7 @@ DCT 等价于对**偶对称延拓**后的信号做 DFT：把长度 $N$ 的信号
 
 ## 能量压缩特性
 
-对强相关的相邻样本（如自然图像）：DCT 近似 KLT（Karhunen–Loève 变换，即 PCA 的特征基）对一阶马尔可夫（AR(1)）过程的最优变换，且无需依赖数据（见 [PCA](0046_线性代数_PCA.md)、[AR MA ARIMA](0283_概率论_随机过程初步_AR-MA-ARIMA.md)）。大部分能量集中在少数低频 DCT 系数，丢弃小系数产生的误差平方等于被丢弃系数的平方和（Parseval）。
+对强相关的相邻样本（如自然图像）：DCT 近似 KLT（Karhunen–Loève 变换，即 PCA 的特征基）对一阶马尔可夫（AR(1)）过程的最优变换，且无需依赖数据（见 [PCA](0046_线性代数_PCA.md)、[AR MA ARIMA](0283_概率论_随机过程初步_AR_MA_ARIMA.md)）。大部分能量集中在少数低频 DCT 系数，丢弃小系数产生的误差平方等于被丢弃系数的平方和（Parseval）。
 
 ## 二维 DCT 与 JPEG
 
@@ -82,4 +82,5 @@ DCT 可以用 FFT 在 $O(N\log N)$ 内计算（把序列重排后做 $N$ 点复 
 - Ahmed, Natarajan & Rao (1974). Discrete Cosine Transform
 - Wallace, G. (1992). The JPEG Still Picture Compression Standard
 - [Discrete cosine transform - Wikipedia](https://en.wikipedia.org/wiki/Discrete_cosine_transform)
+
 
