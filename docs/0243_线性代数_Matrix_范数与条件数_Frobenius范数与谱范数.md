@@ -2,7 +2,7 @@
 Title | 线性代数 Matrix 范数与条件数 Frobenius范数与谱范数
 -- | --
 Created @ | `2026-12-16T10:11:01Z`
-Updated @| `2026-12-16T10:11:01Z`
+Updated @| `2026-12-17T01:26:05Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/math/issues/243)
 
@@ -52,7 +52,7 @@ $A=\begin{pmatrix}3&0\\4&0\end{pmatrix}$：奇异值 $5,0$，所以 $\lVert A\rV
 
 ## 应用
 
-- **低秩逼近**：截断 SVD 在这两种范数下都是最优的，误差分别是 $\sigma_{k+1}$ 与 $\sqrt{\sum_{i>k}\sigma_i^2}$（见 [低秩近似 Eckart-Young](0236_线性代数_Matrix_矩阵分解_低秩近似Eckart-Young.md)）
+- **低秩逼近**：截断 SVD 在这两种范数下都是最优的，误差分别是 $\sigma_{k+1}$ 与 $\sqrt{\sum_{i>k}\sigma_i^2}$（见 [低秩近似 Eckart-Young](0236_线性代数_Matrix_矩阵分解_低秩近似Eckart_Young.md)）
 - **权重衰减**：对 $\lVert W\rVert_F^2$ 惩罚（$L^2$ 正则）
 - **谱归一化**：把每层权重除以估计的 $\sigma_{\max}$（幂迭代），控制网络的 Lipschitz 常数，稳定 GAN 训练
 - **数值分析**：误差分析与条件数 $\kappa=\sigma_{\max}/\sigma_{\min}$
@@ -61,4 +61,5 @@ $A=\begin{pmatrix}3&0\\4&0\end{pmatrix}$：奇异值 $5,0$，所以 $\lVert A\rV
 
 - Horn & Johnson, *Matrix Analysis*, Chapter 5
 - [Matrix norm - Wikipedia](https://en.wikipedia.org/wiki/Matrix_norm)
+
 
