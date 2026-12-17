@@ -3,7 +3,7 @@
 | Title     | 数值计算 误差与浮点数 Kahan求和                                 |
 | --------- | --------------------------------------------------- |
 | Created @ | `2026-12-16T11:03:26Z`                              |
-| Updated @ | `2026-12-16T11:03:26Z`                              |
+| Updated @ | `2026-12-17T01:42:10Z`                              |
 | Labels    | \`\`                                                |
 | Edit @    | [here](https://github.com/junxnone/math/issues/359) |
 
@@ -78,7 +78,7 @@ x\_i\\rvert $$
   - **混合精度训练**：FP16/BF16 下累加长序列（如损失、梯度、BatchNorm 统计）会严重吞没小项，累加器必须用
     FP32（Tensor Core 也用 FP32 累加）
   - **大批量与长序列的求和**：softmax 分母、LayerNorm 的均值方差、注意力的归一化（见 [数值稳定的 softmax 与
-    log-sum-exp](0360_数值计算_误差与浮点数_数值稳定的softmax与log-sum-exp.md)）
+    log-sum-exp](0360_数值计算_误差与浮点数_数值稳定的softmax与log_sum_exp.md)）
   - **分布式训练**：all-reduce 的求和顺序不同，浮点结果不同（见 [并行归约](0380_数值计算_并行归约.md)）
   - 优化器中 $\\theta\\leftarrow\\theta-\\eta g$：当 $\\eta
     g\\ll\\theta$，更新被吞没；Kahan 式补偿的优化器（如 Kahan-summation
