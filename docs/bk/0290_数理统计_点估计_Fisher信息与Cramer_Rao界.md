@@ -3,7 +3,7 @@
 | Title     | 数理统计 点估计 Fisher信息与Cramer-Rao界                       |
 | --------- | --------------------------------------------------- |
 | Created @ | `2026-12-16T10:31:51Z`                              |
-| Updated @ | `2026-12-16T10:31:51Z`                              |
+| Updated @ | `2026-12-17T01:26:22Z`                              |
 | Labels    | \`\`                                                |
 | Edit @    | [here](https://github.com/junxnone/math/issues/290) |
 
@@ -53,7 +53,7 @@ $\\mathbb{E}\\hat\\theta=\\theta+b(\\theta)$：$\\mathrm{Var}(\\hat\\theta)\\ge\
 由柯西–施瓦茨不等式：$\\mathrm{Cov}(\\hat\\theta,s)^2\\le\\mathrm{Var}(\\hat\\theta)\\mathrm{Var}(s)$。而无偏性意味着
 $\\mathrm{Cov}(\\hat\\theta,s)=\\frac{d}{d\\theta}\\mathbb{E}\\hat\\theta=1$，所以
 $1\\le\\mathrm{Var}(\\hat\\theta),I\_n(\\theta)$（见 [不等式 AM-GM
-柯西](0184_Math_不等式AM-GM柯西.md)）。
+柯西](0184_Math_不等式AM_GM柯西.md)）。
 
 ## 例子
 
