@@ -2,7 +2,7 @@
 Title | 数值计算 误差与浮点数 在线softmax与Welford方差
 -- | --
 Created @ | `2026-12-16T11:03:33Z`
-Updated @| `2026-12-16T11:03:33Z`
+Updated @| `2026-12-17T01:42:15Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/math/issues/361)
 
@@ -43,7 +43,7 @@ $$
 
 ## 在线 softmax
 
-对一行分数 $s_1,\dots,s_n$ 计算 $\mathrm{softmax}(s)_i=\frac{e^{s_i-m}}{\ell}$，$m=\max s_i$，$\ell=\sum_je^{s_j-m}$。稳定版需要先扫描一遍找最大值（见 [数值稳定的 softmax 与 log-sum-exp](0360_数值计算_误差与浮点数_数值稳定的softmax与log-sum-exp.md)）。**在线版本**一次扫描就同时维护运行最大值 $m_k$ 与归一化因子 $\ell_k$：
+对一行分数 $s_1,\dots,s_n$ 计算 $\mathrm{softmax}(s)_i=\frac{e^{s_i-m}}{\ell}$，$m=\max s_i$，$\ell=\sum_je^{s_j-m}$。稳定版需要先扫描一遍找最大值（见 [数值稳定的 softmax 与 log-sum-exp](0360_数值计算_误差与浮点数_数值稳定的softmax与log_sum_exp.md)）。**在线版本**一次扫描就同时维护运行最大值 $m_k$ 与归一化因子 $\ell_k$：
 
 $$
 m_k=\max(m_{k-1},s_k),\qquad\ell_k=\ell_{k-1}\,e^{m_{k-1}-m_k}+e^{s_k-m_k}
@@ -87,4 +87,5 @@ $$
 - Milakov & Gimelshein (2018). Online normalizer calculation for softmax
 - Dao et al. (2022). FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness
 - [Algorithms for calculating variance - Wikipedia](https://en.wikipedia.org/wiki/Algorithms_for_calculating_variance)
+
 

@@ -3,7 +3,7 @@
 | Title     | 数值计算 误差与浮点数 在线softmax与Welford方差                     |
 | --------- | --------------------------------------------------- |
 | Created @ | `2026-12-16T11:03:33Z`                              |
-| Updated @ | `2026-12-16T11:03:33Z`                              |
+| Updated @ | `2026-12-17T01:42:15Z`                              |
 | Labels    | \`\`                                                |
 | Edit @    | [here](https://github.com/junxnone/math/issues/361) |
 
@@ -65,7 +65,7 @@ $\\mu=5$，$M=32$，$\\sigma^2=\\frac{32}{8}=4$ ✓。
 对一行分数 $s\_1,\\dots,s\_n$ 计算
 $\\mathrm{softmax}(s)\_i=\\frac{e^{s\_i-m}}{\\ell}$，$m=\\max
 s\_i$，$\\ell=\\sum\_je^{s\_j-m}$。稳定版需要先扫描一遍找最大值（见 [数值稳定的 softmax 与
-log-sum-exp](0360_数值计算_误差与浮点数_数值稳定的softmax与log-sum-exp.md)）。**在线版本**一次扫描就同时维护运行最大值
+log-sum-exp](0360_数值计算_误差与浮点数_数值稳定的softmax与log_sum_exp.md)）。**在线版本**一次扫描就同时维护运行最大值
 $m\_k$ 与归一化因子 $\\ell\_k$：
 
 $$
