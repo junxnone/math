@@ -2,7 +2,7 @@
 Title | 数值计算 线性方程组的数值解法 Krylov子空间方法
 -- | --
 Created @ | `2026-12-16T11:03:43Z`
-Updated @| `2026-12-16T11:03:43Z`
+Updated @| `2026-12-17T01:27:03Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/math/issues/364)
 
@@ -27,7 +27,7 @@ $$
 AQ_k=Q_{k+1}\tilde H_k,\qquad H_k=Q_k^\top AQ_k\in\mathbb{R}^{k\times k}
 $$
 
-其中 $\tilde H_k\in\mathbb{R}^{(k+1)\times k}$ 是 $H_k$ 加一行 $h_{k+1,k}\mathbf{e}_k^\top$。每步：$\mathbf{w}=A\mathbf{q}_j$，对前面的 $\mathbf{q}_i$ 正交化 $h_{ij}=\mathbf{q}_i^\top\mathbf{w}$，$\mathbf{w}\leftarrow\mathbf{w}-h_{ij}\mathbf{q}_i$，$h_{j+1,j}=\lVert\mathbf{w}\rVert$，$\mathbf{q}_{j+1}=\mathbf{w}/h_{j+1,j}$（见 [格拉姆-施密特正交化](0219_线性代数_向量空间_格拉姆-施密特正交化.md)）。$H_k$ 是 $A$ 在子空间上的投影（压缩）。**对称 $A$ 时 $H_k$ 变为三对角矩阵 $T_k$**，正交化只需与前两个向量做三项递推——这就是 Lanczos 过程（见 [Lanczos 方法](0377_数值计算_特征值数值算法_Lanczos方法.md)）。
+其中 $\tilde H_k\in\mathbb{R}^{(k+1)\times k}$ 是 $H_k$ 加一行 $h_{k+1,k}\mathbf{e}_k^\top$。每步：$\mathbf{w}=A\mathbf{q}_j$，对前面的 $\mathbf{q}_i$ 正交化 $h_{ij}=\mathbf{q}_i^\top\mathbf{w}$，$\mathbf{w}\leftarrow\mathbf{w}-h_{ij}\mathbf{q}_i$，$h_{j+1,j}=\lVert\mathbf{w}\rVert$，$\mathbf{q}_{j+1}=\mathbf{w}/h_{j+1,j}$（见 [格拉姆-施密特正交化](0219_线性代数_向量空间_格拉姆_施密特正交化.md)）。$H_k$ 是 $A$ 在子空间上的投影（压缩）。**对称 $A$ 时 $H_k$ 变为三对角矩阵 $T_k$**，正交化只需与前两个向量做三项递推——这就是 Lanczos 过程（见 [Lanczos 方法](0377_数值计算_特征值数值算法_Lanczos方法.md)）。
 
 ## 线性方程组：投影准则
 
@@ -75,4 +75,5 @@ $$
 - Saad, *Iterative Methods for Sparse Linear Systems*, Chapters 6–7
 - Trefethen & Bau, *Numerical Linear Algebra*, Lectures 32–35
 - [Krylov subspace - Wikipedia](https://en.wikipedia.org/wiki/Krylov_subspace)
+
 

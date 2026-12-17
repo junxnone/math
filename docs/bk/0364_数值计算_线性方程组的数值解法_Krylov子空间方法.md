@@ -3,7 +3,7 @@
 | Title     | 数值计算 线性方程组的数值解法 Krylov子空间方法                         |
 | --------- | --------------------------------------------------- |
 | Created @ | `2026-12-16T11:03:43Z`                              |
-| Updated @ | `2026-12-16T11:03:43Z`                              |
+| Updated @ | `2026-12-17T01:27:03Z`                              |
 | Labels    | \`\`                                                |
 | Edit @    | [here](https://github.com/junxnone/math/issues/364) |
 
@@ -42,7 +42,7 @@ AQ\_k\\in\\mathbb{R}^{k\\times k} $$
 $h\_{k+1,k}\\mathbf{e}*k^\\top$。每步：$\\mathbf{w}=A\\mathbf{q}*j$，对前面的
 $\\mathbf{q}*i$ 正交化
 $h*{ij}=\\mathbf{q}*i^\\top\\mathbf{w}$，$\\mathbf{w}\\leftarrow\\mathbf{w}-h*{ij}\\mathbf{q}*i$，$h*{j+1,j}=\\lVert\\mathbf{w}\\rVert$，$\\mathbf{q}*{j+1}=\\mathbf{w}/h*{j+1,j}$（见
-[格拉姆-施密特正交化](0219_线性代数_向量空间_格拉姆-施密特正交化.md)）。$H\_k$ 是 $A$
+[格拉姆-施密特正交化](0219_线性代数_向量空间_格拉姆_施密特正交化.md)）。$H\_k$ 是 $A$
 在子空间上的投影（压缩）。**对称 $A$ 时 $H\_k$ 变为三对角矩阵
 $T\_k$**，正交化只需与前两个向量做三项递推——这就是 Lanczos 过程（见 [Lanczos
 方法](0377_数值计算_特征值数值算法_Lanczos方法.md)）。
