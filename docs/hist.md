@@ -443,6 +443,22 @@
 
 #### **Updated**
 
+- 2026-12-17 09:27&nbsp;&nbsp; [剪枝与稀疏](/0437_机器学习_压缩_剪枝与稀疏)&nbsp;&nbsp; :bookmark:机器学习 :bookmark:压缩 :bookmark:剪枝与稀疏
+- 2026-12-17 09:27&nbsp;&nbsp; [低秩分解 LoRA](/0436_机器学习_压缩_低秩分解LoRA)&nbsp;&nbsp; :bookmark:机器学习 :bookmark:压缩 :bookmark:低秩分解LoRA
+- 2026-12-17 09:27&nbsp;&nbsp; [分数匹配](/0433_机器学习_概率模型_分数匹配)&nbsp;&nbsp; :bookmark:机器学习 :bookmark:概率模型 :bookmark:分数匹配
+- 2026-12-17 09:27&nbsp;&nbsp; [扩散模型的数学](/0432_机器学习_概率模型_扩散模型的数学)&nbsp;&nbsp; :bookmark:机器学习 :bookmark:概率模型 :bookmark:扩散模型的数学
+- 2026-12-17 09:27&nbsp;&nbsp; [黎曼度量](/0423_微积分_微分几何_黎曼度量)&nbsp;&nbsp; :bookmark:微积分 :bookmark:微分几何 :bookmark:黎曼度量
+- 2026-12-17 09:27&nbsp;&nbsp; [流形与切空间](/0422_微积分_微分几何_流形与切空间)&nbsp;&nbsp; :bookmark:微积分 :bookmark:微分几何 :bookmark:流形与切空间
+- 2026-12-17 09:27&nbsp;&nbsp; [点云配准 ICP](/0418_图论_计算几何_点云配准ICP)&nbsp;&nbsp; :bookmark:图论 :bookmark:计算几何 :bookmark:点云配准ICP
+- 2026-12-17 09:27&nbsp;&nbsp; [光束法平差 BA](/0416_线性代数_射影几何_光束法平差BA)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:射影几何 :bookmark:光束法平差BA
+- 2026-12-17 09:27&nbsp;&nbsp; [三角化](/0415_线性代数_射影几何_三角化)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:射影几何 :bookmark:三角化
+- 2026-12-17 09:27&nbsp;&nbsp; [PnP](/0414_线性代数_射影几何_PnP)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:射影几何 :bookmark:PnP
+- 2026-12-17 09:27&nbsp;&nbsp; [本质矩阵与基础矩阵](/0413_线性代数_射影几何_本质矩阵与基础矩阵)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:射影几何 :bookmark:本质矩阵与基础矩阵
+- 2026-12-17 09:27&nbsp;&nbsp; [轴角与罗德里格斯公式](/0405_线性代数_线性变换_轴角与罗德里格斯公式)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:线性变换 :bookmark:轴角与罗德里格斯公式
+- 2026-12-17 09:27&nbsp;&nbsp; [局部敏感哈希 LSH](/0392_离散数学_随机算法与哈希_局部敏感哈希LSH)&nbsp;&nbsp; :bookmark:离散数学 :bookmark:随机算法与哈希 :bookmark:局部敏感哈希LSH
+- 2026-12-17 09:27&nbsp;&nbsp; [有限域](/0388_离散数学_代数结构_有限域)&nbsp;&nbsp; :bookmark:离散数学 :bookmark:代数结构 :bookmark:有限域
+- 2026-12-17 09:27&nbsp;&nbsp; [算法复杂度](/0378_数值计算_算法复杂度)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:算法复杂度
+- 2026-12-17 09:27&nbsp;&nbsp; [Lanczos 方法](/0377_数值计算_特征值数值算法_Lanczos方法)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:特征值数值算法 :bookmark:Lanczos方法
 - 2026-12-17 09:27&nbsp;&nbsp; [QR 算法](/0376_数值计算_特征值数值算法_QR算法)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:特征值数值算法 :bookmark:QR算法
 - 2026-12-17 09:27&nbsp;&nbsp; [预条件](/0365_数值计算_线性方程组的数值解法_预条件)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:线性方程组的数值解法 :bookmark:预条件
 - 2026-12-17 09:27&nbsp;&nbsp; [Krylov 子空间方法](/0364_数值计算_线性方程组的数值解法_Krylov子空间方法)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:线性方程组的数值解法 :bookmark:Krylov子空间方法
@@ -485,12 +501,8 @@
 - 2026-12-17 09:25&nbsp;&nbsp; [基与维数](/0215_线性代数_向量空间_基与维数)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:向量空间 :bookmark:基与维数
 - 2026-12-17 09:25&nbsp;&nbsp; [[Math RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/math/0161_RoadMap.md&base=https://junxnone.github.io/math/%23)](/0161_RoadMap)&nbsp;&nbsp; :bookmark:RoadMap
 - 2026-12-17 09:14&nbsp;&nbsp; [知识蒸馏](/0438_机器学习_压缩_知识蒸馏)&nbsp;&nbsp; :bookmark:机器学习 :bookmark:压缩 :bookmark:知识蒸馏
-- 2026-12-17 09:14&nbsp;&nbsp; [剪枝与稀疏](/0437_机器学习_压缩_剪枝与稀疏)&nbsp;&nbsp; :bookmark:机器学习 :bookmark:压缩 :bookmark:剪枝与稀疏
-- 2026-12-17 09:13&nbsp;&nbsp; [低秩分解 LoRA](/0436_机器学习_压缩_低秩分解LoRA)&nbsp;&nbsp; :bookmark:机器学习 :bookmark:压缩 :bookmark:低秩分解LoRA
 - 2026-12-17 09:13&nbsp;&nbsp; [MMD](/0435_机器学习_分布距离_MMD)&nbsp;&nbsp; :bookmark:机器学习 :bookmark:分布距离 :bookmark:MMD
 - 2026-12-17 09:13&nbsp;&nbsp; [归一化流](/0434_机器学习_概率模型_归一化流)&nbsp;&nbsp; :bookmark:机器学习 :bookmark:概率模型 :bookmark:归一化流
-- 2026-12-17 09:13&nbsp;&nbsp; [分数匹配](/0433_机器学习_概率模型_分数匹配)&nbsp;&nbsp; :bookmark:机器学习 :bookmark:概率模型 :bookmark:分数匹配
-- 2026-12-17 09:13&nbsp;&nbsp; [扩散模型的数学](/0432_机器学习_概率模型_扩散模型的数学)&nbsp;&nbsp; :bookmark:机器学习 :bookmark:概率模型 :bookmark:扩散模型的数学
 - 2026-12-17 09:13&nbsp;&nbsp; [VAE](/0431_机器学习_概率模型_VAE)&nbsp;&nbsp; :bookmark:机器学习 :bookmark:概率模型 :bookmark:VAE
 - 2026-12-17 09:13&nbsp;&nbsp; [梯度消失与爆炸](/0430_机器学习_训练_梯度消失与爆炸)&nbsp;&nbsp; :bookmark:机器学习 :bookmark:训练 :bookmark:梯度消失与爆炸
 - 2026-12-17 09:13&nbsp;&nbsp; [归一化的数学](/0429_机器学习_训练_归一化的数学BNLN)&nbsp;&nbsp; :bookmark:机器学习 :bookmark:训练 :bookmark:归一化的数学BNLN
@@ -499,17 +511,10 @@
 - 2026-12-17 09:13&nbsp;&nbsp; [位置编码](/0426_机器学习_表示_位置编码)&nbsp;&nbsp; :bookmark:机器学习 :bookmark:表示 :bookmark:位置编码
 - 2026-12-17 09:13&nbsp;&nbsp; [注意力的矩阵形式](/0425_机器学习_表示_注意力的矩阵形式)&nbsp;&nbsp; :bookmark:机器学习 :bookmark:表示 :bookmark:注意力的矩阵形式
 - 2026-12-17 09:13&nbsp;&nbsp; [嵌入与距离度量](/0424_机器学习_表示_嵌入与距离度量)&nbsp;&nbsp; :bookmark:机器学习 :bookmark:表示 :bookmark:嵌入与距离度量
-- 2026-12-17 09:06&nbsp;&nbsp; [黎曼度量](/0423_微积分_微分几何_黎曼度量)&nbsp;&nbsp; :bookmark:微积分 :bookmark:微分几何 :bookmark:黎曼度量
-- 2026-12-17 09:06&nbsp;&nbsp; [流形与切空间](/0422_微积分_微分几何_流形与切空间)&nbsp;&nbsp; :bookmark:微积分 :bookmark:微分几何 :bookmark:流形与切空间
 - 2026-12-17 09:06&nbsp;&nbsp; [曲率](/0421_微积分_微分几何_曲率)&nbsp;&nbsp; :bookmark:微积分 :bookmark:微分几何 :bookmark:曲率
 - 2026-12-17 09:06&nbsp;&nbsp; [Delaunay 三角剖分](/0420_图论_计算几何_Delaunay三角剖分)&nbsp;&nbsp; :bookmark:图论 :bookmark:计算几何 :bookmark:Delaunay三角剖分
 - 2026-12-17 09:06&nbsp;&nbsp; [IoU 与多边形求交](/0419_图论_计算几何_IoU与多边形求交)&nbsp;&nbsp; :bookmark:图论 :bookmark:计算几何 :bookmark:IoU与多边形求交
-- 2026-12-17 09:06&nbsp;&nbsp; [点云配准 ICP](/0418_图论_计算几何_点云配准ICP)&nbsp;&nbsp; :bookmark:图论 :bookmark:计算几何 :bookmark:点云配准ICP
 - 2026-12-17 09:05&nbsp;&nbsp; [凸包](/0417_图论_计算几何_凸包)&nbsp;&nbsp; :bookmark:图论 :bookmark:计算几何 :bookmark:凸包
-- 2026-12-17 09:05&nbsp;&nbsp; [光束法平差 BA](/0416_线性代数_射影几何_光束法平差BA)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:射影几何 :bookmark:光束法平差BA
-- 2026-12-17 09:05&nbsp;&nbsp; [三角化](/0415_线性代数_射影几何_三角化)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:射影几何 :bookmark:三角化
-- 2026-12-17 09:05&nbsp;&nbsp; [PnP](/0414_线性代数_射影几何_PnP)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:射影几何 :bookmark:PnP
-- 2026-12-17 09:05&nbsp;&nbsp; [本质矩阵与基础矩阵](/0413_线性代数_射影几何_本质矩阵与基础矩阵)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:射影几何 :bookmark:本质矩阵与基础矩阵
 - 2026-12-17 09:05&nbsp;&nbsp; [对极几何](/0412_线性代数_射影几何_对极几何)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:射影几何 :bookmark:对极几何
 - 2026-12-17 09:05&nbsp;&nbsp; [单应矩阵](/0411_线性代数_射影几何_单应矩阵)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:射影几何 :bookmark:单应矩阵
 - 2026-12-17 09:05&nbsp;&nbsp; [镜头畸变](/0410_线性代数_射影几何_镜头畸变)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:射影几何 :bookmark:镜头畸变
@@ -517,7 +522,6 @@
 - 2026-12-17 09:05&nbsp;&nbsp; [针孔相机模型](/0408_线性代数_射影几何_针孔相机模型)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:射影几何 :bookmark:针孔相机模型
 - 2026-12-17 09:05&nbsp;&nbsp; [齐次坐标与无穷远点](/0407_线性代数_射影几何_齐次坐标与无穷远点)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:射影几何 :bookmark:齐次坐标与无穷远点
 - 2026-12-17 09:05&nbsp;&nbsp; [旋转插值 Slerp](/0406_线性代数_线性变换_旋转插值Slerp)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:线性变换 :bookmark:旋转插值Slerp
-- 2026-12-17 09:05&nbsp;&nbsp; [轴角与罗德里格斯公式](/0405_线性代数_线性变换_轴角与罗德里格斯公式)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:线性变换 :bookmark:轴角与罗德里格斯公式
 - 2026-12-17 09:05&nbsp;&nbsp; [欧拉角与万向锁](/0404_线性代数_线性变换_欧拉角与万向锁)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:线性变换 :bookmark:欧拉角与万向锁
 - 2026-12-16 19:18&nbsp;&nbsp; [图卷积 GCN](/0403_图论_图神经网络基础_图卷积GCN)&nbsp;&nbsp; :bookmark:图论 :bookmark:图神经网络基础 :bookmark:图卷积GCN
 - 2026-12-16 19:18&nbsp;&nbsp; [消息传递](/0402_图论_图神经网络基础_消息传递)&nbsp;&nbsp; :bookmark:图论 :bookmark:图神经网络基础 :bookmark:消息传递
@@ -530,11 +534,9 @@
 - 2026-12-16 19:18&nbsp;&nbsp; [KD 树](/0395_图论_树_KD树)&nbsp;&nbsp; :bookmark:图论 :bookmark:树 :bookmark:KD树
 - 2026-12-16 19:18&nbsp;&nbsp; [有向无环图 DAG](/0394_图论_图的表示与遍历_有向无环图DAG)&nbsp;&nbsp; :bookmark:图论 :bookmark:图的表示与遍历 :bookmark:有向无环图DAG
 - 2026-12-16 19:18&nbsp;&nbsp; [拓扑排序](/0393_图论_图的表示与遍历_拓扑排序)&nbsp;&nbsp; :bookmark:图论 :bookmark:图的表示与遍历 :bookmark:拓扑排序
-- 2026-12-16 19:12&nbsp;&nbsp; [局部敏感哈希 LSH](/0392_离散数学_随机算法与哈希_局部敏感哈希LSH)&nbsp;&nbsp; :bookmark:离散数学 :bookmark:随机算法与哈希 :bookmark:局部敏感哈希LSH
 - 2026-12-16 19:12&nbsp;&nbsp; [均摊分析](/0391_离散数学_均摊分析)&nbsp;&nbsp; :bookmark:离散数学 :bookmark:均摊分析
 - 2026-12-16 19:12&nbsp;&nbsp; [主定理](/0390_离散数学_递推与生成函数_主定理)&nbsp;&nbsp; :bookmark:离散数学 :bookmark:递推与生成函数 :bookmark:主定理
 - 2026-12-16 19:12&nbsp;&nbsp; [复杂度分析与大 O](/0389_离散数学_复杂度分析与大O)&nbsp;&nbsp; :bookmark:离散数学 :bookmark:复杂度分析与大O
-- 2026-12-16 19:12&nbsp;&nbsp; [有限域](/0388_离散数学_代数结构_有限域)&nbsp;&nbsp; :bookmark:离散数学 :bookmark:代数结构 :bookmark:有限域
 - 2026-12-16 19:12&nbsp;&nbsp; [群 环 域](/0387_离散数学_代数结构_群环域)&nbsp;&nbsp; :bookmark:离散数学 :bookmark:代数结构 :bookmark:群环域
 - 2026-12-16 19:12&nbsp;&nbsp; [模运算](/0386_离散数学_数论基础_模运算)&nbsp;&nbsp; :bookmark:离散数学 :bookmark:数论基础 :bookmark:模运算
 - 2026-12-16 19:12&nbsp;&nbsp; [卡特兰数](/0385_离散数学_组合计数_卡特兰数)&nbsp;&nbsp; :bookmark:离散数学 :bookmark:组合计数 :bookmark:卡特兰数
@@ -544,8 +546,6 @@
 - 2026-12-16 19:04&nbsp;&nbsp; [浮点结果的确定性](/0381_数值计算_浮点结果的确定性)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:浮点结果的确定性
 - 2026-12-16 19:04&nbsp;&nbsp; [并行归约](/0380_数值计算_并行归约)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:并行归约
 - 2026-12-16 19:04&nbsp;&nbsp; [稀疏矩阵存储 CSR CSC](/0379_数值计算_稀疏矩阵存储CSR与CSC)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:稀疏矩阵存储CSR与CSC
-- 2026-12-16 19:04&nbsp;&nbsp; [算法复杂度](/0378_数值计算_算法复杂度)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:算法复杂度
-- 2026-12-16 19:04&nbsp;&nbsp; [Lanczos 方法](/0377_数值计算_特征值数值算法_Lanczos方法)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:特征值数值算法 :bookmark:Lanczos方法
 - 2026-12-16 19:04&nbsp;&nbsp; [有限差分法](/0375_数值计算_常微分方程数值解_有限差分法)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:常微分方程数值解 :bookmark:有限差分法
 - 2026-12-16 19:04&nbsp;&nbsp; [刚性方程](/0374_数值计算_常微分方程数值解_刚性方程)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:常微分方程数值解 :bookmark:刚性方程
 - 2026-12-16 19:04&nbsp;&nbsp; [欧拉法与 Runge-Kutta](/0373_数值计算_常微分方程数值解_欧拉法与Runge_Kutta)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:常微分方程数值解 :bookmark:欧拉法与Runge :bookmark:Kutta
