@@ -2,7 +2,7 @@
 Title | 信号与傅里叶变换 滤波器 FIR与IIR
 -- | --
 Created @ | `2026-12-16T11:02:58Z`
-Updated @| `2026-12-17T01:16:45Z`
+Updated @| `2026-12-17T01:26:56Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/math/issues/350)
 
@@ -82,12 +82,13 @@ IIR 非线性相位。离线处理时可用 `filtfilt`：先正向滤一遍，�
 - 音频均衡、降噪、去直流（一阶高通 IIR）；传感器信号平滑；心电/脑电的带通滤波
 - 通信：匹配滤波器、脉冲成形（升余弦 FIR）、信道均衡
 - 图像：FIR 即空间滤波核（高斯、Sobel、拉普拉斯，见 [高斯滤波器](0021_信号与傅里叶变换_滤波器_高斯滤波器进阶.md)）
-- 时间序列模型：ARMA 就是白噪声通过 IIR 滤波（见 [AR MA ARIMA](0283_概率论_随机过程初步_AR-MA-ARIMA.md)）
+- 时间序列模型：ARMA 就是白噪声通过 IIR 滤波（见 [AR MA ARIMA](0283_概率论_随机过程初步_AR_MA_ARIMA.md)）
 
 ## Reference
 
 - Oppenheim & Schafer, *Discrete-Time Signal Processing*, Chapters 5–7
 - [Finite impulse response - Wikipedia](https://en.wikipedia.org/wiki/Finite_impulse_response)
 - [Infinite impulse response - Wikipedia](https://en.wikipedia.org/wiki/Infinite_impulse_response)
+
 
 
