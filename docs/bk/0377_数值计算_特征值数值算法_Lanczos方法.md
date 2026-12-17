@@ -3,7 +3,7 @@
 | Title     | 数值计算 特征值数值算法 Lanczos方法                              |
 | --------- | --------------------------------------------------- |
 | Created @ | `2026-12-16T11:04:25Z`                              |
-| Updated @ | `2026-12-16T11:04:25Z`                              |
+| Updated @ | `2026-12-17T01:27:09Z`                              |
 | Labels    | \`\`                                                |
 | Edit @    | [here](https://github.com/junxnone/math/issues/377) |
 
@@ -26,7 +26,7 @@ $$
 
 其中 $\\alpha\_j,\\beta\_j$ 是递推系数。由于 $A$ 对称，$\\mathbf{q}\_{j+1}$
 只需要与前两个向量正交（其余自动正交），每步一次矩阵–向量乘、两个内积、少量向量运算，存储 3
-个向量（见 [格拉姆-施密特正交化](0219_线性代数_向量空间_格拉姆-施密特正交化.md)）。结果：
+个向量（见 [格拉姆-施密特正交化](0219_线性代数_向量空间_格拉姆_施密特正交化.md)）。结果：
 
 $$ AQ\_k=Q\_kT\_k+\\beta\_k\\mathbf{q}*{k+1}\\mathbf{e}*k^\\top,\\qquad
 T\_k=\\begin{pmatrix}\\alpha\_1&\\beta\_1&&\\\\beta\_1&\\alpha\_2&\\ddots&\\&\\ddots&\\ddots&\\beta*{k-1}\\&&\\beta*{k-1}&\\alpha\_k\\end{pmatrix}

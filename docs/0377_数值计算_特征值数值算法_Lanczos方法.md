@@ -2,7 +2,7 @@
 Title | 数值计算 特征值数值算法 Lanczos方法
 -- | --
 Created @ | `2026-12-16T11:04:25Z`
-Updated @| `2026-12-16T11:04:25Z`
+Updated @| `2026-12-17T01:27:09Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/math/issues/377)
 
@@ -19,7 +19,7 @@ $$
 \mathbf{w}_j=A\mathbf{q}_j-\beta_{j-1}\mathbf{q}_{j-1},\quad\alpha_j=\mathbf{q}_j^\top\mathbf{w}_j,\quad\mathbf{w}_j\leftarrow\mathbf{w}_j-\alpha_j\mathbf{q}_j,\quad\beta_j=\lVert\mathbf{w}_j\rVert,\quad\mathbf{q}_{j+1}=\frac{\mathbf{w}_j}{\beta_j}
 $$
 
-其中 $\alpha_j,\beta_j$ 是递推系数。由于 $A$ 对称，$\mathbf{q}_{j+1}$ 只需要与前两个向量正交（其余自动正交），每步一次矩阵–向量乘、两个内积、少量向量运算，存储 3 个向量（见 [格拉姆-施密特正交化](0219_线性代数_向量空间_格拉姆-施密特正交化.md)）。结果：
+其中 $\alpha_j,\beta_j$ 是递推系数。由于 $A$ 对称，$\mathbf{q}_{j+1}$ 只需要与前两个向量正交（其余自动正交），每步一次矩阵–向量乘、两个内积、少量向量运算，存储 3 个向量（见 [格拉姆-施密特正交化](0219_线性代数_向量空间_格拉姆_施密特正交化.md)）。结果：
 
 $$
 AQ_k=Q_kT_k+\beta_k\mathbf{q}_{k+1}\mathbf{e}_k^\top,\qquad T_k=\begin{pmatrix}\alpha_1&\beta_1&&\\\beta_1&\alpha_2&\ddots&\\&\ddots&\ddots&\beta_{k-1}\\&&\beta_{k-1}&\alpha_k\end{pmatrix}
@@ -89,4 +89,5 @@ $n=10^6$ 的稀疏对称矩阵（图拉普拉斯），要最小的 6 个特征�
 - Parlett, *The Symmetric Eigenvalue Problem*, Chapter 13
 - Saad, *Numerical Methods for Large Eigenvalue Problems*
 - [Lanczos algorithm - Wikipedia](https://en.wikipedia.org/wiki/Lanczos_algorithm)
+
 
