@@ -443,8 +443,31 @@
 
 #### **Updated**
 
+- 2026-12-17 09:26&nbsp;&nbsp; [AdaGrad RMSProp](/0319_优化理论_一阶方法与随机梯度_AdaGrad与RMSProp)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:一阶方法与随机梯度 :bookmark:AdaGrad与RMSProp
+- 2026-12-17 09:26&nbsp;&nbsp; [收敛速率](/0316_优化理论_无约束优化_收敛速率)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:无约束优化 :bookmark:收敛速率
+- 2026-12-17 09:26&nbsp;&nbsp; [线搜索与 Armijo 条件](/0314_优化理论_无约束优化_线搜索与Armijo条件)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:无约束优化 :bookmark:线搜索与Armijo条件
+- 2026-12-17 09:26&nbsp;&nbsp; [PAC 学习](/0308_数理统计_PAC学习)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:PAC学习
+- 2026-12-17 09:26&nbsp;&nbsp; [过拟合与正则化](/0307_数理统计_过拟合与正则化)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:过拟合与正则化
+- 2026-12-17 09:26&nbsp;&nbsp; [交叉验证](/0306_数理统计_交叉验证)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:交叉验证
+- 2026-12-17 09:26&nbsp;&nbsp; [广义线性模型](/0298_数理统计_回归分析_广义线性模型)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:回归分析 :bookmark:广义线性模型
+- 2026-12-17 09:26&nbsp;&nbsp; [逻辑回归](/0297_数理统计_回归分析_逻辑回归)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:回归分析 :bookmark:逻辑回归
+- 2026-12-17 09:26&nbsp;&nbsp; [Fisher 信息与 Cramer-Rao 界](/0290_数理统计_点估计_Fisher信息与Cramer_Rao界)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:点估计 :bookmark:Fisher信息与Cramer :bookmark:Rao界
+- 2026-12-17 09:26&nbsp;&nbsp; [偏差与方差](/0289_数理统计_点估计_偏差与方差)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:点估计 :bookmark:偏差与方差
+- 2026-12-17 09:26&nbsp;&nbsp; [最大似然估计 MLE](/0287_数理统计_点估计_最大似然估计)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:点估计 :bookmark:最大似然估计
+- 2026-12-17 09:26&nbsp;&nbsp; [功率谱密度](/0284_概率论_随机过程初步_功率谱密度)&nbsp;&nbsp; :bookmark:概率论 :bookmark:随机过程初步 :bookmark:功率谱密度
+- 2026-12-17 09:26&nbsp;&nbsp; [平稳性与自相关](/0282_概率论_随机过程初步_平稳性与自相关)&nbsp;&nbsp; :bookmark:概率论 :bookmark:随机过程初步 :bookmark:平稳性与自相关
+- 2026-12-17 09:26&nbsp;&nbsp; [Langevin 动力学](/0280_概率论_随机过程初步_布朗运动与伊藤积分_Langevin动力学)&nbsp;&nbsp; :bookmark:概率论 :bookmark:随机过程初步 :bookmark:布朗运动与伊藤积分 :bookmark:Langevin动力学
+- 2026-12-17 09:26&nbsp;&nbsp; [随机微分方程 SDE](/0279_概率论_随机过程初步_布朗运动与伊藤积分_随机微分方程SDE)&nbsp;&nbsp; :bookmark:概率论 :bookmark:随机过程初步 :bookmark:布朗运动与伊藤积分 :bookmark:随机微分方程SDE
+- 2026-12-17 09:26&nbsp;&nbsp; [Jensen 不等式](/0270_概率论_期望方差与矩_Jensen不等式)&nbsp;&nbsp; :bookmark:概率论 :bookmark:期望方差与矩 :bookmark:Jensen不等式
+- 2026-12-17 09:26&nbsp;&nbsp; [低秩加对角结构](/0256_线性代数_Matrix_低秩加对角结构)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:低秩加对角结构
+- 2026-12-17 09:26&nbsp;&nbsp; [Frobenius 范数与谱范数](/0243_线性代数_Matrix_范数与条件数_Frobenius范数与谱范数)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:范数与条件数 :bookmark:Frobenius范数与谱范数
+- 2026-12-17 09:26&nbsp;&nbsp; [Tucker 与 CP 张量分解](/0238_线性代数_张量基础_Tucker与CP张量分解)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:张量基础 :bookmark:Tucker与CP张量分解
+- 2026-12-17 09:26&nbsp;&nbsp; [随机化 SVD](/0237_线性代数_SVD_随机化SVD)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:SVD :bookmark:随机化SVD
+- 2026-12-17 09:26&nbsp;&nbsp; [Jordan 标准形](/0233_线性代数_特征值与特征向量_Jordan标准形)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:特征值与特征向量 :bookmark:Jordan标准形
+- 2026-12-17 09:25&nbsp;&nbsp; [正交补](/0218_线性代数_向量空间_正交补)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:向量空间 :bookmark:正交补
+- 2026-12-17 09:25&nbsp;&nbsp; [基与维数](/0215_线性代数_向量空间_基与维数)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:向量空间 :bookmark:基与维数
+- 2026-12-17 09:25&nbsp;&nbsp; [[Math RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/math/0161_RoadMap.md&base=https://junxnone.github.io/math/%23)](/0161_RoadMap)&nbsp;&nbsp; :bookmark:RoadMap
 - 2026-12-17 09:16&nbsp;&nbsp; [FIR 与 IIR](/0350_信号与傅里叶变换_滤波器_FIR与IIR)&nbsp;&nbsp; :bookmark:信号与傅里叶变换 :bookmark:滤波器 :bookmark:FIR与IIR
-- 2026-12-17 09:14&nbsp;&nbsp; [[Math RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/math/0161_RoadMap.md&base=https://junxnone.github.io/math/%23)](/0161_RoadMap)&nbsp;&nbsp; :bookmark:RoadMap
 - 2026-12-17 09:14&nbsp;&nbsp; [知识蒸馏](/0438_机器学习_压缩_知识蒸馏)&nbsp;&nbsp; :bookmark:机器学习 :bookmark:压缩 :bookmark:知识蒸馏
 - 2026-12-17 09:14&nbsp;&nbsp; [剪枝与稀疏](/0437_机器学习_压缩_剪枝与稀疏)&nbsp;&nbsp; :bookmark:机器学习 :bookmark:压缩 :bookmark:剪枝与稀疏
 - 2026-12-17 09:13&nbsp;&nbsp; [低秩分解 LoRA](/0436_机器学习_压缩_低秩分解LoRA)&nbsp;&nbsp; :bookmark:机器学习 :bookmark:压缩 :bookmark:低秩分解LoRA
@@ -563,20 +586,14 @@
 - 2026-12-16 18:44&nbsp;&nbsp; [梯度裁剪](/0322_优化理论_一阶方法与随机梯度_梯度裁剪)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:一阶方法与随机梯度 :bookmark:梯度裁剪
 - 2026-12-16 18:44&nbsp;&nbsp; [学习率调度 warmup cosine](/0321_优化理论_一阶方法与随机梯度_学习率调度)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:一阶方法与随机梯度 :bookmark:学习率调度
 - 2026-12-16 18:44&nbsp;&nbsp; [Adam 与 AdamW](/0320_优化理论_一阶方法与随机梯度_Adam与AdamW)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:一阶方法与随机梯度 :bookmark:Adam与AdamW
-- 2026-12-16 18:43&nbsp;&nbsp; [AdaGrad RMSProp](/0319_优化理论_一阶方法与随机梯度_AdaGrad与RMSProp)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:一阶方法与随机梯度 :bookmark:AdaGrad与RMSProp
 - 2026-12-16 18:43&nbsp;&nbsp; [Momentum 与 Nesterov](/0318_优化理论_一阶方法与随机梯度_Momentum与Nesterov)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:一阶方法与随机梯度 :bookmark:Momentum与Nesterov
 - 2026-12-16 18:43&nbsp;&nbsp; [梯度下降](/0317_优化理论_一阶方法与随机梯度_梯度下降)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:一阶方法与随机梯度 :bookmark:梯度下降
-- 2026-12-16 18:43&nbsp;&nbsp; [收敛速率](/0316_优化理论_无约束优化_收敛速率)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:无约束优化 :bookmark:收敛速率
 - 2026-12-16 18:43&nbsp;&nbsp; [信赖域](/0315_优化理论_无约束优化_信赖域)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:无约束优化 :bookmark:信赖域
-- 2026-12-16 18:43&nbsp;&nbsp; [线搜索与 Armijo 条件](/0314_优化理论_无约束优化_线搜索与Armijo条件)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:无约束优化 :bookmark:线搜索与Armijo条件
 - 2026-12-16 18:43&nbsp;&nbsp; [共轭函数](/0313_优化理论_凸集与凸函数_共轭函数)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:凸集与凸函数 :bookmark:共轭函数
 - 2026-12-16 18:43&nbsp;&nbsp; [次梯度](/0312_优化理论_凸集与凸函数_次梯度)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:凸集与凸函数 :bookmark:次梯度
 - 2026-12-16 18:43&nbsp;&nbsp; [强凸与光滑](/0311_优化理论_凸集与凸函数_强凸与光滑)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:凸集与凸函数 :bookmark:强凸与光滑
 - 2026-12-16 18:32&nbsp;&nbsp; [评价指标 Precision Recall AUC](/0310_数理统计_评价指标)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:评价指标
 - 2026-12-16 18:32&nbsp;&nbsp; [VC 维](/0309_数理统计_VC维)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:VC维
-- 2026-12-16 18:32&nbsp;&nbsp; [PAC 学习](/0308_数理统计_PAC学习)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:PAC学习
-- 2026-12-16 18:32&nbsp;&nbsp; [过拟合与正则化](/0307_数理统计_过拟合与正则化)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:过拟合与正则化
-- 2026-12-16 18:32&nbsp;&nbsp; [交叉验证](/0306_数理统计_交叉验证)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:交叉验证
 - 2026-12-16 18:32&nbsp;&nbsp; [偏差-方差分解](/0305_数理统计_偏差_方差分解)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:偏差 :bookmark:方差分解
 - 2026-12-16 18:32&nbsp;&nbsp; [秩检验](/0304_数理统计_重采样与非参数方法_秩检验)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:重采样与非参数方法 :bookmark:秩检验
 - 2026-12-16 18:32&nbsp;&nbsp; [核密度估计](/0303_数理统计_重采样与非参数方法_核密度估计)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:重采样与非参数方法 :bookmark:核密度估计
@@ -584,26 +601,17 @@
 - 2026-12-16 18:32&nbsp;&nbsp; [ELBO](/0301_数理统计_贝叶斯统计_变分推断_ELBO)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:贝叶斯统计 :bookmark:变分推断 :bookmark:ELBO
 - 2026-12-16 18:32&nbsp;&nbsp; [Gibbs 采样](/0300_数理统计_贝叶斯统计_MCMC采样_Gibbs采样)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:贝叶斯统计 :bookmark:MCMC采样 :bookmark:Gibbs采样
 - 2026-12-16 18:32&nbsp;&nbsp; [重要性采样](/0299_数理统计_贝叶斯统计_MCMC采样_重要性采样)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:贝叶斯统计 :bookmark:MCMC采样 :bookmark:重要性采样
-- 2026-12-16 18:32&nbsp;&nbsp; [广义线性模型](/0298_数理统计_回归分析_广义线性模型)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:回归分析 :bookmark:广义线性模型
-- 2026-12-16 18:32&nbsp;&nbsp; [逻辑回归](/0297_数理统计_回归分析_逻辑回归)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:回归分析 :bookmark:逻辑回归
 - 2026-12-16 18:32&nbsp;&nbsp; [岭回归与 Lasso](/0296_数理统计_回归分析_岭回归与Lasso)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:回归分析 :bookmark:岭回归与Lasso
 - 2026-12-16 18:32&nbsp;&nbsp; [效应量与统计功效](/0295_数理统计_假设检验_效应量与统计功效)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:假设检验 :bookmark:效应量与统计功效
 - 2026-12-16 18:32&nbsp;&nbsp; [多重检验校正](/0294_数理统计_假设检验_多重检验校正)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:假设检验 :bookmark:多重检验校正
 - 2026-12-16 18:32&nbsp;&nbsp; [t 检验](/0293_数理统计_假设检验_t检验)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:假设检验 :bookmark:t检验
 - 2026-12-16 18:31&nbsp;&nbsp; [p 值与显著性](/0292_数理统计_假设检验_p值与显著性)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:假设检验 :bookmark:p值与显著性
 - 2026-12-16 18:31&nbsp;&nbsp; [充分统计量](/0291_数理统计_点估计_充分统计量)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:点估计 :bookmark:充分统计量
-- 2026-12-16 18:31&nbsp;&nbsp; [Fisher 信息与 Cramer-Rao 界](/0290_数理统计_点估计_Fisher信息与Cramer_Rao界)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:点估计 :bookmark:Fisher信息与Cramer :bookmark:Rao界
-- 2026-12-16 18:31&nbsp;&nbsp; [偏差与方差](/0289_数理统计_点估计_偏差与方差)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:点估计 :bookmark:偏差与方差
 - 2026-12-16 18:31&nbsp;&nbsp; [最大后验估计 MAP](/0288_数理统计_点估计_最大后验估计)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:点估计 :bookmark:最大后验估计
-- 2026-12-16 18:31&nbsp;&nbsp; [最大似然估计 MLE](/0287_数理统计_点估计_最大似然估计)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:点估计 :bookmark:最大似然估计
 - 2026-12-16 18:31&nbsp;&nbsp; [经验分布](/0286_数理统计_抽样与统计量_经验分布)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:抽样与统计量 :bookmark:经验分布
 - 2026-12-16 18:31&nbsp;&nbsp; [卡方 t F 分布](/0285_数理统计_抽样与统计量_卡方t与F分布)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:抽样与统计量 :bookmark:卡方t与F分布
-- 2026-12-16 18:23&nbsp;&nbsp; [功率谱密度](/0284_概率论_随机过程初步_功率谱密度)&nbsp;&nbsp; :bookmark:概率论 :bookmark:随机过程初步 :bookmark:功率谱密度
 - 2026-12-16 18:23&nbsp;&nbsp; [AR MA ARIMA](/0283_概率论_随机过程初步_AR_MA_ARIMA)&nbsp;&nbsp; :bookmark:概率论 :bookmark:随机过程初步 :bookmark:AR :bookmark:MA :bookmark:ARIMA
-- 2026-12-16 18:23&nbsp;&nbsp; [平稳性与自相关](/0282_概率论_随机过程初步_平稳性与自相关)&nbsp;&nbsp; :bookmark:概率论 :bookmark:随机过程初步 :bookmark:平稳性与自相关
 - 2026-12-16 18:23&nbsp;&nbsp; [Fokker-Planck 方程](/0281_概率论_随机过程初步_布朗运动与伊藤积分_Fokker_Planck方程)&nbsp;&nbsp; :bookmark:概率论 :bookmark:随机过程初步 :bookmark:布朗运动与伊藤积分 :bookmark:Fokker :bookmark:Planck方程
-- 2026-12-16 18:23&nbsp;&nbsp; [Langevin 动力学](/0280_概率论_随机过程初步_布朗运动与伊藤积分_Langevin动力学)&nbsp;&nbsp; :bookmark:概率论 :bookmark:随机过程初步 :bookmark:布朗运动与伊藤积分 :bookmark:Langevin动力学
-- 2026-12-16 18:23&nbsp;&nbsp; [随机微分方程 SDE](/0279_概率论_随机过程初步_布朗运动与伊藤积分_随机微分方程SDE)&nbsp;&nbsp; :bookmark:概率论 :bookmark:随机过程初步 :bookmark:布朗运动与伊藤积分 :bookmark:随机微分方程SDE
 - 2026-12-16 18:23&nbsp;&nbsp; [Bellman 方程](/0278_概率论_随机过程初步_马尔可夫决策过程_Bellman方程)&nbsp;&nbsp; :bookmark:概率论 :bookmark:随机过程初步 :bookmark:马尔可夫决策过程 :bookmark:Bellman方程
 - 2026-12-16 18:22&nbsp;&nbsp; [遍历性](/0277_概率论_随机过程初步_马尔可夫过程进阶_遍历性)&nbsp;&nbsp; :bookmark:概率论 :bookmark:随机过程初步 :bookmark:马尔可夫过程进阶 :bookmark:遍历性
 - 2026-12-16 18:22&nbsp;&nbsp; [平稳分布](/0276_概率论_随机过程初步_马尔可夫过程进阶_平稳分布)&nbsp;&nbsp; :bookmark:概率论 :bookmark:随机过程初步 :bookmark:马尔可夫过程进阶 :bookmark:平稳分布
@@ -613,7 +621,6 @@
 - 2026-12-16 18:18&nbsp;&nbsp; [高维概率与维数灾难](/0273_概率论_高维概率与维数灾难)&nbsp;&nbsp; :bookmark:概率论 :bookmark:高维概率与维数灾难
 - 2026-12-16 18:18&nbsp;&nbsp; [收敛的几种方式](/0272_概率论_大数定律与中心极限定理_收敛的几种方式)&nbsp;&nbsp; :bookmark:概率论 :bookmark:大数定律与中心极限定理 :bookmark:收敛的几种方式
 - 2026-12-16 18:18&nbsp;&nbsp; [集中不等式 Hoeffding](/0271_概率论_期望方差与矩_概率不等式_集中不等式Hoeffding)&nbsp;&nbsp; :bookmark:概率论 :bookmark:期望方差与矩 :bookmark:概率不等式 :bookmark:集中不等式Hoeffding
-- 2026-12-16 18:18&nbsp;&nbsp; [Jensen 不等式](/0270_概率论_期望方差与矩_Jensen不等式)&nbsp;&nbsp; :bookmark:概率论 :bookmark:期望方差与矩 :bookmark:Jensen不等式
 - 2026-12-16 18:18&nbsp;&nbsp; [矩母函数与特征函数](/0269_概率论_期望方差与矩_矩母函数与特征函数)&nbsp;&nbsp; :bookmark:概率论 :bookmark:期望方差与矩 :bookmark:矩母函数与特征函数
 - 2026-12-16 18:18&nbsp;&nbsp; [条件期望](/0268_概率论_期望方差与矩_条件期望)&nbsp;&nbsp; :bookmark:概率论 :bookmark:期望方差与矩 :bookmark:条件期望
 - 2026-12-16 18:18&nbsp;&nbsp; [混合高斯模型](/0267_概率论_常见分布_混合高斯模型)&nbsp;&nbsp; :bookmark:概率论 :bookmark:常见分布 :bookmark:混合高斯模型
@@ -626,7 +633,6 @@
 - 2026-12-16 18:17&nbsp;&nbsp; [随机变量的变换](/0260_概率论_随机变量与分布_随机变量的变换)&nbsp;&nbsp; :bookmark:概率论 :bookmark:随机变量与分布 :bookmark:随机变量的变换
 - 2026-12-16 18:17&nbsp;&nbsp; [边缘分布与条件分布](/0259_概率论_多维随机变量与协方差_边缘分布与条件分布)&nbsp;&nbsp; :bookmark:概率论 :bookmark:多维随机变量与协方差 :bookmark:边缘分布与条件分布
 - 2026-12-16 18:17&nbsp;&nbsp; [独立与条件独立](/0258_概率论_条件概率与贝叶斯_独立与条件独立)&nbsp;&nbsp; :bookmark:概率论 :bookmark:条件概率与贝叶斯 :bookmark:独立与条件独立
-- 2026-12-16 18:11&nbsp;&nbsp; [低秩加对角结构](/0256_线性代数_Matrix_低秩加对角结构)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:低秩加对角结构
 - 2026-12-16 18:11&nbsp;&nbsp; [Toeplitz 与循环矩阵](/0255_线性代数_Matrix_Toeplitz与循环矩阵)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:Toeplitz与循环矩阵
 - 2026-12-16 18:11&nbsp;&nbsp; [稀疏矩阵](/0254_线性代数_Matrix_稀疏矩阵)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:稀疏矩阵
 - 2026-12-16 18:11&nbsp;&nbsp; [内存布局 NCHW NHWC](/0253_线性代数_张量基础_内存布局)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:张量基础 :bookmark:内存布局
@@ -639,17 +645,13 @@
 - 2026-12-16 18:11&nbsp;&nbsp; [矩阵对数与平方根](/0246_线性代数_Matrix_矩阵函数与矩阵指数_矩阵对数与平方根)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:矩阵函数与矩阵指数 :bookmark:矩阵对数与平方根
 - 2026-12-16 18:11&nbsp;&nbsp; [矩阵扰动理论](/0245_线性代数_Matrix_范数与条件数_矩阵扰动理论)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:范数与条件数 :bookmark:矩阵扰动理论
 - 2026-12-16 18:11&nbsp;&nbsp; [核范数](/0244_线性代数_Matrix_范数与条件数_核范数)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:范数与条件数 :bookmark:核范数
-- 2026-12-16 18:11&nbsp;&nbsp; [Frobenius 范数与谱范数](/0243_线性代数_Matrix_范数与条件数_Frobenius范数与谱范数)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:范数与条件数 :bookmark:Frobenius范数与谱范数
 - 2026-12-16 18:10&nbsp;&nbsp; [随机投影](/0242_线性代数_PCA_随机投影)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:PCA :bookmark:随机投影
 - 2026-12-16 18:10&nbsp;&nbsp; [核 PCA](/0241_线性代数_PCA_核PCA)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:PCA :bookmark:核PCA
 - 2026-12-16 18:10&nbsp;&nbsp; [LDA 线性判别分析](/0240_线性代数_PCA_LDA线性判别分析)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:PCA :bookmark:LDA线性判别分析
 - 2026-12-16 18:10&nbsp;&nbsp; [白化](/0239_线性代数_PCA_白化)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:PCA :bookmark:白化
-- 2026-12-16 18:10&nbsp;&nbsp; [Tucker 与 CP 张量分解](/0238_线性代数_张量基础_Tucker与CP张量分解)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:张量基础 :bookmark:Tucker与CP张量分解
-- 2026-12-16 18:10&nbsp;&nbsp; [随机化 SVD](/0237_线性代数_SVD_随机化SVD)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:SVD :bookmark:随机化SVD
 - 2026-12-16 18:10&nbsp;&nbsp; [低秩近似 Eckart-Young](/0236_线性代数_Matrix_矩阵分解_低秩近似Eckart_Young)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:矩阵分解 :bookmark:低秩近似Eckart :bookmark:Young
 - 2026-12-16 18:10&nbsp;&nbsp; [极分解](/0235_线性代数_Matrix_矩阵分解_极分解)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:矩阵分解 :bookmark:极分解
 - 2026-12-16 18:10&nbsp;&nbsp; [特征分解](/0234_线性代数_Matrix_矩阵分解_特征分解)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:矩阵分解 :bookmark:特征分解
-- 2026-12-16 18:03&nbsp;&nbsp; [Jordan 标准形](/0233_线性代数_特征值与特征向量_Jordan标准形)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:特征值与特征向量 :bookmark:Jordan标准形
 - 2026-12-16 18:03&nbsp;&nbsp; [幂迭代](/0232_线性代数_特征值与特征向量_幂迭代)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:特征值与特征向量 :bookmark:幂迭代
 - 2026-12-16 18:03&nbsp;&nbsp; [瑞利商](/0231_线性代数_特征值与特征向量_瑞利商)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:特征值与特征向量 :bookmark:瑞利商
 - 2026-12-16 18:03&nbsp;&nbsp; [谱定理](/0230_线性代数_特征值与特征向量_谱定理)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:特征值与特征向量 :bookmark:谱定理
@@ -664,10 +666,8 @@
 - 2026-12-16 18:03&nbsp;&nbsp; [特殊矩阵](/0221_线性代数_Matrix_特殊矩阵)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:特殊矩阵
 - 2026-12-16 18:03&nbsp;&nbsp; [分块矩阵](/0220_线性代数_Matrix_分块矩阵)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Matrix :bookmark:分块矩阵
 - 2026-12-16 18:02&nbsp;&nbsp; [格拉姆-施密特正交化](/0219_线性代数_向量空间_格拉姆_施密特正交化)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:向量空间 :bookmark:格拉姆 :bookmark:施密特正交化
-- 2026-12-16 18:02&nbsp;&nbsp; [正交补](/0218_线性代数_向量空间_正交补)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:向量空间 :bookmark:正交补
 - 2026-12-16 18:02&nbsp;&nbsp; [四个基本子空间](/0217_线性代数_向量空间_四个基本子空间)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:向量空间 :bookmark:四个基本子空间
 - 2026-12-16 18:02&nbsp;&nbsp; [子空间](/0216_线性代数_向量空间_子空间)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:向量空间 :bookmark:子空间
-- 2026-12-16 18:02&nbsp;&nbsp; [基与维数](/0215_线性代数_向量空间_基与维数)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:向量空间 :bookmark:基与维数
 - 2026-12-16 18:02&nbsp;&nbsp; [叉积](/0214_线性代数_Vector_叉积)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Vector :bookmark:叉积
 - 2026-12-16 18:02&nbsp;&nbsp; [余弦相似度](/0213_线性代数_Vector_余弦相似度)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Vector :bookmark:余弦相似度
 - 2026-12-16 18:02&nbsp;&nbsp; [内积与夹角](/0212_线性代数_Vector_内积与夹角)&nbsp;&nbsp; :bookmark:线性代数 :bookmark:Vector :bookmark:内积与夹角
