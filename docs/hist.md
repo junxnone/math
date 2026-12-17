@@ -92,6 +92,7 @@
 - 2026-12-16 19:03&nbsp;&nbsp; [粒子滤波](/0353_信号与傅里叶变换_滤波器_卡尔曼滤波_粒子滤波)&nbsp;&nbsp; :bookmark:信号与傅里叶变换 :bookmark:滤波器 :bookmark:卡尔曼滤波 :bookmark:粒子滤波
 - 2026-12-16 19:03&nbsp;&nbsp; [扩展卡尔曼与 UKF](/0352_信号与傅里叶变换_滤波器_卡尔曼滤波_扩展卡尔曼与UKF)&nbsp;&nbsp; :bookmark:信号与傅里叶变换 :bookmark:滤波器 :bookmark:卡尔曼滤波 :bookmark:扩展卡尔曼与UKF
 - 2026-12-16 19:03&nbsp;&nbsp; [双边滤波](/0351_信号与傅里叶变换_滤波器_双边滤波)&nbsp;&nbsp; :bookmark:信号与傅里叶变换 :bookmark:滤波器 :bookmark:双边滤波
+- 2026-12-16 19:02&nbsp;&nbsp; [FIR 与 IIR](/0350_信号与傅里叶变换_滤波器_FIR与IIR)&nbsp;&nbsp; :bookmark:信号与傅里叶变换 :bookmark:滤波器 :bookmark:FIR与IIR
 - 2026-12-16 19:02&nbsp;&nbsp; [上采样与下采样](/0349_信号与傅里叶变换_采样定理_上采样与下采样)&nbsp;&nbsp; :bookmark:信号与傅里叶变换 :bookmark:采样定理 :bookmark:上采样与下采样
 - 2026-12-16 19:02&nbsp;&nbsp; [混叠与抗混叠](/0348_信号与傅里叶变换_采样定理_混叠与抗混叠)&nbsp;&nbsp; :bookmark:信号与傅里叶变换 :bookmark:采样定理 :bookmark:混叠与抗混叠
 - 2026-12-16 19:02&nbsp;&nbsp; [梅尔频谱](/0347_信号与傅里叶变换_短时傅里叶与小波_梅尔频谱)&nbsp;&nbsp; :bookmark:信号与傅里叶变换 :bookmark:短时傅里叶与小波 :bookmark:梅尔频谱
@@ -442,6 +443,7 @@
 
 #### **Updated**
 
+- 2026-12-17 09:16&nbsp;&nbsp; [FIR 与 IIR](/0350_信号与傅里叶变换_滤波器_FIR与IIR)&nbsp;&nbsp; :bookmark:信号与傅里叶变换 :bookmark:滤波器 :bookmark:FIR与IIR
 - 2026-12-17 09:14&nbsp;&nbsp; [[Math RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/math/0161_RoadMap.md&base=https://junxnone.github.io/math/%23)](/0161_RoadMap)&nbsp;&nbsp; :bookmark:RoadMap
 - 2026-12-17 09:14&nbsp;&nbsp; [知识蒸馏](/0438_机器学习_压缩_知识蒸馏)&nbsp;&nbsp; :bookmark:机器学习 :bookmark:压缩 :bookmark:知识蒸馏
 - 2026-12-17 09:14&nbsp;&nbsp; [剪枝与稀疏](/0437_机器学习_压缩_剪枝与稀疏)&nbsp;&nbsp; :bookmark:机器学习 :bookmark:压缩 :bookmark:剪枝与稀疏

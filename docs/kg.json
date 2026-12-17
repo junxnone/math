@@ -2890,6 +2890,15 @@
       "childLinks": []
     },
     {
+      "id": "math 信号与傅里叶变换 滤波器 FIR与IIR",
+      "group": 3,
+      "title": "FIR 与 IIR",
+      "url": "https://junxnone.github.io/math/#/0350_信号与傅里叶变换_滤波器_FIR与IIR",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "math 信号与傅里叶变换 滤波器 双边滤波",
       "group": 3,
       "title": "双边滤波",
@@ -6211,6 +6220,13 @@
     {
       "source": "math 信号与傅里叶变换 滤波器",
       "target": "math 信号与傅里叶变换 滤波器 卡尔曼滤波",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "math 信号与傅里叶变换 滤波器",
+      "target": "math 信号与傅里叶变换 滤波器 FIR与IIR",
       "value": 3,
       "visible": true,
       "expand": true
