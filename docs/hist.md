@@ -443,6 +443,15 @@
 
 #### **Updated**
 
+- 2026-12-17 09:42&nbsp;&nbsp; [刚性方程](/0374_数值计算_常微分方程数值解_刚性方程)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:常微分方程数值解 :bookmark:刚性方程
+- 2026-12-17 09:42&nbsp;&nbsp; [蒙特卡洛积分](/0372_数值计算_数值微分与积分_蒙特卡洛积分)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:数值微分与积分 :bookmark:蒙特卡洛积分
+- 2026-12-17 09:42&nbsp;&nbsp; [激活函数的近似计算](/0369_数值计算_插值与拟合_激活函数的近似计算)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:插值与拟合 :bookmark:激活函数的近似计算
+- 2026-12-17 09:42&nbsp;&nbsp; [在线 softmax 与 Welford 方差](/0361_数值计算_误差与浮点数_在线softmax与Welford方差)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:误差与浮点数 :bookmark:在线softmax与Welford方差
+- 2026-12-17 09:42&nbsp;&nbsp; [Kahan 求和](/0359_数值计算_误差与浮点数_Kahan求和)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:误差与浮点数 :bookmark:Kahan求和
+- 2026-12-17 09:42&nbsp;&nbsp; [灾难性抵消](/0358_数值计算_误差与浮点数_灾难性抵消)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:误差与浮点数 :bookmark:灾难性抵消
+- 2026-12-17 09:42&nbsp;&nbsp; [鲁棒核函数 Huber Cauchy](/0328_优化理论_二阶方法与拟牛顿_鲁棒核函数)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:二阶方法与拟牛顿 :bookmark:鲁棒核函数
+- 2026-12-17 09:41&nbsp;&nbsp; [Gauss-Newton](/0326_优化理论_二阶方法与拟牛顿_Gauss_Newton)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:二阶方法与拟牛顿 :bookmark:Gauss :bookmark:Newton
+- 2026-12-17 09:41&nbsp;&nbsp; [信赖域](/0315_优化理论_无约束优化_信赖域)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:无约束优化 :bookmark:信赖域
 - 2026-12-17 09:27&nbsp;&nbsp; [剪枝与稀疏](/0437_机器学习_压缩_剪枝与稀疏)&nbsp;&nbsp; :bookmark:机器学习 :bookmark:压缩 :bookmark:剪枝与稀疏
 - 2026-12-17 09:27&nbsp;&nbsp; [低秩分解 LoRA](/0436_机器学习_压缩_低秩分解LoRA)&nbsp;&nbsp; :bookmark:机器学习 :bookmark:压缩 :bookmark:低秩分解LoRA
 - 2026-12-17 09:27&nbsp;&nbsp; [分数匹配](/0433_机器学习_概率模型_分数匹配)&nbsp;&nbsp; :bookmark:机器学习 :bookmark:概率模型 :bookmark:分数匹配
@@ -463,7 +472,6 @@
 - 2026-12-17 09:27&nbsp;&nbsp; [预条件](/0365_数值计算_线性方程组的数值解法_预条件)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:线性方程组的数值解法 :bookmark:预条件
 - 2026-12-17 09:27&nbsp;&nbsp; [Krylov 子空间方法](/0364_数值计算_线性方程组的数值解法_Krylov子空间方法)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:线性方程组的数值解法 :bookmark:Krylov子空间方法
 - 2026-12-17 09:27&nbsp;&nbsp; [共轭梯度法](/0363_数值计算_线性方程组的数值解法_共轭梯度法)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:线性方程组的数值解法 :bookmark:共轭梯度法
-- 2026-12-17 09:26&nbsp;&nbsp; [灾难性抵消](/0358_数值计算_误差与浮点数_灾难性抵消)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:误差与浮点数 :bookmark:灾难性抵消
 - 2026-12-17 09:26&nbsp;&nbsp; [可分离卷积](/0357_信号与傅里叶变换_卷积_可分离卷积)&nbsp;&nbsp; :bookmark:信号与傅里叶变换 :bookmark:卷积 :bookmark:可分离卷积
 - 2026-12-17 09:26&nbsp;&nbsp; [FIR 与 IIR](/0350_信号与傅里叶变换_滤波器_FIR与IIR)&nbsp;&nbsp; :bookmark:信号与傅里叶变换 :bookmark:滤波器 :bookmark:FIR与IIR
 - 2026-12-17 09:26&nbsp;&nbsp; [DCT](/0345_信号与傅里叶变换_离散傅里叶变换与FFT_DCT)&nbsp;&nbsp; :bookmark:信号与傅里叶变换 :bookmark:离散傅里叶变换与FFT :bookmark:DCT
@@ -471,13 +479,10 @@
 - 2026-12-17 09:26&nbsp;&nbsp; [互相关](/0340_信号与傅里叶变换_信号与线性系统_互相关)&nbsp;&nbsp; :bookmark:信号与傅里叶变换 :bookmark:信号与线性系统 :bookmark:互相关
 - 2026-12-17 09:26&nbsp;&nbsp; [贝叶斯优化](/0338_优化理论_非凸优化_贝叶斯优化)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:非凸优化 :bookmark:贝叶斯优化
 - 2026-12-17 09:26&nbsp;&nbsp; [遗传算法与进化策略](/0337_优化理论_非凸优化_遗传算法与进化策略)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:非凸优化 :bookmark:遗传算法与进化策略
-- 2026-12-17 09:26&nbsp;&nbsp; [鲁棒核函数 Huber Cauchy](/0328_优化理论_二阶方法与拟牛顿_鲁棒核函数)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:二阶方法与拟牛顿 :bookmark:鲁棒核函数
 - 2026-12-17 09:26&nbsp;&nbsp; [Levenberg-Marquardt](/0327_优化理论_二阶方法与拟牛顿_Levenberg_Marquardt)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:二阶方法与拟牛顿 :bookmark:Levenberg :bookmark:Marquardt
-- 2026-12-17 09:26&nbsp;&nbsp; [Gauss-Newton](/0326_优化理论_二阶方法与拟牛顿_Gauss_Newton)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:二阶方法与拟牛顿 :bookmark:Gauss :bookmark:Newton
 - 2026-12-17 09:26&nbsp;&nbsp; [牛顿法](/0324_优化理论_二阶方法与拟牛顿_牛顿法)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:二阶方法与拟牛顿 :bookmark:牛顿法
 - 2026-12-17 09:26&nbsp;&nbsp; [AdaGrad RMSProp](/0319_优化理论_一阶方法与随机梯度_AdaGrad与RMSProp)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:一阶方法与随机梯度 :bookmark:AdaGrad与RMSProp
 - 2026-12-17 09:26&nbsp;&nbsp; [收敛速率](/0316_优化理论_无约束优化_收敛速率)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:无约束优化 :bookmark:收敛速率
-- 2026-12-17 09:26&nbsp;&nbsp; [信赖域](/0315_优化理论_无约束优化_信赖域)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:无约束优化 :bookmark:信赖域
 - 2026-12-17 09:26&nbsp;&nbsp; [线搜索与 Armijo 条件](/0314_优化理论_无约束优化_线搜索与Armijo条件)&nbsp;&nbsp; :bookmark:优化理论 :bookmark:无约束优化 :bookmark:线搜索与Armijo条件
 - 2026-12-17 09:26&nbsp;&nbsp; [PAC 学习](/0308_数理统计_PAC学习)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:PAC学习
 - 2026-12-17 09:26&nbsp;&nbsp; [过拟合与正则化](/0307_数理统计_过拟合与正则化)&nbsp;&nbsp; :bookmark:数理统计 :bookmark:过拟合与正则化
@@ -547,19 +552,14 @@
 - 2026-12-16 19:04&nbsp;&nbsp; [并行归约](/0380_数值计算_并行归约)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:并行归约
 - 2026-12-16 19:04&nbsp;&nbsp; [稀疏矩阵存储 CSR CSC](/0379_数值计算_稀疏矩阵存储CSR与CSC)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:稀疏矩阵存储CSR与CSC
 - 2026-12-16 19:04&nbsp;&nbsp; [有限差分法](/0375_数值计算_常微分方程数值解_有限差分法)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:常微分方程数值解 :bookmark:有限差分法
-- 2026-12-16 19:04&nbsp;&nbsp; [刚性方程](/0374_数值计算_常微分方程数值解_刚性方程)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:常微分方程数值解 :bookmark:刚性方程
 - 2026-12-16 19:04&nbsp;&nbsp; [欧拉法与 Runge-Kutta](/0373_数值计算_常微分方程数值解_欧拉法与Runge_Kutta)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:常微分方程数值解 :bookmark:欧拉法与Runge :bookmark:Kutta
-- 2026-12-16 19:04&nbsp;&nbsp; [蒙特卡洛积分](/0372_数值计算_数值微分与积分_蒙特卡洛积分)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:数值微分与积分 :bookmark:蒙特卡洛积分
 - 2026-12-16 19:04&nbsp;&nbsp; [计算图与反向传播](/0371_数值计算_数值微分与积分_自动微分_计算图与反向传播)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:数值微分与积分 :bookmark:自动微分 :bookmark:计算图与反向传播
 - 2026-12-16 19:04&nbsp;&nbsp; [梯度检查](/0370_数值计算_数值微分与积分_自动微分_梯度检查)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:数值微分与积分 :bookmark:自动微分 :bookmark:梯度检查
-- 2026-12-16 19:03&nbsp;&nbsp; [激活函数的近似计算](/0369_数值计算_插值与拟合_激活函数的近似计算)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:插值与拟合 :bookmark:激活函数的近似计算
 - 2026-12-16 19:03&nbsp;&nbsp; [多项式与切比雪夫逼近](/0368_数值计算_插值与拟合_多项式与切比雪夫逼近)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:插值与拟合 :bookmark:多项式与切比雪夫逼近
 - 2026-12-16 19:03&nbsp;&nbsp; [样条](/0367_数值计算_插值与拟合_样条)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:插值与拟合 :bookmark:样条
 - 2026-12-16 19:03&nbsp;&nbsp; [双线性与双三次插值](/0366_数值计算_插值与拟合_双线性与双三次插值)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:插值与拟合 :bookmark:双线性与双三次插值
 - 2026-12-16 19:03&nbsp;&nbsp; [选主元](/0362_数值计算_线性方程组的数值解法_选主元)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:线性方程组的数值解法 :bookmark:选主元
-- 2026-12-16 19:03&nbsp;&nbsp; [在线 softmax 与 Welford 方差](/0361_数值计算_误差与浮点数_在线softmax与Welford方差)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:误差与浮点数 :bookmark:在线softmax与Welford方差
 - 2026-12-16 19:03&nbsp;&nbsp; [数值稳定的 softmax 与 log-sum-exp](/0360_数值计算_误差与浮点数_数值稳定的softmax与log_sum_exp)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:误差与浮点数 :bookmark:数值稳定的softmax与log :bookmark:sum :bookmark:exp
-- 2026-12-16 19:03&nbsp;&nbsp; [Kahan 求和](/0359_数值计算_误差与浮点数_Kahan求和)&nbsp;&nbsp; :bookmark:数值计算 :bookmark:误差与浮点数 :bookmark:Kahan求和
 - 2026-12-16 19:03&nbsp;&nbsp; [FFT 卷积](/0356_信号与傅里叶变换_卷积_FFT卷积)&nbsp;&nbsp; :bookmark:信号与傅里叶变换 :bookmark:卷积 :bookmark:FFT卷积
 - 2026-12-16 19:03&nbsp;&nbsp; [Winograd 卷积](/0355_信号与傅里叶变换_卷积_Winograd卷积)&nbsp;&nbsp; :bookmark:信号与傅里叶变换 :bookmark:卷积 :bookmark:Winograd卷积
 - 2026-12-16 19:03&nbsp;&nbsp; [im2col 与 GEMM](/0354_信号与傅里叶变换_卷积_im2col与GEMM)&nbsp;&nbsp; :bookmark:信号与傅里叶变换 :bookmark:卷积 :bookmark:im2col与GEMM
