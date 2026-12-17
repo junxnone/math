@@ -3,7 +3,7 @@
 | Title     | 优化理论 二阶方法与拟牛顿 Gauss-Newton                          |
 | --------- | --------------------------------------------------- |
 | Created @ | `2026-12-16T10:44:27Z`                              |
-| Updated @ | `2026-12-16T10:44:27Z`                              |
+| Updated @ | `2026-12-17T01:26:42Z`                              |
 | Labels    | \`\`                                                |
 | Edit @    | [here](https://github.com/junxnone/math/issues/326) |
 
@@ -79,7 +79,7 @@ $r\_i=y\_i-ae^{bx\_i}$，雅可比行 $\\bigl(-e^{bx\_i},\\
     凸，如交叉熵），$G=J\_\\phi^\\top\\nabla^2\\ell,J\_\\phi$
     总是半正定，是神经网络二阶方法（K-FAC、Hessian-free）的曲率矩阵；对指数族模型它等于 Fisher
     信息矩阵（见 [Fisher 信息与 Cramer-Rao
-    界](0290_数理统计_点估计_Fisher信息与Cramer-Rao界.md)）
+    界](0290_数理统计_点估计_Fisher信息与Cramer_Rao界.md)）
   - **IRLS 与广义线性模型**：Fisher scoring 本质是 GN（见
     [广义线性模型](0298_数理统计_回归分析_广义线性模型.md)）
   - **统计推断**：$(J^\\top J)^{-1}\\sigma^2$ 近似参数估计的协方差（非线性回归的置信区间）
